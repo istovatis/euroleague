@@ -1,0 +1,56 @@
+{
+  "lang": "en",
+  "round_label": "Kaunas",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Kaunas built\nits cathedral\n*on an island*.",
+      "subtitle": "Žalgirio Arena",
+      "badges": ["ZAL"]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "A sea\nof *green*.",
+      "subtitle": "Opening night · Lithuania vs Spain · 18 August 2011"
+    },
+    {
+      "type": "list",
+      "kicker": "Žalgirio Arena",
+      "items": [
+        {"tag": "Capacity", "text": "15,415"},
+        {"tag": "Opened", "text": "18 August 2011"},
+        {"tag": "Home of", "text": "Žalgiris"},
+        {"tag": "This week", "text": "Žalgiris vs Dubai · Fri 4 Dec"}
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Did you know",
+      "title": "A EuroLeague\nplayoff,\n*played on ice*.",
+      "subtitle": "2018 · Žalgiris vs Olympiacos · the court went down over the hockey rink"
+    }
+  ],
+  "x": [
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "A sea\nof *green*.",
+      "subtitle": "Opening night · 18 August 2011"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena of the week",
+      "items": [
+        {"tag": "Capacity", "text": "15,415"},
+        {"tag": "Opened", "text": "18 August 2011"},
+        {"tag": "Home of", "text": "Žalgiris"},
+        {"tag": "This week", "text": "Žalgiris vs Dubai · Fri 4 Dec"}
+      ]
+    }
+  ]
+}

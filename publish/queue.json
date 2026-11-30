@@ -1060,5 +1060,17 @@
       "reel-el"
     ],
     "approved": true
+  },
+  {
+    "story": "arenas/E2026/zalgirio-arena",
+    "when": "2026-11-30T18:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
   }
 ]
