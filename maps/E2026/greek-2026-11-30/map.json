@@ -1,0 +1,35 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 146,
+   "round": 15,
+   "utc": "2026-12-04T17:00:00Z",
+   "home": "BES",
+   "away": "PAN",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 150,
+   "round": 15,
+   "utc": "2026-12-04T19:15:00Z",
+   "home": "OLY",
+   "away": "ASV",
+   "venue": "SUNEL ARENA",
+   "from": "LDLC ARENA"
+  }
+ ],
+ "en": {
+  "title": "From Athens\n*to Istanbul.*"
+ },
+ "el": {
+  "title": "Από την Αθήνα\n*ως την Κωνσταντινούπολη.*"
+ }
+}
