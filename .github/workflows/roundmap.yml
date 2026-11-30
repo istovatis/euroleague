@@ -5,8 +5,9 @@ name: Map Reels (next round; Olympiacos & Panathinaikos weekly)
 # Instagram accounts (grid too) and X, without approval (the owner's decision, 2026-11-23). The Reel is rendered at
 # publish time. Two runs, because GitHub sometimes skips scheduled runs; the second finds the folder there. Each run
 # then starts the publisher, which waits for the 10:00 slot.
-# Sunday 10:30 Athens: the Greek weekly (scripts/roundmap.py greek): Olympiacos' and Panathinaikos' games from Monday to
-# Sunday, queued approved for Sunday 13:00 on the Greek account only (the owner's decision, 2026-11-23).
+# The Greek weekly (scripts/roundmap.py greek): Olympiacos' and Panathinaikos' games from the coming Monday to Sunday,
+# queued approved for Sunday 13:00 on the Greek account only (the owner's decision, 2026-11-23). Saturday's run builds it
+# a day early; Sunday 10:30 Athens is the backup.
 on:
   schedule:
     - cron: "30 5,6 * * 6"
@@ -41,7 +42,9 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
-          if [ "$(TZ=Europe/Athens date +%u)" = 7 ]; then python3 scripts/roundmap.py greek; else python3 scripts/roundmap.py pick; fi
+          dow=$(TZ=Europe/Athens date +%u)
+          if [ "$dow" != 7 ]; then python3 scripts/roundmap.py pick; fi
+          if [ "$dow" -ge 6 ]; then python3 scripts/roundmap.py greek; fi
           git add maps publish/queue.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "Map Reel queued"

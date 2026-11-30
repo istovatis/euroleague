@@ -134,7 +134,7 @@ def main():
 
     if args.cmd == "add":
         story = pathlib.Path(args.story)
-        if not (ROOT / story / "post.en.md").exists():
+        if not any((ROOT / story).glob("post.*.md")):  # a Greek-only post (the Greek weekly map) has just post.el.md
             sys.exit(f"Not a story folder: {story}")
         when = parse_when(args.when)
         entries = [e for e in entries if e["story"] != story.as_posix()]

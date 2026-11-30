@@ -463,12 +463,15 @@ def soundtrack(folder, lang, total, out):
 
 
 def pick_week(season):
-    """Sunday: Olympiacos' and Panathinaikos' games from tomorrow (Monday) to next Sunday -> maps/<season>/greek-<monday>/,
-    with the Greek caption, queued (approved) for today at WEEK_AT as a Reel on the Greek account only (grid too)."""
+    """Saturday or Sunday: Olympiacos' and Panathinaikos' games from the coming Monday to the Sunday after ->
+    maps/<season>/greek-<monday>/, with the Greek caption, queued (approved) for the Sunday before at WEEK_AT as a Reel
+    on the Greek account only (grid too). Saturday's run (started by the routine's kick) builds it a day early, since
+    GitHub's Sunday clock is unreliable (on 2026-11-29 it ran 8.5 hours late); Sunday's run is the backup."""
     import subprocess
     import sys
     now = dt.datetime.now(dt.timezone.utc)
-    start = now.astimezone(ATHENS).date() + dt.timedelta(days=1)
+    today_d = now.astimezone(ATHENS).date()
+    start = today_d + dt.timedelta(days=7 - today_d.weekday())  # the coming Monday
     folder = ROOT / "maps" / season / f"greek-{start}"
     if (folder / "map.json").exists():
         print(f"Already picked: {folder.relative_to(ROOT)}")
@@ -497,8 +500,8 @@ def pick_week(season):
         print(folder.relative_to(ROOT))
     queue = [sys.executable, str(ROOT / "scripts" / "publish_queue.py")]
     if folder.relative_to(ROOT).as_posix() not in subprocess.run(queue + ["list"], capture_output=True, text=True).stdout:
-        today = now.astimezone(ATHENS).strftime("%Y-%m-%d")
-        subprocess.run(queue + ["add", str(folder.relative_to(ROOT)), f"{today} {WEEK_AT}", "--langs", "reel-el"], check=True)
+        sunday = start - dt.timedelta(days=1)
+        subprocess.run(queue + ["add", str(folder.relative_to(ROOT)), f"{sunday} {WEEK_AT}", "--langs", "reel-el"], check=True)
 
 
 def main():
