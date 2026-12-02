@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Olympiacos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "vs ASVEL"
+      },
+      {
+        "tag": "When",
+        "text": "Fri 04 Dec · 21:15 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Sunel Arena"
+      },
+      {
+        "tag": "Form",
+        "text": "Olympiacos 11-3 (1st) · ASVEL 4-10 (19th)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Panathinaikos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Beşiktaş"
+      },
+      {
+        "tag": "When",
+        "text": "Fri 04 Dec · 19:00 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Turkcell Basketball Development Center"
+      },
+      {
+        "tag": "Form",
+        "text": "Panathinaikos 10-4 (3rd) · Beşiktaş 6-8 (15th)"
+      }
+    ]
+  }
+}

@@ -1081,5 +1081,23 @@
       "reel-el"
     ],
     "approved": true
+  },
+  {
+    "story": "nextgame/E2026/oly-150",
+    "when": "2026-12-02T18:00:00+02:00",
+    "langs": [
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "nextgame/E2026/pan-146",
+    "when": "2026-12-02T18:00:00+02:00",
+    "langs": [
+      "reel-el",
+      "x"
+    ],
+    "approved": true
   }
 ]
