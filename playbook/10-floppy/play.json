@@ -1,0 +1,223 @@
+{
+ "number": 10,
+ "start": {
+  "1": [
+   0,
+   820
+  ],
+  "2": [
+   0,
+   30
+  ],
+  "3": [
+   -690,
+   20
+  ],
+  "4": [
+   -230,
+   130
+  ],
+  "5": [
+   230,
+   130
+  ],
+  "x1": [
+   0,
+   720
+  ],
+  "x2": [
+   0,
+   110
+  ],
+  "x3": [
+   -590,
+   70
+  ],
+  "x4": [
+   -170,
+   220
+  ],
+  "x5": [
+   170,
+   220
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2200,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       -110,
+       40
+      ]
+     ],
+     "dur": 700
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       -90,
+       120
+      ]
+     ],
+     "at": 300,
+     "dur": 600
+    }
+   ]
+  },
+  {
+   "dur": 2500,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       60,
+       30
+      ],
+      [
+       310,
+       80
+      ],
+      [
+       480,
+       330
+      ],
+      [
+       560,
+       520
+      ]
+     ],
+     "dur": 1400
+    },
+    {
+     "type": "screen",
+     "who": "5",
+     "path": [
+      [
+       240,
+       150
+      ]
+     ],
+     "at": 150,
+     "dur": 400
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       90,
+       120
+      ],
+      [
+       170,
+       100
+      ]
+     ],
+     "at": 500,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2700,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "2",
+     "at": 150,
+     "dur": 600
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       430,
+       400
+      ]
+     ],
+     "at": 400,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 1000,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #10",
+  "name": "Floppy",
+  "idea": "A shooter, *two screens*, and he picks the side.",
+  "steps": [
+   [
+    "The fake",
+    "*2* starts under the rim, a big on each block. *He fakes left.*"
+   ],
+   [
+    "The run",
+    "*2* cuts back right, off *5's screen*, up to the wing."
+   ],
+   [
+    "The shot",
+    "His defender guessed wrong. *Catch. Three.*"
+   ]
+  ],
+  "whole": "The defender *had to guess.* He guessed wrong.",
+  "pros": [
+   "*The shooter decides*: the defense can only react",
+   "Two sides to cover: *the help is stretched thin*",
+   "If the defender cheats, the bigs *seal for a post-up*"
+  ],
+  "cons": [
+   "The ball *waits at the top* while the play develops",
+   "Needs *a shooter with legs*: it's a lot of running",
+   "A *switch* on the screen takes the shot away"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #10",
+  "name": "Floppy",
+  "idea": "Ένας σουτέρ, *δύο σκριν*, και διαλέγει εκείνος πλευρά.",
+  "steps": [
+   [
+    "Η προσποίηση",
+    "Ο *2* ξεκινά κάτω από το καλάθι, ένας ψηλός σε κάθε πλευρά. *Προσποιείται αριστερά.*"
+   ],
+   [
+    "Το τρέξιμο",
+    "Ο *2* γυρίζει δεξιά, πάνω από *το σκριν του 5*, μέχρι το πλάι."
+   ],
+   [
+    "Το σουτ",
+    "Ο αμυντικός του μάντεψε λάθος. *Πιάνει, τρίποντο.*"
+   ]
+  ],
+  "whole": "Ο αμυντικός *έπρεπε να μαντέψει.* Μάντεψε λάθος.",
+  "pros": [
+   "*Αποφασίζει ο σουτέρ*: η άμυνα μόνο αντιδρά",
+   "Δύο πλευρές να καλυφθούν: *η βοήθεια αραιώνει*",
+   "Αν ο αμυντικός «κλέψει», οι ψηλοί *κλειδώνουν για ποστ απ*"
+  ],
+  "cons": [
+   "Η μπάλα *περιμένει ψηλά* όσο στήνεται το σύστημα",
+   "Θέλει *σουτέρ με πόδια*: πολύ τρέξιμο",
+   "Μια *αλλαγή* στο σκριν παίρνει το σουτ"
+  ]
+ }
+}

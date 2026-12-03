@@ -1,0 +1,244 @@
+{
+ "number": 2,
+ "start": {
+  "1": [
+   0,
+   790
+  ],
+  "2": [
+   -690,
+   20
+  ],
+  "3": [
+   690,
+   20
+  ],
+  "4": [
+   270,
+   470
+  ],
+  "5": [
+   -210,
+   70
+  ],
+  "x1": [
+   0,
+   690
+  ],
+  "x2": [
+   -590,
+   70
+  ],
+  "x3": [
+   590,
+   70
+  ],
+  "x4": [
+   200,
+   370
+  ],
+  "x5": [
+   -150,
+   170
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2200,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "4",
+     "path": [
+      [
+       170,
+       620
+      ],
+      [
+       85,
+       700
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "dribble",
+     "who": "1",
+     "path": [
+      [
+       150,
+       820
+      ],
+      [
+       300,
+       720
+      ],
+      [
+       350,
+       540
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x1",
+     "path": [
+      [
+       25,
+       760
+      ]
+     ],
+     "at": 350,
+     "dur": 700
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       250,
+       330
+      ]
+     ],
+     "at": 500,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2200,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "4",
+     "path": [
+      [
+       20,
+       800
+      ],
+      [
+       -200,
+       790
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       240,
+       380
+      ]
+     ],
+     "at": 300,
+     "dur": 600
+    }
+   ]
+  },
+  {
+   "dur": 2700,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "4",
+     "at": 150,
+     "dur": 520
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       -130,
+       650
+      ]
+     ],
+     "at": 500,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "4",
+     "at": 1000,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #2",
+  "name": "Pick and pop",
+  "idea": "The same screen. But *the big walks away from the rim.*",
+  "steps": [
+   [
+    "The screen",
+    "*4* screens for 1. This time the screener is a shooter."
+   ],
+   [
+    "The drive",
+    "*1* attacks. 4's defender drops back to protect the rim."
+   ],
+   [
+    "The pop",
+    "*4* doesn't roll. He *pops out* behind the arc."
+   ],
+   [
+    "The shot",
+    "His defender is still in the paint. *Pass. Three.*"
+   ]
+  ],
+  "whole": "The roll asks *who guards the rim.* The pop asks *who guards the arc.*",
+  "pros": [
+   "A big who shoots *pulls the rim protector* out of the paint",
+   "It punishes *drop coverage*: the big's defender can't be in two places",
+   "The guard finds *an open lane* once the big has left"
+  ],
+  "cons": [
+   "Only works if the big *can really shoot*",
+   "No roll means *less pressure on the rim*",
+   "A quick *switch* or a hard closeout takes the three away"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #2",
+  "name": "Pick and pop",
+  "idea": "Ίδιο σκριν. Αλλά *ο ψηλός απομακρύνεται από το καλάθι.*",
+  "steps": [
+   [
+    "Το σκριν",
+    "Ο *4* βάζει σκριν στον 1. Αυτή τη φορά ο σκρίνερ είναι σουτέρ."
+   ],
+   [
+    "Η διείσδυση",
+    "Ο *1* επιτίθεται. Ο αμυντικός του 4 πέφτει πίσω να φυλάξει το καλάθι."
+   ],
+   [
+    "Το pop",
+    "Ο *4* δεν ρολάρει. *Ανοίγει* πίσω από τη γραμμή του τριπόντου."
+   ],
+   [
+    "Το σουτ",
+    "Ο αμυντικός του είναι ακόμα στη ρακέτα. *Πάσα, τρίποντο.*"
+   ]
+  ],
+  "whole": "Το ρολάρισμα ρωτά *ποιος φυλάει το καλάθι.* Το pop, *ποιος φυλάει το τρίποντο.*",
+  "pros": [
+   "Ψηλός που σουτάρει *βγάζει τον ψηλό της άμυνας* από τη ρακέτα",
+   "Τιμωρεί την *drop άμυνα*: ο αμυντικός του ψηλού δεν μπορεί να είναι παντού",
+   "Ο γκαρντ βρίσκει *ανοιχτό δρόμο* μόλις φύγει ο ψηλός"
+  ],
+  "cons": [
+   "Δουλεύει μόνο αν ο ψηλός *σουτάρει πραγματικά*",
+   "Χωρίς ρολάρισμα, *λιγότερη πίεση* στο καλάθι",
+   "Μια γρήγορη *αλλαγή* ή ένα καλό κλείσιμο παίρνει το τρίποντο"
+  ]
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "number": 7,
+ "start": {
+  "1": [
+   -320,
+   770
+  ],
+  "2": [
+   -220,
+   60
+  ],
+  "3": [
+   -690,
+   20
+  ],
+  "4": [
+   300,
+   450
+  ],
+  "5": [
+   580,
+   560
+  ],
+  "x1": [
+   -280,
+   670
+  ],
+  "x2": [
+   -150,
+   160
+  ],
+  "x3": [
+   -590,
+   70
+  ],
+  "x4": [
+   230,
+   340
+  ],
+  "x5": [
+   480,
+   470
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "4",
+     "path": [
+      [
+       220,
+       260
+      ],
+      [
+       120,
+       130
+      ]
+     ]
+    },
+    {
+     "type": "screen",
+     "who": "5",
+     "path": [
+      [
+       480,
+       440
+      ],
+      [
+       360,
+       340
+      ]
+     ],
+     "at": 400
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       150,
+       260
+      ]
+     ],
+     "at": 400,
+     "dur": 900
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       380,
+       430
+      ]
+     ],
+     "at": 600,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2600,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       40,
+       60
+      ],
+      [
+       230,
+       190
+      ],
+      [
+       420,
+       390
+      ],
+      [
+       580,
+       560
+      ]
+     ],
+     "dur": 1500
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       40,
+       130
+      ],
+      [
+       200,
+       220
+      ]
+     ],
+     "at": 400,
+     "dur": 1200
+    }
+   ]
+  },
+  {
+   "dur": 2700,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "2",
+     "at": 150,
+     "dur": 650
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       450,
+       470
+      ]
+     ],
+     "at": 400,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 1000,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #7",
+  "name": "Stagger",
+  "idea": "*Two screens in a row*: get past one, the next one is waiting.",
+  "steps": [
+   [
+    "The screens",
+    "*4* and *5* line up: two screens, one after the other."
+   ],
+   [
+    "The run",
+    "*2* runs off both. His defender gets through one, *not two.*"
+   ],
+   [
+    "The shot",
+    "Catch on the wing. *Three.*"
+   ]
+  ],
+  "whole": "Two screens, *one open shooter.*",
+  "pros": [
+   "A defender can fight through one screen, *rarely two*",
+   "The second screener can *slip to the rim* if the defense switches",
+   "Frees *your best shooter* without a dribble"
+  ],
+  "cons": [
+   "Two players busy screening: *fewer threats elsewhere*",
+   "Takes *time to set up* while the shot clock runs",
+   "Smart teams *switch the second screen*"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #7",
+  "name": "Stagger",
+  "idea": "*Δύο σκριν στη σειρά*: περνάς το ένα, σε περιμένει το επόμενο.",
+  "steps": [
+   [
+    "Τα σκριν",
+    "Ο *4* και ο *5* στήνονται: δύο σκριν, το ένα μετά το άλλο."
+   ],
+   [
+    "Το τρέξιμο",
+    "Ο *2* περνά και από τα δύο. Ο αμυντικός του περνά το ένα, *όχι και τα δύο.*"
+   ],
+   [
+    "Το σουτ",
+    "Πιάνει στο πλάι. *Τρίποντο.*"
+   ]
+  ],
+  "whole": "Δύο σκριν, *ένας ελεύθερος σουτέρ.*",
+  "pros": [
+   "Ένας αμυντικός περνά ένα σκριν, *σπάνια δύο*",
+   "Ο δεύτερος σκρίνερ μπορεί να *κόψει στο καλάθι* αν η άμυνα αλλάξει",
+   "Ελευθερώνει *τον καλύτερο σουτέρ* χωρίς ντρίμπλα"
+  ],
+  "cons": [
+   "Δύο παίκτες στα σκριν: *λιγότερες απειλές αλλού*",
+   "Θέλει *χρόνο για να στηθεί*, ενώ το χρονόμετρο τρέχει",
+   "Οι έξυπνες άμυνες *αλλάζουν στο δεύτερο σκριν*"
+  ]
+ }
+}

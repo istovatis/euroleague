@@ -1,0 +1,294 @@
+{
+ "number": 9,
+ "start": {
+  "1": [
+   0,
+   820
+  ],
+  "2": [
+   -480,
+   560
+  ],
+  "3": [
+   690,
+   20
+  ],
+  "4": [
+   -690,
+   20
+  ],
+  "5": [
+   260,
+   500
+  ],
+  "x1": [
+   0,
+   720
+  ],
+  "x2": [
+   -400,
+   470
+  ],
+  "x3": [
+   590,
+   70
+  ],
+  "x4": [
+   -590,
+   70
+  ],
+  "x5": [
+   190,
+   400
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "5",
+     "path": [
+      [
+       170,
+       650
+      ],
+      [
+       85,
+       740
+      ]
+     ]
+    },
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       -260,
+       540
+      ],
+      [
+       -80,
+       470
+      ]
+     ],
+     "at": 300
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       -150,
+       400
+      ]
+     ],
+     "at": 500,
+     "dur": 1000
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "dribble",
+     "who": "1",
+     "path": [
+      [
+       150,
+       850
+      ],
+      [
+       300,
+       750
+      ],
+      [
+       350,
+       590
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x1",
+     "path": [
+      [
+       25,
+       800
+      ]
+     ],
+     "at": 350,
+     "dur": 700
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       170,
+       580
+      ]
+     ],
+     "at": 500,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "2",
+     "path": [
+      [
+       120,
+       500
+      ]
+     ]
+    },
+    {
+     "type": "cut",
+     "who": "5",
+     "path": [
+      [
+       40,
+       520
+      ],
+      [
+       40,
+       170
+      ]
+     ],
+     "at": 650
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       175,
+       545
+      ]
+     ],
+     "at": 700,
+     "dur": 500
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       -20,
+       380
+      ]
+     ],
+     "at": 400,
+     "dur": 800
+    }
+   ]
+  },
+  {
+   "dur": 2600,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "5",
+     "at": 150,
+     "dur": 450
+    },
+    {
+     "type": "slide",
+     "who": "5",
+     "path": [
+      [
+       25,
+       90
+      ]
+     ],
+     "at": 600,
+     "dur": 350
+    },
+    {
+     "type": "shot",
+     "who": "5",
+     "at": 950,
+     "dur": 450,
+     "pts": 2
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #9",
+  "name": "Spain pick and roll",
+  "idea": "A pick and roll *with a screen hidden inside it.*",
+  "steps": [
+   [
+    "The pick",
+    "*5* screens for 1. It looks like the usual pick and roll."
+   ],
+   [
+    "The turn",
+    "*1* turns the corner. 5's defender steps up to the ball."
+   ],
+   [
+    "The back screen",
+    "*2* screens *5's defender* from behind. The screener gets screened."
+   ],
+   [
+    "The finish",
+    "Nobody between 5 and the rim. *Pass. Dunk.*"
+   ]
+  ],
+  "whole": "Three players, *two screens*, one open lane.",
+  "pros": [
+   "*It screens the screener*: the roller's defender never gets back",
+   "If they help on the roll, *the back-screener pops* for three",
+   "Hard to read: *it looks like a normal pick and roll* until it isn't"
+  ],
+  "cons": [
+   "Three players in a small space: *the timing must be perfect*",
+   "A *switch-everything* defense can blunt it",
+   "The back-screener's defender is *free to help* in the paint"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #9",
+  "name": "Spain pick and roll",
+  "idea": "Ένα pick and roll *με ένα κρυφό σκριν μέσα του.*",
+  "steps": [
+   [
+    "Το pick",
+    "Ο *5* βάζει σκριν στον 1. Μοιάζει με το γνωστό pick and roll."
+   ],
+   [
+    "Η στροφή",
+    "Ο *1* περνά από το σκριν. Ο αμυντικός του 5 βγαίνει στην μπάλα."
+   ],
+   [
+    "Το πίσω σκριν",
+    "Ο *2* βάζει σκριν *στον αμυντικό του 5* από πίσω. Ο σκρίνερ δέχεται σκριν."
+   ],
+   [
+    "Το τελείωμα",
+    "Κανείς ανάμεσα στον 5 και το καλάθι. *Πάσα, κάρφωμα.*"
+   ]
+  ],
+  "whole": "Τρεις παίκτες, *δύο σκριν*, ένας ανοιχτός δρόμος.",
+  "pros": [
+   "*Σκριν στον σκρίνερ*: ο αμυντικός του ψηλού δεν γυρίζει ποτέ",
+   "Αν βοηθήσουν στο ρολάρισμα, *ο 2 ανοίγει* για τρίποντο",
+   "Δύσκολο να διαβαστεί: *μοιάζει με απλό pick and roll*"
+  ],
+  "cons": [
+   "Τρεις παίκτες σε μικρό χώρο: *ο συγχρονισμός πρέπει να είναι τέλειος*",
+   "Μια άμυνα που *αλλάζει σε όλα* το μουδιάζει",
+   "Ο αμυντικός του 2 είναι *ελεύθερος να βοηθήσει* στη ρακέτα"
+  ]
+ }
+}

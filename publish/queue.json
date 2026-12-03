@@ -1099,5 +1099,105 @@
       "x"
     ],
     "approved": true
+  },
+  {
+    "story": "playbook/01-pick-and-roll",
+    "when": "2026-12-09T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/02-pick-and-pop",
+    "when": "2026-12-16T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/03-horns",
+    "when": "2026-12-23T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/04-hand-off",
+    "when": "2026-12-30T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/05-pin-down",
+    "when": "2027-01-06T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/06-flare-screen",
+    "when": "2027-01-13T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/07-stagger",
+    "when": "2027-01-20T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/08-backdoor",
+    "when": "2027-01-27T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/09-spain-pick-and-roll",
+    "when": "2027-02-03T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "playbook/10-floppy",
+    "when": "2027-02-10T13:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
   }
 ]

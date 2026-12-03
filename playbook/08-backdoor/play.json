@@ -1,0 +1,199 @@
+{
+ "number": 8,
+ "start": {
+  "1": [
+   0,
+   800
+  ],
+  "2": [
+   560,
+   470
+  ],
+  "3": [
+   -560,
+   470
+  ],
+  "4": [
+   -690,
+   20
+  ],
+  "5": [
+   -245,
+   440
+  ],
+  "x1": [
+   0,
+   700
+  ],
+  "x2": [
+   460,
+   540
+  ],
+  "x3": [
+   -460,
+   400
+  ],
+  "x4": [
+   -590,
+   70
+  ],
+  "x5": [
+   -180,
+   350
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2200,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       590,
+       640
+      ]
+     ],
+     "dur": 800
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       500,
+       690
+      ]
+     ],
+     "at": 400,
+     "dur": 700
+    }
+   ]
+  },
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       480,
+       420
+      ],
+      [
+       120,
+       90
+      ]
+     ],
+     "dur": 1100
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       520,
+       600
+      ]
+     ],
+     "at": 600,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2500,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "2",
+     "at": 50,
+     "dur": 450
+    },
+    {
+     "type": "slide",
+     "who": "2",
+     "path": [
+      [
+       40,
+       40
+      ]
+     ],
+     "at": 500,
+     "dur": 300
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 800,
+     "dur": 450,
+     "pts": 2
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #8",
+  "name": "Backdoor",
+  "idea": "Defend too hard, and *the door opens behind you.*",
+  "steps": [
+   [
+    "The bait",
+    "*2* steps out for the ball. His defender jumps the passing lane."
+   ],
+   [
+    "The cut",
+    "*2* plants and cuts *behind him*, straight to the rim."
+   ],
+   [
+    "The pass",
+    "A bounce pass into the space. *Layup.*"
+   ]
+  ],
+  "whole": "The defense was *too good*, and that's how it lost.",
+  "pros": [
+   "Punishes *aggressive defense*: the harder they deny, the easier it gets",
+   "Needs *no screen*, just timing",
+   "Keeps defenders *honest* for the rest of the game"
+  ],
+  "cons": [
+   "*Timing is everything*: a late pass is a turnover",
+   "Needs *an empty paint* to cut into",
+   "A help defender *at the rim* closes the door"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #8",
+  "name": "Backdoor",
+  "idea": "Μαρκάρεις πολύ σφιχτά, και *η πόρτα ανοίγει πίσω σου.*",
+  "steps": [
+   [
+    "Το δόλωμα",
+    "Ο *2* βγαίνει για την μπάλα. Ο αμυντικός του κλείνει τη γραμμή πάσας."
+   ],
+   [
+    "Το κόψιμο",
+    "Ο *2* κόβει απότομα *πίσω του*, κατευθείαν στο καλάθι."
+   ],
+   [
+    "Η πάσα",
+    "Γκελ πάσα στο κενό. *Λέι απ.*"
+   ]
+  ],
+  "whole": "Η άμυνα ήταν *πολύ καλή*, και γι' αυτό έχασε.",
+  "pros": [
+   "Τιμωρεί την *επιθετική άμυνα*: όσο πιο σφιχτά, τόσο πιο εύκολα",
+   "Δεν θέλει *κανένα σκριν*, μόνο συγχρονισμό",
+   "Κρατά τους αμυντικούς *σε επιφυλακή* για όλο το παιχνίδι"
+  ],
+  "cons": [
+   "*Όλα είναι θέμα χρόνου*: αργή πάσα σημαίνει λάθος",
+   "Θέλει *άδεια ρακέτα* για να κόψεις",
+   "Ένας βοηθός *κάτω από το καλάθι* κλείνει την πόρτα"
+  ]
+ }
+}

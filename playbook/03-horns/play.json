@@ -1,0 +1,271 @@
+{
+ "number": 3,
+ "start": {
+  "1": [
+   0,
+   800
+  ],
+  "2": [
+   -690,
+   20
+  ],
+  "3": [
+   690,
+   20
+  ],
+  "4": [
+   -245,
+   440
+  ],
+  "5": [
+   245,
+   440
+  ],
+  "x1": [
+   0,
+   700
+  ],
+  "x2": [
+   -590,
+   70
+  ],
+  "x3": [
+   590,
+   70
+  ],
+  "x4": [
+   -190,
+   340
+  ],
+  "x5": [
+   190,
+   340
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2200,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "5",
+     "path": [
+      [
+       160,
+       620
+      ],
+      [
+       85,
+       715
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "dribble",
+     "who": "1",
+     "path": [
+      [
+       150,
+       830
+      ],
+      [
+       300,
+       730
+      ],
+      [
+       350,
+       550
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x1",
+     "path": [
+      [
+       25,
+       775
+      ]
+     ],
+     "at": 350,
+     "dur": 700
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       280,
+       420
+      ]
+     ],
+     "at": 500,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "5",
+     "path": [
+      [
+       110,
+       480
+      ],
+      [
+       50,
+       170
+      ]
+     ]
+    },
+    {
+     "type": "cut",
+     "who": "4",
+     "path": [
+      [
+       -380,
+       560
+      ],
+      [
+       -470,
+       640
+      ]
+     ],
+     "at": 350
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       -60,
+       210
+      ]
+     ],
+     "at": 300,
+     "dur": 900
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       300,
+       450
+      ]
+     ],
+     "at": 200,
+     "dur": 600
+    }
+   ]
+  },
+  {
+   "dur": 2800,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "4",
+     "at": 150,
+     "dur": 650
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       -340,
+       540
+      ]
+     ],
+     "at": 600,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "4",
+     "at": 1150,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #3",
+  "name": "Horns",
+  "idea": "Two bigs, *two screens*, one question the defense can't answer.",
+  "steps": [
+   [
+    "The choice",
+    "Two bigs at the elbows. *1 picks a side*: 5 comes up to screen."
+   ],
+   [
+    "The turn",
+    "*1* comes off the screen. The defense starts to shift."
+   ],
+   [
+    "Dive and pop",
+    "*5 dives* to the rim, *4 pops* to the arc. Never the same thing."
+   ],
+   [
+    "The shot",
+    "4's defender helped on the dive. *Skip pass. Three.*"
+   ]
+  ],
+  "whole": "One big *goes to the rim*, the other *goes to the arc.*",
+  "pros": [
+   "*Two screeners*: the guard picks the side the defense isn't ready for",
+   "Dive and pop at once *stretch the defense both ways*",
+   "The empty paint opens *a dozen variations* from the same start"
+  ],
+  "cons": [
+   "Everyone knows the shape: *the defense reads it early*",
+   "Needs *a big who can shoot* to make the pop a threat",
+   "Two bigs up high leave *nobody on the offensive glass*"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #3",
+  "name": "Horns",
+  "idea": "Δύο ψηλοί, *δύο σκριν*, μία ερώτηση χωρίς απάντηση για την άμυνα.",
+  "steps": [
+   [
+    "Η επιλογή",
+    "Δύο ψηλοί στα elbows. *Ο 1 διαλέγει πλευρά*: ο 5 ανεβαίνει για σκριν."
+   ],
+   [
+    "Η στροφή",
+    "Ο *1* περνά από το σκριν. Η άμυνα αρχίζει να μετακινείται."
+   ],
+   [
+    "Βουτιά και pop",
+    "Ο *5 βουτάει* στο καλάθι, ο *4 ανοίγει* στο τρίποντο. Ποτέ το ίδιο."
+   ],
+   [
+    "Το σουτ",
+    "Ο αμυντικός του 4 βοήθησε στη βουτιά. *Skip πάσα, τρίποντο.*"
+   ]
+  ],
+  "whole": "Ο ένας ψηλός *πάει στο καλάθι*, ο άλλος *στο τρίποντο.*",
+  "pros": [
+   "*Δύο σκρίνερ*: ο γκαρντ διαλέγει την πλευρά που η άμυνα δεν περιμένει",
+   "Βουτιά και pop μαζί *τεντώνουν την άμυνα* προς δύο μεριές",
+   "Από το ίδιο ξεκίνημα βγαίνουν *δεκάδες παραλλαγές*"
+  ],
+  "cons": [
+   "Όλοι ξέρουν το σχήμα: *η άμυνα το διαβάζει νωρίς*",
+   "Χρειάζεται *ψηλό που σουτάρει* για να απειλεί το pop",
+   "Με δύο ψηλούς ψηλά, *κανείς στο επιθετικό ριμπάουντ*"
+  ]
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "number": 5,
+ "start": {
+  "1": [
+   -320,
+   770
+  ],
+  "2": [
+   240,
+   60
+  ],
+  "3": [
+   -690,
+   20
+  ],
+  "4": [
+   300,
+   450
+  ],
+  "5": [
+   -220,
+   70
+  ],
+  "x1": [
+   -280,
+   670
+  ],
+  "x2": [
+   190,
+   130
+  ],
+  "x3": [
+   -590,
+   70
+  ],
+  "x4": [
+   230,
+   360
+  ],
+  "x5": [
+   -160,
+   170
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "4",
+     "path": [
+      [
+       280,
+       300
+      ],
+      [
+       250,
+       200
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x4",
+     "path": [
+      [
+       160,
+       300
+      ]
+     ],
+     "at": 400,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       360,
+       260
+      ],
+      [
+       470,
+       420
+      ],
+      [
+       560,
+       540
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       270,
+       140
+      ]
+     ],
+     "at": 300,
+     "dur": 800
+    }
+   ]
+  },
+  {
+   "dur": 2700,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "2",
+     "at": 150,
+     "dur": 600
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       430,
+       430
+      ]
+     ],
+     "at": 400,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 950,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #5",
+  "name": "Pin down",
+  "idea": "A screen *away from the ball*, set downhill, to free a shooter.",
+  "steps": [
+   [
+    "The screen",
+    "*4* runs down and screens 2's defender, facing the baseline."
+   ],
+   [
+    "The escape",
+    "*2* sprints up off the screen to the wing."
+   ],
+   [
+    "The shot",
+    "Catch and shoot. *His defender is still at the baseline.*"
+   ]
+  ],
+  "whole": "The ball stayed put. *The shooter moved.*",
+  "pros": [
+   "Frees a shooter *without anyone dribbling*",
+   "The screener can *seal his man* for an easy post entry",
+   "The defender has to fight *a screen he can't see coming*"
+  ],
+  "cons": [
+   "Needs *a perfect pass* on time, often across the court",
+   "A defender who *goes under* the screen cuts off the curl",
+   "*A moving screen* gives the ball away"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #5",
+  "name": "Pin down",
+  "idea": "Ένα σκριν *μακριά από την μπάλα*, προς τα κάτω, για να ελευθερώσει τον σουτέρ.",
+  "steps": [
+   [
+    "Το σκριν",
+    "Ο *4* κατεβαίνει και βάζει σκριν στον αμυντικό του 2, με την πλάτη στη βασική."
+   ],
+   [
+    "Η απόδραση",
+    "Ο *2* ανεβαίνει με φόρα πάνω από το σκριν, στο πλάι."
+   ],
+   [
+    "Το σουτ",
+    "Πιάνει και σουτάρει. *Ο αμυντικός του είναι ακόμα στη βασική.*"
+   ]
+  ],
+  "whole": "Η μπάλα έμεινε στη θέση της. *Ο σουτέρ κινήθηκε.*",
+  "pros": [
+   "Ελευθερώνει σουτέρ *χωρίς καμία ντρίμπλα*",
+   "Ο σκρίνερ μπορεί να *κλειδώσει τον αμυντικό του* για εύκολη πάσα στο ποστ",
+   "Ο αμυντικός παλεύει με *ένα σκριν που δεν βλέπει*"
+  ],
+  "cons": [
+   "Θέλει *τέλεια πάσα* την ώρα που πρέπει, συχνά από την άλλη άκρη",
+   "Ένας αμυντικός που *περνά από κάτω* κόβει τον δρόμο",
+   "Ένα *κινούμενο σκριν* χαρίζει την μπάλα"
+  ]
+ }
+}

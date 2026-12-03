@@ -1,0 +1,242 @@
+{
+ "number": 4,
+ "start": {
+  "1": [
+   -560,
+   460
+  ],
+  "2": [
+   690,
+   20
+  ],
+  "3": [
+   -690,
+   20
+  ],
+  "4": [
+   -220,
+   70
+  ],
+  "5": [
+   300,
+   720
+  ],
+  "x1": [
+   -460,
+   390
+  ],
+  "x2": [
+   600,
+   70
+  ],
+  "x3": [
+   -590,
+   70
+  ],
+  "x4": [
+   -160,
+   170
+  ],
+  "x5": [
+   250,
+   620
+  ]
+ },
+ "ball": "5",
+ "steps": [
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "dribble",
+     "who": "5",
+     "path": [
+      [
+       400,
+       660
+      ],
+      [
+       460,
+       610
+      ]
+     ]
+    },
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       700,
+       250
+      ],
+      [
+       650,
+       440
+      ]
+     ],
+     "at": 300
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       600,
+       330
+      ]
+     ],
+     "at": 450,
+     "dur": 1000
+    },
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       400,
+       520
+      ]
+     ],
+     "at": 300,
+     "dur": 900
+    }
+   ]
+  },
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       560,
+       560
+      ],
+      [
+       420,
+       760
+      ]
+     ],
+     "at": 200,
+     "dur": 1100
+    },
+    {
+     "type": "pass",
+     "from": "5",
+     "to": "2",
+     "at": 700,
+     "dur": 160
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       540,
+       520
+      ]
+     ],
+     "at": 400,
+     "dur": 800
+    },
+    {
+     "type": "screen",
+     "who": "5",
+     "path": [
+      [
+       480,
+       620
+      ]
+     ],
+     "at": 650,
+     "dur": 300
+    }
+   ]
+  },
+  {
+   "dur": 2600,
+   "actions": [
+    {
+     "type": "slide",
+     "who": "x5",
+     "path": [
+      [
+       430,
+       660
+      ]
+     ],
+     "at": 0,
+     "dur": 600
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 500,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #4",
+  "name": "Hand-off",
+  "idea": "A pick and roll *without the dribble*: the big hands it over.",
+  "steps": [
+   [
+    "The setup",
+    "*5* brings the ball out. *2* lifts from the corner."
+   ],
+   [
+    "The hand-off",
+    "*2* takes the ball from 5's hands. 5's body becomes the screen."
+   ],
+   [
+    "The shot",
+    "2's defender is stuck behind the big. *Three.*"
+   ]
+  ],
+  "whole": "The pass and the screen *in one move.*",
+  "pros": [
+   "Pass and screen *at the same time*: the defense has no time to set",
+   "Made for shooters *coming off it at full speed*",
+   "A big who can handle becomes *the hub of the offense*"
+  ],
+  "cons": [
+   "Easy to *switch*: the two are already side by side",
+   "A defender who *jumps the hand-off* can steal it",
+   "Slow if the big *can't dribble or pass*"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #4",
+  "name": "Hand-off",
+  "idea": "Ένα pick and roll *χωρίς ντρίμπλα*: ο ψηλός δίνει την μπάλα στο χέρι.",
+  "steps": [
+   [
+    "Το στήσιμο",
+    "Ο *5* βγάζει την μπάλα ψηλά. Ο *2* ανεβαίνει από τη γωνία."
+   ],
+   [
+    "Το hand-off",
+    "Ο *2* παίρνει την μπάλα από τα χέρια του 5. Το σώμα του 5 γίνεται σκριν."
+   ],
+   [
+    "Το σουτ",
+    "Ο αμυντικός του 2 κολλάει πίσω από τον ψηλό. *Τρίποντο.*"
+   ]
+  ],
+  "whole": "Πάσα και σκριν *σε μία κίνηση.*",
+  "pros": [
+   "Πάσα και σκριν *μαζί*: η άμυνα δεν προλαβαίνει να στηθεί",
+   "Ιδανικό για σουτέρ που *έρχονται με φόρα*",
+   "Ένας ψηλός με χέρια γίνεται *το κέντρο της επίθεσης*"
+  ],
+  "cons": [
+   "Εύκολη *αλλαγή*: οι δύο είναι ήδη δίπλα δίπλα",
+   "Ένας αμυντικός που *προλαβαίνει το hand-off* κλέβει την μπάλα",
+   "Αργό, αν ο ψηλός *δεν ντριμπλάρει ή δεν πασάρει*"
+  ]
+ }
+}

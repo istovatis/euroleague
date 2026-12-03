@@ -1,0 +1,189 @@
+{
+ "number": 6,
+ "start": {
+  "1": [
+   560,
+   450
+  ],
+  "2": [
+   60,
+   790
+  ],
+  "3": [
+   -690,
+   20
+  ],
+  "4": [
+   -245,
+   440
+  ],
+  "5": [
+   230,
+   60
+  ],
+  "x1": [
+   470,
+   380
+  ],
+  "x2": [
+   120,
+   690
+  ],
+  "x3": [
+   -590,
+   70
+  ],
+  "x4": [
+   -180,
+   350
+  ],
+  "x5": [
+   170,
+   80
+  ]
+ },
+ "ball": "1",
+ "steps": [
+  {
+   "dur": 2300,
+   "actions": [
+    {
+     "type": "screen",
+     "who": "4",
+     "path": [
+      [
+       -120,
+       580
+      ],
+      [
+       25,
+       660
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 2400,
+   "actions": [
+    {
+     "type": "cut",
+     "who": "2",
+     "path": [
+      [
+       -200,
+       820
+      ],
+      [
+       -560,
+       580
+      ]
+     ]
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       70,
+       720
+      ]
+     ],
+     "at": 300,
+     "dur": 600
+    }
+   ]
+  },
+  {
+   "dur": 2800,
+   "actions": [
+    {
+     "type": "pass",
+     "from": "1",
+     "to": "2",
+     "at": 150,
+     "dur": 700
+    },
+    {
+     "type": "slide",
+     "who": "x2",
+     "path": [
+      [
+       -400,
+       560
+      ]
+     ],
+     "at": 500,
+     "dur": 1000
+    },
+    {
+     "type": "shot",
+     "who": "2",
+     "at": 1150,
+     "dur": 520,
+     "pts": 3
+    }
+   ]
+  }
+ ],
+ "en": {
+  "kicker": "Playbook · #6",
+  "name": "Flare screen",
+  "idea": "The shooter runs *away from the ball*, and that's the point.",
+  "steps": [
+   [
+    "The screen",
+    "*4* comes up and screens 2's defender on his blind side."
+   ],
+   [
+    "The fade",
+    "*2* drifts *away from the ball* to the open wing."
+   ],
+   [
+    "The skip",
+    "A skip pass over the defense. *Open three.*"
+   ]
+  ],
+  "whole": "Every defender was *watching the ball.*",
+  "pros": [
+   "Defenders *watch the ball*: nobody sees the screen coming",
+   "Creates threes on the *weak side*, far from the help",
+   "Pairs perfectly with *a drive on the other side*"
+  ],
+  "cons": [
+   "Needs *a passer who sees the skip* across the court",
+   "A long pass gives *time to close out*",
+   "Easy to *switch* if the screener's defender stays home"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #6",
+  "name": "Flare screen",
+  "idea": "Ο σουτέρ τρέχει *μακριά από την μπάλα*, και αυτό είναι το νόημα.",
+  "steps": [
+   [
+    "Το σκριν",
+    "Ο *4* ανεβαίνει και βάζει σκριν στον αμυντικό του 2, από την τυφλή του πλευρά."
+   ],
+   [
+    "Το flare",
+    "Ο *2* ανοίγει *μακριά από την μπάλα*, στο ελεύθερο πλάι."
+   ],
+   [
+    "Το skip",
+    "Skip πάσα πάνω από την άμυνα. *Ελεύθερο τρίποντο.*"
+   ]
+  ],
+  "whole": "Όλη η άμυνα *κοίταζε την μπάλα.*",
+  "pros": [
+   "Οι αμυντικοί *κοιτάνε την μπάλα*: κανείς δεν βλέπει το σκριν",
+   "Τρίποντα στην *αδύναμη πλευρά*, μακριά από τη βοήθεια",
+   "Δένει τέλεια με *διείσδυση στην άλλη πλευρά*"
+  ],
+  "cons": [
+   "Θέλει *πασέρ που βλέπει το skip* σε όλο το γήπεδο",
+   "Η μεγάλη πάσα δίνει *χρόνο για κλείσιμο*",
+   "Εύκολη *αλλαγή* αν ο αμυντικός του σκρίνερ μείνει στη θέση του"
+  ]
+ }
+}

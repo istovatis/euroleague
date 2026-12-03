@@ -1,0 +1,74 @@
+{
+ "number": 1,
+ "start": {
+  "1": [0, 790], "2": [-690, 20], "3": [690, 20], "4": [-560, 470], "5": [270, 470],
+  "x1": [0, 690], "x2": [-590, 70], "x3": [590, 70], "x4": [-440, 370], "x5": [200, 370]
+ },
+ "ball": "1",
+ "steps": [
+  {"dur": 2200, "actions": [
+   {"type": "screen", "who": "5", "path": [[170, 620], [85, 700]]}
+  ]},
+  {"dur": 2400, "actions": [
+   {"type": "dribble", "who": "1", "path": [[150, 820], [300, 720], [350, 560]]},
+   {"type": "slide", "who": "x1", "path": [[25, 760]], "at": 350, "dur": 700},
+   {"type": "slide", "who": "x5", "path": [[290, 450]], "at": 500, "dur": 900}
+  ]},
+  {"dur": 2200, "actions": [
+   {"type": "cut", "who": "5", "path": [[120, 480], [50, 170]]},
+   {"type": "slide", "who": "x5", "path": [[320, 470]], "at": 200, "dur": 700},
+   {"type": "slide", "who": "x1", "path": [[200, 650]], "at": 250, "dur": 1100},
+   {"type": "slide", "who": "1", "path": [[360, 540]], "at": 200, "dur": 600}
+  ]},
+  {"dur": 2700, "actions": [
+   {"type": "pass", "from": "1", "to": "5", "at": 150, "dur": 420},
+   {"type": "slide", "who": "x4", "path": [[-170, 170]], "at": 250, "dur": 1100},
+   {"type": "slide", "who": "5", "path": [[25, 90]], "at": 600, "dur": 400},
+   {"type": "shot", "who": "5", "at": 1050, "dur": 450, "pts": 2}
+  ]}
+ ],
+ "en": {
+  "kicker": "Playbook · #1",
+  "name": "Pick and roll",
+  "idea": "Two players, one screen, and *the defense has to choose.*",
+  "steps": [
+   ["The screen", "*5* plants a screen on 1's defender."],
+   ["The turn", "*1* turns the corner. His defender is stuck behind the big."],
+   ["The roll", "*5* rolls to the rim while his defender steps up to stop the ball."],
+   ["The pass", "Two defenders on 1, nobody on 5. *Pass. Layup.*"]
+  ],
+  "whole": "One screen, *two problems* for the defense.",
+  "pros": [
+   "Your *best two players* in one action",
+   "The defense gives up something: *the shot, the drive or the roll*",
+   "With good spacing, every help leaves *a corner three open*"
+  ],
+  "cons": [
+   "Everyone sees it coming: *every scouting report* starts here",
+   "A clean *switch* kills it, if the big can stay with the guard",
+   "The other three can end up *just watching*"
+  ]
+ },
+ "el": {
+  "kicker": "Playbook · #1",
+  "name": "Pick and roll",
+  "idea": "Δύο παίκτες, ένα σκριν, και *η άμυνα πρέπει να διαλέξει.*",
+  "steps": [
+   ["Το σκριν", "Ο *5* στήνει σκριν στον αμυντικό του 1."],
+   ["Η στροφή", "Ο *1* περνά από το σκριν. Ο αμυντικός του κολλάει στον ψηλό."],
+   ["Το ρολάρισμα", "Ο *5* ρολάρει στο καλάθι, ενώ ο αμυντικός του βγαίνει στην μπάλα."],
+   ["Η πάσα", "Δύο αμυντικοί στον 1, κανείς στον 5. *Πάσα, λέι απ.*"]
+  ],
+  "whole": "Ένα σκριν, *δύο προβλήματα* για την άμυνα.",
+  "pros": [
+   "Οι *δύο καλύτεροι παίκτες* σε μία φάση",
+   "Η άμυνα κάτι θα αφήσει: *σουτ, διείσδυση ή ρολάρισμα*",
+   "Με σωστές αποστάσεις, κάθε βοήθεια αφήνει *ελεύθερο τρίποντο στη γωνία*"
+  ],
+  "cons": [
+   "Όλοι το περιμένουν: *κάθε σκάουτινγκ* ξεκινά από εδώ",
+   "Μια καθαρή *αλλαγή* το ακυρώνει, αν ο ψηλός μένει με τον γκαρντ",
+   "Οι άλλοι τρεις μπορεί να μείνουν *θεατές*"
+  ]
+ }
+}

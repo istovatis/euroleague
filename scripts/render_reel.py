@@ -185,7 +185,8 @@ def render(story, lang):
     if (folder / "lineup.json").exists():  # Lineup of the week: its own scene (lineup.py), players arriving PG to C
         import lineup
         doc, total = lineup.reel_document(folder, lang)
-    elif any((folder / f).exists() for f in ("mvp.json", "shots.json", "race.json", "map.json", "crowds.json", "specialists.json")):
+    elif any((folder / f).exists() for f in ("mvp.json", "shots.json", "race.json", "map.json", "crowds.json", "specialists.json",
+                                             "play.json")):
         # Scenes with their own sound: the MVP of the round (mvp.py, spotlights find the player), the shot chart
         # (shotchart.py, every shot of his night), the season leaders race (race.py) and the next round on the map
         # (roundmap.py), the round's biggest crowds (crowds.py) and the season's specialists (specialists.py)
@@ -199,6 +200,8 @@ def render(story, lang):
             import crowds as scene
         elif (folder / "specialists.json").exists():
             import specialists as scene
+        elif (folder / "play.json").exists():  # the Playbook (playbook.py): one basketball system, seen from above
+            import playbook as scene
         else:
             import roundmap as scene
         doc, total = scene.reel_document(folder, lang)
