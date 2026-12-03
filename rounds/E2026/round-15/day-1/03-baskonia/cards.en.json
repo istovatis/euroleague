@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["BAS", 89, "TEL", 64],
+      "kicker": "Rout in Vitoria",
+      "title": "Last in the table.\n*Nobody told Baskonia.*",
+      "subtitle": "Baskonia · two wins in a row"
+    },
+    {
+      "type": "score",
+      "badges": ["BAS", "TEL"],
+      "kicker": "Final · Buesa Arena, Vitoria",
+      "sides": [
+        {"team": "Baskonia", "score": 89, "won": true},
+        {"team": "Maccabi", "score": 64, "won": false}
+      ],
+      "note": "Maccabi scored 10 in the 1st quarter. Baskonia pulled away with 27 in the 3rd.",
+      "lines": [
+        ["Perrin", "15 pts · 7/7 2PT · 23 PIR"],
+        ["Duarte", "16 pts · 3/4 3PT · +19"],
+        ["Sorkin (MTA)", "16 pts"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Maccabi",
+      "title": "Maccabi came to Vitoria.\n*They never showed up.*",
+      "subtitle": "Baskonia 3-12 · Maccabi 4-11"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["BAS", "TEL"],
+    "kicker": "Rout in Vitoria",
+    "sides": [
+      {"team": "Baskonia", "score": 89, "won": true},
+      {"team": "Maccabi", "score": 64, "won": false}
+    ],
+    "note": "Maccabi held to 10 in the 1st quarter. Baskonia 3-12.",
+    "lines": [
+      ["Perrin", "15 pts · 7/7 2PT"],
+      ["Duarte", "16 pts · +19"]
+    ]
+  }
+}

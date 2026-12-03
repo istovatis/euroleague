@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["IST", 78, "PAM", 79],
+      "kicker": "Road win in Istanbul",
+      "title": "Valencia lost at home last round.\n*They answered in Istanbul.*",
+      "subtitle": "Valencia · won by the slimmest margin"
+    },
+    {
+      "type": "score",
+      "badges": ["IST", "PAM"],
+      "kicker": "Final · Istanbul",
+      "sides": [
+        {"team": "Efes", "score": 78, "won": false},
+        {"team": "Valencia", "score": 79, "won": true}
+      ],
+      "note": "63-62 Valencia after three. The 4th quarter ended 16-16.",
+      "lines": [
+        ["Shorts", "20 pts · 6 ast · 3 stl"],
+        ["Taylor", "13 pts · 3/3 2PT"],
+        ["Malcolm (EFS)", "16 pts · 10 reb · 26 PIR"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Efes",
+      "title": "Efes matched them basket for basket.\n*It wasn't enough.*",
+      "subtitle": "Valencia 11-4 · Efes 6-9"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["IST", "PAM"],
+    "kicker": "Won by one",
+    "sides": [
+      {"team": "Efes", "score": 78, "won": false},
+      {"team": "Valencia", "score": 79, "won": true}
+    ],
+    "note": "63-62 after three, 16-16 in the 4th. Valencia 11-4.",
+    "lines": [
+      ["Shorts", "20 pts · 6 ast · 3 stl"],
+      ["Malcolm (EFS)", "16 pts · 10 reb"]
+    ]
+  }
+}
