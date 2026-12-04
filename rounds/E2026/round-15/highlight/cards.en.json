@@ -1,0 +1,47 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "kicker": "Round 15",
+      "title": "Round 15 belonged to the Greek giants.\n*Olympiacos first, Panathinaikos second.*",
+      "subtitle": "Olympiacos · Panathinaikos · the top two"
+    },
+    {
+      "type": "score",
+      "badges": ["VIR", "ULK"],
+      "kicker": "Player of the round · PIR",
+      "sides": [
+        {"team": "Aliou Diarra", "score": 32, "won": true},
+        {"team": "Will Clyburn", "score": 31, "won": false}
+      ],
+      "note": "21 points, 7/9 from two, 7/7 from the line. Virtus still lost to Partizan.",
+      "lines": [
+        ["Diarra (VIR)", "21 pts · 8 reb · 7/7 FT"],
+        ["Clyburn (ULK)", "24 pts · 4/9 3PT · 8/8 FT"]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "The table after Round 15",
+      "items": [
+        {"tag": "1 · 12-3", "text": "Olympiacos · *Still alone on top*"},
+        {"tag": "2 · 11-4", "text": "Panathinaikos · *Up 1, won in Istanbul*"},
+        {"tag": "3 · 11-4", "text": "Valencia · *Down 1, despite a win*"},
+        {"tag": "4 · 10-5", "text": "Fenerbahçe · *Holding 4th*"},
+        {"tag": "8 · 9-6", "text": "Paris · *Up 3, five wins in a row*"}
+      ]
+    }
+  ],
+  "x": {
+    "type": "list",
+    "kicker": "Round 15 · the table",
+    "items": [
+      {"tag": "1 · 12-3", "text": "Olympiacos · *Alone on top*"},
+      {"tag": "2 · 11-4", "text": "Panathinaikos · *Up to second*"},
+      {"tag": "8 · 9-6", "text": "Paris · *Up 3*"},
+      {"tag": "MVP", "text": "Aliou Diarra · *32 PIR*"}
+    ]
+  }
+}

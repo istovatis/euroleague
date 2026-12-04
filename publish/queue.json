@@ -1140,6 +1140,54 @@
     "notified": "auto-approved"
   },
   {
+    "story": "rounds/E2026/round-15/day-2/01-dubai",
+    "when": "2026-12-04T23:46:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-15/day-2/02-olympiacos",
+    "when": "2026-12-04T23:47:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-15/day-2/03-panathinaikos",
+    "when": "2026-12-04T23:48:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-15/highlight",
+    "when": "2026-12-05T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/01-pick-and-roll",
     "when": "2026-12-09T13:00:00+02:00",
     "langs": [

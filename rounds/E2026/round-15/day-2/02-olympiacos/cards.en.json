@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["OLY", 97, "ASV", 81],
+      "kicker": "Fournier's night",
+      "title": "Evan Fournier ran the show.\n*Olympiacos stay alone on top.*",
+      "subtitle": "Evan Fournier · Olympiacos"
+    },
+    {
+      "type": "score",
+      "badges": ["OLY", "ASV"],
+      "kicker": "Final · Piraeus",
+      "sides": [
+        {"team": "Olympiacos", "score": 97, "won": true},
+        {"team": "ASVEL", "score": 81, "won": false}
+      ],
+      "note": "43-36 at the half. Then Olympiacos won the 3rd quarter 35-16.",
+      "lines": [
+        ["Fournier", "18 pts · 9 ast · 28 PIR · +30"],
+        ["Hall", "14 pts · 5/6 2PT"],
+        ["Besson (ASV)", "22 pts · 5/7 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Fournier",
+      "title": "Nine assists. Zero turnovers.\n*Fournier didn't waste a single ball.*",
+      "subtitle": "Olympiacos 12-3 · alone on top"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["OLY", "ASV"],
+    "kicker": "Fournier's night",
+    "sides": [
+      {"team": "Olympiacos", "score": 97, "won": true},
+      {"team": "ASVEL", "score": 81, "won": false}
+    ],
+    "note": "35-16 in the 3rd quarter.",
+    "lines": [
+      ["Fournier", "18 pts · 9 ast · 0 TO · 28 PIR"],
+      ["Olympiacos", "12-3, alone on top"]
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["BES", 72, "PAN", 84],
+      "kicker": "Road win in Istanbul",
+      "title": "Panathinaikos were behind at the break.\n*The second half was all green.*",
+      "subtitle": "Panathinaikos · up to second"
+    },
+    {
+      "type": "score",
+      "badges": ["BES", "PAN"],
+      "kicker": "Final · Istanbul",
+      "sides": [
+        {"team": "Besiktas", "score": 72, "won": false},
+        {"team": "Panathinaikos", "score": 84, "won": true}
+      ],
+      "note": "Besiktas led 41-35 at the half. Panathinaikos won the second half 49-31.",
+      "lines": [
+        ["Francisco", "21 pts · 4 ast · +17"],
+        ["Bonga", "14 pts · 6/6 FT · 23 PIR"],
+        ["Zizic (BES)", "13 pts · 5/6 2PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Panathinaikos",
+      "title": "Behind at half-time in Istanbul.\n*Second in the table at the final buzzer.*",
+      "subtitle": "Panathinaikos 11-4 · Besiktas 6-9"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["BES", "PAN"],
+    "kicker": "Road win in Istanbul",
+    "sides": [
+      {"team": "Besiktas", "score": 72, "won": false},
+      {"team": "Panathinaikos", "score": 84, "won": true}
+    ],
+    "note": "Besiktas led 41-35 at the half. Panathinaikos won the second half 49-31.",
+    "lines": [
+      ["Francisco", "21 pts · 4 ast"],
+      ["Bonga", "14 pts · 6/6 FT · 23 PIR"]
+    ]
+  }
+}

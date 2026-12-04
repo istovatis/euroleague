@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 15",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["ZAL", 90, "DUB", 109],
+      "kicker": "Storm in Kaunas",
+      "title": "Dubai walked into Kaunas\n*and silenced it by half-time.*",
+      "subtitle": "Dubai · a statement on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["ZAL", "DUB"],
+      "kicker": "Final · Zalgirio Arena, Kaunas",
+      "sides": [
+        {"team": "Zalgiris", "score": 90, "won": false},
+        {"team": "Dubai", "score": 109, "won": true}
+      ],
+      "note": "Dubai led 31-17 after the 1st quarter, 57-32 at the half and 91-64 after three. Seven Dubai players scored in double figures.",
+      "lines": [
+        ["Shengelia", "18 pts · 24 PIR in 18 min · +30"],
+        ["Okobo", "13 pts · 6 ast · +19"],
+        ["Edwards (ZAL)", "22 pts · 5/11 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Zalgiris",
+      "title": "Zalgiris have lost three in a row.\n*Now they're out of the top 10.*",
+      "subtitle": "Dubai 10-5 · Zalgiris 8-7"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["ZAL", "DUB"],
+    "kicker": "Storm in Kaunas",
+    "sides": [
+      {"team": "Zalgiris", "score": 90, "won": false},
+      {"team": "Dubai", "score": 109, "won": true}
+    ],
+    "note": "57-32 at the half, 91-64 after three.",
+    "lines": [
+      ["Shengelia", "18 pts · 24 PIR in 18 min"],
+      ["Dubai", "Seven players in double figures"]
+    ]
+  }
+}
