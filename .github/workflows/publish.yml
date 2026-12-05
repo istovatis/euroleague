@@ -40,6 +40,7 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
       - name: Publish due posts
         env:
           IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}

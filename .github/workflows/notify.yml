@@ -38,6 +38,7 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
           if [ "${{ inputs.test }}" = "true" ]; then python3 scripts/notify_drafts.py notify --test; exit 0; fi
           python3 scripts/notify_drafts.py notify | tee /tmp/notify.log
           # Posts queued already approved (the MVP Reels, the Lineup, the next-game posts): start the publisher now rather

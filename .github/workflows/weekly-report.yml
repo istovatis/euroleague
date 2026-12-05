@@ -48,6 +48,7 @@ jobs:
           cd private-reports
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
           git add .
           git commit -q -m "Weekly report $(date -u +%F)"
           git push -q origin HEAD

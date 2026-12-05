@@ -42,6 +42,7 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
           dow=$(TZ=Europe/Athens date +%u)
           if [ "$dow" != 7 ]; then python3 scripts/roundmap.py pick; fi
           if [ "$dow" -ge 6 ]; then python3 scripts/roundmap.py greek; fi

@@ -47,6 +47,7 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
           if [ "${{ github.event_name }}" = "push" ]; then
             folders=$(git diff --name-only HEAD~1 HEAD -- 'countdowns/**/clip.mp4' | xargs -r -n1 dirname | sort -u)
           else

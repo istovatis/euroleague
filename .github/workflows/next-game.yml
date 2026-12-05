@@ -34,6 +34,7 @@ jobs:
         run: |
           git config user.name "parquet-hoops-bot"
           git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
           python3 scripts/next_game.py
           git add nextgame publish/queue.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
