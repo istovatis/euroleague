@@ -1,0 +1,26 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 160,
+   "round": 16,
+   "utc": "2026-12-11T19:15:00Z",
+   "home": "PAN",
+   "away": "OLY",
+   "venue": "TELEKOM CENTER ATHENS",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  }
+ ],
+ "en": {
+  "title": "All of it\n*in Athens.*"
+ },
+ "el": {
+  "title": "Όλα κρίνονται\n*στην Αθήνα.*"
+ }
+}

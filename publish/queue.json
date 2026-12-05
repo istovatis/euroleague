@@ -1179,6 +1179,16 @@
     "notified": "auto-approved"
   },
   {
+    "story": "maps/E2026/round-16",
+    "when": "2026-12-05T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "rounds/E2026/round-15/highlight",
     "when": "2026-12-05T12:00:00+02:00",
     "langs": [
@@ -1190,6 +1200,14 @@
     ],
     "approved": true,
     "notified": "https://github.com/istovatis/euroleague/issues/55"
+  },
+  {
+    "story": "maps/E2026/greek-2026-12-07",
+    "when": "2026-12-06T13:00:00+02:00",
+    "langs": [
+      "reel-el"
+    ],
+    "approved": true
   },
   {
     "story": "playbook/01-pick-and-roll",

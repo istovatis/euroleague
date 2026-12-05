@@ -1,0 +1,102 @@
+{
+ "season": "E2026",
+ "round": 16,
+ "games": [
+  {
+   "game": 155,
+   "round": 16,
+   "utc": "2026-12-10T17:45:00Z",
+   "home": "ULK",
+   "away": "IST",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "from": "TURKCELL BASKETBALL DEVELOPMENT CENTER"
+  },
+  {
+   "game": 152,
+   "round": 16,
+   "utc": "2026-12-10T18:00:00Z",
+   "home": "ZAL",
+   "away": "BAS",
+   "venue": "ZALGIRIO ARENA",
+   "from": "BUESA ARENA"
+  },
+  {
+   "game": 151,
+   "round": 16,
+   "utc": "2026-12-10T18:45:00Z",
+   "home": "HTA",
+   "away": "ASV",
+   "venue": "ARENA 8888 SOFIA",
+   "from": "LDLC ARENA"
+  },
+  {
+   "game": 157,
+   "round": 16,
+   "utc": "2026-12-10T19:30:00Z",
+   "home": "PAM",
+   "away": "RED",
+   "venue": "ROIG ARENA",
+   "from": "BELGRADE ARENA"
+  },
+  {
+   "game": 153,
+   "round": 16,
+   "utc": "2026-12-10T19:30:00Z",
+   "home": "MIL",
+   "away": "MUN",
+   "venue": "UNIPOL FORUM",
+   "from": "SAP GARDEN"
+  },
+  {
+   "game": 154,
+   "round": 16,
+   "utc": "2026-12-10T19:45:00Z",
+   "home": "PRS",
+   "away": "MAD",
+   "venue": "ADIDAS ARENA",
+   "from": "MOVISTAR ARENA"
+  },
+  {
+   "game": 156,
+   "round": 16,
+   "utc": "2026-12-11T16:00:00Z",
+   "home": "DUB",
+   "away": "BES",
+   "venue": "COCA-COLA ARENA",
+   "from": "TURKCELL BASKETBALL DEVELOPMENT CENTER"
+  },
+  {
+   "game": 160,
+   "round": 16,
+   "utc": "2026-12-11T19:15:00Z",
+   "home": "PAN",
+   "away": "OLY",
+   "venue": "TELEKOM CENTER ATHENS",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 158,
+   "round": 16,
+   "utc": "2026-12-11T19:30:00Z",
+   "home": "VIR",
+   "away": "TEL",
+   "venue": "VIRTUS ARENA",
+   "from": "SPYROS KYPRIANOU ATHLETIC CENTER"
+  },
+  {
+   "game": 159,
+   "round": 16,
+   "utc": "2026-12-11T19:45:00Z",
+   "home": "PAR",
+   "away": "BAR",
+   "venue": "ALEKSANDAR NIKOLIC HALL",
+   "from": "PALAU BLAUGRANA"
+  }
+ ],
+ "en": {
+  "title": "From Valencia\n*to Dubai.*"
+ },
+ "el": {
+  "title": "Από τη Βαλένθια\n*ως το Ντουμπάι.*"
+ }
+}
