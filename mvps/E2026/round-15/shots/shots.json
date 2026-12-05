@@ -1,0 +1,135 @@
+{
+ "season": "E2026",
+ "game": 149,
+ "code": "014108",
+ "first": "Aliou",
+ "last": "Diarra",
+ "club": "VIR",
+ "home": "VIR",
+ "away": "PAR",
+ "home_pts": 83,
+ "away_pts": 89,
+ "overtime": false,
+ "line": {
+  "pts": 21.0,
+  "fg2": "7/9",
+  "fg3": "0/0",
+  "ft": "7/7",
+  "fg": "7/9"
+ },
+ "events": [
+  {
+   "period": 0,
+   "clock": "05:01",
+   "pts": 0,
+   "x": -12,
+   "y": 6,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "03:59",
+   "pts": 2,
+   "x": -50,
+   "y": 282,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "02:57",
+   "pts": 2,
+   "x": -25,
+   "y": 0,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "01:37",
+   "pts": 2,
+   "x": -150,
+   "y": 69,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "07:09",
+   "pts": 2,
+   "x": 12,
+   "y": 18,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "03:23",
+   "pts": 0,
+   "x": -144,
+   "y": 200,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "08:22",
+   "pts": 2,
+   "ft": true
+  },
+  {
+   "period": 2,
+   "clock": "03:02",
+   "pts": 2,
+   "ft": true
+  },
+  {
+   "period": 3,
+   "clock": "04:44",
+   "pts": 2,
+   "x": -125,
+   "y": 125,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 3,
+   "clock": "02:38",
+   "pts": 2,
+   "x": -112,
+   "y": 150,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 3,
+   "clock": "02:38",
+   "pts": 1,
+   "ft": true
+  },
+  {
+   "period": 3,
+   "clock": "01:16",
+   "pts": 2,
+   "ft": true
+  },
+  {
+   "period": 3,
+   "clock": "00:05",
+   "pts": 2,
+   "x": -18,
+   "y": 106,
+   "made": true,
+   "three": false
+  }
+ ],
+ "en": {
+  "first": "Aliou",
+  "last": "Diarra"
+ },
+ "el": {
+  "first": "Αλιού",
+  "last": "Ντιαρά"
+ }
+}
