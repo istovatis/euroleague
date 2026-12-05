@@ -1,0 +1,74 @@
+{
+  "season": "E2026",
+  "round": 15,
+  "code": "014108",
+  "first": "Aliou",
+  "last": "Diarra",
+  "club": "VIR",
+  "dorsal": "31",
+  "game": 149,
+  "opponent": "PAR",
+  "won": false,
+  "score": "VIR 83-89 PAR",
+  "line": {
+    "pir": 32.0,
+    "pts": 21.0,
+    "reb": 8.0,
+    "oreb": 4.0,
+    "ast": 1.0,
+    "stl": 1.0,
+    "blk": 0.0,
+    "tov": 0.0,
+    "min": 20.6,
+    "fg2": "7/9",
+    "fg3": "0/0",
+    "ft": "7/7",
+    "plus_minus": 5.0
+  },
+  "en": {
+    "first": "Aliou",
+    "last": "Diarra",
+    "title": "Half a game\non the floor.\n*The round's best,\neven in defeat*",
+    "stats": [
+      [
+        "32",
+        "PIR"
+      ],
+      [
+        "21",
+        "points"
+      ],
+      [
+        "7/7",
+        "free throws"
+      ],
+      [
+        "0",
+        "turnovers"
+      ]
+    ]
+  },
+  "el": {
+    "first": "Αλιού",
+    "last": "Ντιαρά",
+    "title": "Μισό ματς\nστο παρκέ.\n*Ο καλύτερος,\nκαι στην ήττα*",
+    "stats": [
+      [
+        "32",
+        "PIR"
+      ],
+      [
+        "21",
+        "πόντοι"
+      ],
+      [
+        "7/7",
+        "βολές"
+      ],
+      [
+        "0",
+        "λάθη"
+      ]
+    ]
+  }
+}
