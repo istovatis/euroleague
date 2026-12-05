@@ -39,6 +39,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "publish" / "queue.json"
 ATHENS = zoneinfo.ZoneInfo("Europe/Athens")
 GAP_MINUTES = 30
+NAP = 300  # seconds: --drain re-reads the queue at least this often while it waits
 BLOCKS = ROOT / "publish" / "blocked.json"
 BLOCK_HOURS = 24
 
@@ -192,17 +193,21 @@ def main():
             later = sorted(dt.datetime.fromisoformat(e["when"]) for e in entries if e.get("approved", True)
                            and dt.datetime.fromisoformat(e["when"]) > now and e["story"] not in tried
                            and not all(done(e, lang) for lang in channels(e)))
+            # The waits below are naps of at most NAP seconds: each one ends in a new pass of the loop, which pulls
+            # the queue again, so a post queued or approved meanwhile goes out within minutes. (One long sleep held
+            # this job, and every publish run queued behind it, for hours: the crowds Reel on 2026-12-05.)
             if args.drain and later and later[0].timestamp() < deadline:
                 wait = (later[0] - now).total_seconds() + 5
-                print(f"Next scheduled post at {later[0]:%H:%M %Z}: waiting {wait / 60:.0f} min", flush=True)
-                time.sleep(wait)
+                print(f"Next scheduled post at {later[0]:%H:%M %Z}: {wait / 60:.0f} min away", flush=True)
+                time.sleep(min(wait, NAP))
                 continue
-            if args.drain and later and later[0] - now < dt.timedelta(hours=24):
+            if args.drain and later and later[0] - now < dt.timedelta(hours=24) and time.time() < deadline - 1:
                 # too far for this job: use up its time, then the workflow starts the next one (no rapid loop)
-                wait = max(0, deadline - time.time())
-                print(f"Next scheduled post at {later[0]:%H:%M %Z}, beyond this job: waiting {wait / 60:.0f} min, then handing over",
+                wait = deadline - time.time()
+                print(f"Next scheduled post at {later[0]:%H:%M %Z}, beyond this job: {wait / 60:.0f} min left, then handing over",
                       flush=True)
-                time.sleep(wait)
+                time.sleep(min(wait, NAP))
+                continue
             break
         last = max(filter(None, [last_published(), last_try]), default=None)
         if last and now - last < dt.timedelta(minutes=GAP_MINUTES) and not args.dry_run:
