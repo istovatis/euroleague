@@ -1,0 +1,196 @@
+{
+ "season": "E2026",
+ "stat": "pts",
+ "rounds": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "players": [
+  {
+   "code": "003469",
+   "first": "Sasha",
+   "last": "Vezenkov",
+   "club": "OLY",
+   "values": [
+    191,
+    211,
+    248,
+    262,
+    283,
+    297
+   ]
+  },
+  {
+   "code": "012608",
+   "first": "Tj",
+   "last": "Shorts",
+   "club": "PAM",
+   "values": [
+    169,
+    183,
+    195,
+    215,
+    230,
+    250
+   ]
+  },
+  {
+   "code": "011987",
+   "first": "Carsen",
+   "last": "Edwards",
+   "club": "ZAL",
+   "values": [
+    153,
+    167,
+    199,
+    214,
+    223,
+    245
+   ]
+  },
+  {
+   "code": "012640",
+   "first": "Nadir",
+   "last": "Hifi",
+   "club": "PRS",
+   "values": [
+    155,
+    166,
+    191,
+    209,
+    224,
+    243
+   ]
+  },
+  {
+   "code": "011286",
+   "first": "Dwayne",
+   "last": "Bacon",
+   "club": "DUB",
+   "values": [
+    163,
+    183,
+    196,
+    214,
+    227,
+    242
+   ]
+  },
+  {
+   "code": "013369",
+   "first": "Carlik",
+   "last": "Jones",
+   "club": "PAR",
+   "values": [
+    136,
+    152,
+    173,
+    194,
+    215,
+    237
+   ]
+  },
+  {
+   "code": "014008",
+   "first": "Justin",
+   "last": "Robinson",
+   "club": "BAR",
+   "values": [
+    137,
+    161,
+    176,
+    197,
+    209,
+    219
+   ]
+  },
+  {
+   "code": "009846",
+   "first": "Elijah",
+   "last": "Bryant",
+   "club": "HTA",
+   "values": [
+    148,
+    160,
+    175,
+    191,
+    200,
+    216
+   ]
+  },
+  {
+   "code": "012796",
+   "first": "Mfiondu",
+   "last": "Kabengele",
+   "club": "DUB",
+   "values": [
+    146,
+    158,
+    176,
+    185,
+    196,
+    208
+   ]
+  },
+  {
+   "code": "013363",
+   "first": "Jordan",
+   "last": "Nwora",
+   "club": "RED",
+   "values": [
+    150,
+    162,
+    171,
+    184,
+    196,
+    208
+   ]
+  },
+  {
+   "code": "013384",
+   "first": "Armoni",
+   "last": "Brooks",
+   "club": "PAM",
+   "values": [
+    149,
+    163,
+    178,
+    190,
+    204,
+    207
+   ]
+  },
+  {
+   "code": "007027",
+   "first": "Theo",
+   "last": "Maledon",
+   "club": "MAD",
+   "values": [
+    147,
+    147,
+    169,
+    186,
+    201,
+    201
+   ]
+  },
+  {
+   "code": "009862",
+   "first": "Kevin",
+   "last": "Punter",
+   "club": "BAR",
+   "values": [
+    159,
+    159,
+    159,
+    159,
+    159,
+    159
+   ]
+  }
+ ]
+}
