@@ -7,6 +7,4 @@
 
 Έπρεπε να του δώσουν περισσότερες μπάλες; 👇
 
-📷 Zafer / Wikimedia Commons (CC BY-SA 4.0)
-
 #EuroLeague #VIRPAR #Βίρτους #Παρτιζάν #Virtus #Partizan #ΑλιούΝτιαρά #MVP #μπάσκετ #basketball

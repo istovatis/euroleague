@@ -7,6 +7,4 @@ All of it inside the arc: 7 of 9 from two, 7 of 7 from the line. 21 points, and 
 
 Should Virtus have fed him more? 👇
 
-📷 Zafer / Wikimedia Commons (CC BY-SA 4.0)
-
 #EuroLeague #VIRPAR #Virtus #Partizan #VirtusBologna #AliouDiarra #MVP #ShotChart #Basketball #ParquetHoops
