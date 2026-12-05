@@ -1,0 +1,82 @@
+{
+ "season": "E2026",
+ "round": 15,
+ "arenas": [
+  {
+   "home": "ZAL",
+   "away": "DUB",
+   "venue": "ZALGIRIO ARENA",
+   "crowd": 14694,
+   "capacity": 15415
+  },
+  {
+   "home": "MAD",
+   "away": "BAR",
+   "venue": "MOVISTAR ARENA",
+   "crowd": 11587,
+   "capacity": 13109
+  },
+  {
+   "home": "MUN",
+   "away": "PRS",
+   "venue": "SAP GARDEN",
+   "crowd": 8364,
+   "capacity": 11500
+  },
+  {
+   "home": "ULK",
+   "away": "RED",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "crowd": 8073,
+   "capacity": 13000
+  },
+  {
+   "home": "BES",
+   "away": "PAN",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "crowd": 7253,
+   "capacity": 10000
+  },
+  {
+   "home": "OLY",
+   "away": "ASV",
+   "venue": "SUNEL ARENA",
+   "crowd": 5767,
+   "capacity": 8300
+  },
+  {
+   "home": "IST",
+   "away": "PAM",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "crowd": 5692,
+   "capacity": 10000
+  },
+  {
+   "home": "VIR",
+   "away": "PAR",
+   "venue": "PALADOZZA",
+   "crowd": 5478,
+   "capacity": 5570
+  },
+  {
+   "home": "BAS",
+   "away": "TEL",
+   "venue": "BUESA ARENA",
+   "crowd": 2344,
+   "capacity": 15431
+  },
+  {
+   "home": "HTA",
+   "away": "MIL",
+   "venue": "ARENA BOTEVGRAD",
+   "crowd": 540,
+   "capacity": 3800
+  }
+ ],
+ "en": {
+  "title": "Most fans:\n*Zalgirio Arena.*"
+ },
+ "el": {
+  "title": "Πρώτη σε κόσμο:\n*Zalgirio Arena, Κάουνας.*"
+ }
+}

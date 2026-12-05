@@ -1223,6 +1223,16 @@
     "approved": true
   },
   {
+    "story": "crowds/E2026/round-15",
+    "when": "2026-12-05T17:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "mvps/E2026/round-15",
     "when": "2026-12-06T10:00:00+02:00",
     "langs": [
