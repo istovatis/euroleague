@@ -1,0 +1,81 @@
+{
+  "season": "E2026",
+  "round": 15,
+  "players": [
+    {
+      "code": "013369",
+      "first": "Carlik",
+      "last": "Jones",
+      "club": "PAR",
+      "dorsal": "1",
+      "position": "Guard",
+      "pir": 29.0,
+      "pts": 22.0,
+      "ast": 6.0,
+      "reb": 7.0,
+      "won": true,
+      "game": 149,
+      "slot": "PG"
+    },
+    {
+      "code": "009846",
+      "first": "Elijah",
+      "last": "Bryant",
+      "club": "HTA",
+      "dorsal": "3",
+      "position": "Guard",
+      "pir": 28.0,
+      "pts": 16.0,
+      "ast": 5.0,
+      "reb": 6.0,
+      "won": false,
+      "game": 141,
+      "slot": "SG"
+    },
+    {
+      "code": "004888",
+      "first": "Will",
+      "last": "Clyburn",
+      "club": "ULK",
+      "dorsal": "21",
+      "position": "Forward",
+      "pir": 31.0,
+      "pts": 24.0,
+      "ast": 3.0,
+      "reb": 5.0,
+      "won": true,
+      "game": 144,
+      "slot": "SF"
+    },
+    {
+      "code": "013380",
+      "first": "Evan",
+      "last": "Fournier",
+      "club": "OLY",
+      "dorsal": "94",
+      "position": "Forward",
+      "pir": 28.0,
+      "pts": 18.0,
+      "ast": 9.0,
+      "reb": 5.0,
+      "won": true,
+      "game": 150,
+      "slot": "PF"
+    },
+    {
+      "code": "014108",
+      "first": "Aliou",
+      "last": "Diarra",
+      "club": "VIR",
+      "dorsal": "31",
+      "position": "Center",
+      "pir": 32.0,
+      "pts": 21.0,
+      "ast": 1.0,
+      "reb": 8.0,
+      "won": false,
+      "game": 149,
+      "slot": "C"
+    }
+  ]
+}
