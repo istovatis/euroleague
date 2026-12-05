@@ -1,0 +1,50 @@
+name: Best team in every stat
+
+# Saturday: the latest fully played round's team stats (scripts/teamstats.py pick: one EuroLeague API call for the
+# games, then one per game's box score, a second apart) -> teams/<season>/round-NN/ with captions, queued approved for
+# Saturday 22:00 Athens as Reels on both Instagram accounts (grid too) and the English video on X, without approval
+# (the owner's decision, 2026-12-05). The Reel is rendered at publish time.
+on:
+  # The Saturday routine starts this job on time by pushing kick/teams (GitHub's clock below often runs late or not
+  # at all; it stays as a backup, and a second start finds the work done).
+  push:
+    branches: [main]
+    paths: ["kick/teams"]
+  schedule:
+    - cron: "30 17,19 * * 6"   # Saturday 19:30 and 21:30 Athens
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: teams
+  cancel-in-progress: false
+
+jobs:
+  teams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "parquet-hoops-bot"
+          git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
+          python3 scripts/teamstats.py pick
+          git add teams publish/queue.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Best team in every stat queued"
+            git pull -q --rebase origin main
+            git push -q origin main
+          fi
+          if python3 scripts/publish_queue.py list | grep "teams/" | grep -q pending; then
+            gh workflow run publish.yml -f dry_run=false
+          fi
