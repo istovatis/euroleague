@@ -1306,6 +1306,18 @@
     "approved": true
   },
   {
+    "story": "arenas/E2026/roig-arena",
+    "when": "2026-12-07T18:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/01-pick-and-roll",
     "when": "2026-12-09T13:00:00+02:00",
     "langs": [

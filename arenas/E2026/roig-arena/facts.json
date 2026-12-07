@@ -1,0 +1,48 @@
+{
+  "arena": "ROIG ARENA",
+  "euroleague": {
+    "capacity": 15600,
+    "address": "C/ del Bomber Ramon Duart, 12, Quatre Carreres, 46013 Valencia ",
+    "home_teams": {
+      "Valencia Basket": 19
+    },
+    "upcoming_games": [
+      {
+        "round": 16,
+        "utc": "2026-12-10T19:30:00Z",
+        "home": "Valencia Basket",
+        "away": "Crvena Zvezda Meridianbet Belgrade"
+      },
+      {
+        "round": 17,
+        "utc": "2026-12-15T19:30:00Z",
+        "home": "Valencia Basket",
+        "away": "Dubai Basketball"
+      },
+      {
+        "round": 21,
+        "utc": "2027-01-07T19:30:00Z",
+        "home": "Valencia Basket",
+        "away": "Partizan Mozzart Bet Belgrade"
+      }
+    ],
+    "source": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+  },
+  "wikidata": {
+    "qid": "Q82992187",
+    "url": "https://www.wikidata.org/wiki/Q82992187",
+    "opened (P1619)": [
+      "+2025-00-00T00:00:00Z"
+    ],
+    "inception (P571)": [],
+    "capacity (P1083)": [
+      "+20000"
+    ],
+    "architect (P84, item ids)": []
+  },
+  "wikipedia": {
+    "title": "Roig Arena",
+    "url": "https://en.wikipedia.org/wiki/Roig_Arena",
+    "text": "Roig Arena (Valencian: [ˈrɔdʒ aˈɾena]), previously proposed as Casal España Arena or Valencia Arena, is a multi-purpose indoor arena in Valencia, Spain, that opened in September 2025.\n\n\n== History ==\nThe plot is located between the streets Ángel Villena, Bomber Ramón Duart and Antonio Ferrandis, next to La Fonteta; it was used as a parking lot for the attendants to the former venue and L'Alqueria. The arena is being funded by Juan Roig, who created the company Licampa 1617 S.L. to carry out the project. After a fifty-year concession, the facilities will revert to the municipality. It will host matches for the 2028 European Men's Handball Championship.\nThe venue has a capacity of 15,600 for basketball fixtures, of 18,600 for 180° concerts and of 20,000 for 360° shows. It also features around 1,300 parking spaces.\nThe arena was designed by ERRE and HOK. Building works started on 29 June 2020 and ended on 5 September 2025.\nIn 2020, the arena was expected to open in 2023, but was later delayed to 2025, and it was finally opened on 6 September 2025. It replaced La Fonteta as the main venue of Valencia Basket.\n\n\n== Gallery ==\n\n\n== See also ==\nList of indoor arenas in Spain\n\n\n== References ==\n\n\n== External links ==\n Media related to Roig Arena at Wikimedia Commons\nOfficial website (in Spanish)"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "lang": "en",
+  "round_label": "Valencia",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Valencia's new home\nrose from\n*the old car park*.",
+      "subtitle": "Roig Arena",
+      "badges": ["PAM"]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "Brand new.\n*Built to be full.*",
+      "subtitle": "Opened 6 September 2025 · the new home of Valencia Basket"
+    },
+    {
+      "type": "list",
+      "kicker": "Roig Arena",
+      "items": [
+        {"tag": "Capacity", "text": "15,600"},
+        {"tag": "Opened", "text": "6 September 2025"},
+        {"tag": "Home of", "text": "Valencia Basket"},
+        {"tag": "This week", "text": "Valencia vs Crvena Zvezda · Thu 10 Dec"}
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Did you know",
+      "title": "One man paid for it.\n*The city gets\nthe keys later.*",
+      "subtitle": "Funded by Juan Roig · after a fifty-year concession, it reverts to Valencia"
+    }
+  ],
+  "x": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Valencia's new home\nrose from\n*the old car park*.",
+      "subtitle": "Roig Arena · opened 6 September 2025"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena of the week",
+      "items": [
+        {"tag": "Capacity", "text": "15,600"},
+        {"tag": "Opened", "text": "6 September 2025"},
+        {"tag": "Home of", "text": "Valencia Basket"},
+        {"tag": "This week", "text": "Valencia vs Crvena Zvezda · Thu 10 Dec"}
+      ]
+    }
+  ]
+}
