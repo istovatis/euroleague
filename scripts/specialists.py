@@ -46,6 +46,7 @@ BASELINE, MID = 470, 540        # the baseline's y on screen, the basket's x
 POST_AT = {"three": "10:00", "two": "12:00", "ft": "14:00", "all": "16:00"}  # Athens, Monday: one Reel every 2 hours
 RECENT = 4                      # weeks: a player featured in the last 4 is left out
 INTRO, SCENE = 1.6, 4.6         # seconds: the title card; per player
+OPENER = 1.0                    # seconds: a single specialist's title card (icon, title, who) before his court
 TWO, THREE, FTC = "#F4F1EA", None, "#FF9F43"   # bar colours: twos, threes (the accent), free throws
 
 
@@ -242,9 +243,61 @@ def rich(text):
     return re.sub(r"\*(.+?)\*", r"<em>\1</em>", t)
 
 
+def icon(kind, size=132):
+    """Our icon for each specialist: lime line drawings at the court lines' weight, on a soft lime disc that echoes
+    the centre-circle logo. Sniper: a ball whose seams are crosshairs; paint: the key from above, shaded; lives at the
+    line: the free-throw circle with the ball on the line; all-rounder: one ring in three equal arcs (twos, threes,
+    free throws, as in the closing bar)."""
+    import math
+    a, bg = BRAND["colors"]["accent"], BRAND["colors"]["bg"]
+    def st(w=6):  # one stroke-width per element (a second attribute would be ignored)
+        return f'fill="none" stroke="{a}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == "three":  # a hoop and its net (open, tapering, a diamond mesh), locked in four focus brackets
+        top, w, h, n = 33, 40, 42, 3
+        tx = [50 - w / 2 + w * k / n for k in range(n + 1)]
+        bx = [50 - w * .29 + w * .58 * k / n for k in range(n + 1)]
+        mesh = ([f"M{tx[0]:.1f} {top} L{bx[0]:.1f} {top + h}", f"M{tx[n]:.1f} {top} L{bx[n]:.1f} {top + h}"]
+                + [f"M{tx[k]:.1f} {top} L{bx[k + 1]:.1f} {top + h}" for k in range(n)]
+                + [f"M{tx[k + 1]:.1f} {top} L{bx[k]:.1f} {top + h}" for k in range(n)])
+        g = (f'<path d="M12 28 V12 H28 M72 12 H88 V28 M88 72 V88 H72 M28 88 H12 V72" {st()}/>'
+             f'<path d="{" ".join(mesh)}" {st(2.6)}/><path d="M27 32 H73" {st(7)}/>')
+    elif kind == "two":
+        line = st().replace('fill="none" ', '')
+        g = (f'<rect x="28" y="12" width="44" height="56" fill="{a}" fill-opacity=".22" {line}/>'
+             f'<path d="M39 21 H61" {st()}/><circle cx="50" cy="29" r="6" {st(4)}/>'
+             f'<path d="M30 68 A20 20 0 0 0 70 68" {st()}/>')
+    elif kind == "ft":
+        g = (f'<path d="M22 54 A28 28 0 0 1 78 54" {st()}/><path d="M22 54 A28 28 0 0 0 78 54" {st()} stroke-dasharray="5 8"/>'
+             f'<path d="M10 54 H90" {st()}/><circle cx="50" cy="54" r="11" fill="{a}"/>'
+             f'<path d="M39 54 H61 M50 43 V65" stroke="{bg}" stroke-width="2.5"/>')
+    else:
+        arcs = []
+        for k in range(3):
+            t0, t1 = math.radians(-90 + k * 120 + 9), math.radians(-90 + (k + 1) * 120 - 9)
+            x0, y0, x1, y1 = 50 + 32 * math.cos(t0), 50 + 32 * math.sin(t0), 50 + 32 * math.cos(t1), 50 + 32 * math.sin(t1)
+            arcs.append(f'M{x0:.1f} {y0:.1f} A32 32 0 0 1 {x1:.1f} {y1:.1f}')
+        g = f'<path d="{" ".join(arcs)}" {st(9)}/><circle cx="50" cy="50" r="9" fill="{a}"/>'
+    return (f'<div class="icon" style="width:{size}px;height:{size}px"><svg viewBox="0 0 100 100" width="{size * .78:.0f}" '
+            f'height="{size * .78:.0f}">{g}</svg></div>')
+
+
+def opener_html(d, loc, lang):
+    """A single specialist's title card, the Reel's first frame (the owner's design, 2026-12-07): his icon drawn big,
+    the title, then his crest, name and season facts; it fades and his court takes over."""
+    p = d["players"][0]
+    last = loc.get("names", {}).get(p["code"], p["last"])
+    facts = " · ".join(x for x in (f"{p['pts']:.0f} {FACTS[lang][0]}", f"{len(p['shots'])} {FACTS[lang][1]}",
+                                   f"{p['games']:.0f} {FACTS[lang][2]}" if p.get("games") else "") if x)
+    return (f'<div class="intro opener abs">{icon(p["kind"], 360)}'
+            f'<div class="k"><span>{html.escape(KICKER[lang].format(n=d["round"]))}</span></div>'
+            f'<h1>{" ".join(f"<span class=nw>{w}</span>" if "-" in w else w for w in html.escape(LABEL[p["kind"]][lang]).split())}</h1>'
+            f'<div class="ow">{mark(p["club"], 96)}<div><small>{html.escape(p["first"])}</small><b>{html.escape(last)}</b>'
+            f'<span class="facts">{html.escape(facts)}</span></div></div></div>')
+
+
 def intro(d):
     """A title card only when one Reel holds several specialists; a single one opens straight on his court."""
-    return INTRO if len(d["players"]) > 1 else 0
+    return INTRO if len(d["players"]) > 1 else OPENER
 
 
 def timeline(d):
@@ -307,6 +360,16 @@ em {{ font-style:normal; color:{C['accent']}; }}
   letter-spacing:.06em; text-transform:uppercase; padding:4px 16px; }}
 .intro h1 {{ margin-top:20px; font-weight:900; font-size:190px; line-height:.9; text-transform:uppercase; }}
 .intro h1 .ln {{ display:block; }}
+.icon {{ flex:none; border-radius:50%; background:{C['accent']}1A; box-shadow:inset 0 0 0 3px {C['accent']}55;
+  display:flex; align-items:center; justify-content:center; }}
+.opener {{ align-items:center; text-align:center; gap:0; }}
+.opener .icon {{ box-shadow:inset 0 0 0 6px {C['accent']}55; margin-bottom:64px; }}
+.opener h1 {{ margin-top:26px; font-size:150px; line-height:.92; max-width:936px; padding-top:.08em; text-wrap:balance; }}
+.opener h1 .nw {{ white-space:nowrap; }}
+.opener .ow {{ margin-top:110px; display:flex; align-items:center; gap:24px; text-align:left; }}
+.opener .ow small {{ display:block; font-weight:700; font-size:36px; color:{C['muted']}; text-transform:uppercase; line-height:1; }}
+.opener .ow b {{ display:block; margin-top:8px; font-weight:900; font-size:84px; line-height:.95; text-transform:uppercase; }}
+.opener .ow .facts {{ display:block; margin-top:8px; font-weight:700; font-size:30px; color:{C['muted']}; text-transform:uppercase; letter-spacing:.04em; }}
 .kicker {{ left:72px; top:180px; }}
 .who {{ left:72px; top:250px; display:flex; align-items:center; gap:24px; }}
 .who small {{ display:block; font-weight:700; font-size:40px; color:{C['muted']}; text-transform:uppercase; line-height:1; }}
@@ -332,11 +395,14 @@ em {{ font-style:normal; color:{C['accent']}; }}
 .keys i {{ display:inline-block; width:22px; height:22px; border-radius:5px; margin-right:10px; vertical-align:-3px; }}
 .foot {{ left:72px; right:72px; top:1700px; font-weight:700; font-size:30px; color:{C['muted']}; text-transform:uppercase; }}
 """
-    intro_html = "" if not intro(d) else (f'<div class="intro abs"><div class="k"><span>{html.escape(KICKER[lang].format(n=d["round"]))}</span></div>'
+    intro_html = opener_html(d, loc, lang) if len(d["players"]) == 1 else (f'<div class="intro abs"><div class="k"><span>{html.escape(KICKER[lang].format(n=d["round"]))}</span></div>'
              f'<h1>{"".join(f"<span class=ln>{html.escape(l)}</span>" for l in HEAD[lang].split(chr(10)))}</h1></div>')
     body = f"""<div class="stage abs" style="inset:0">{parquet(1080, 1920)}<div class="shade"></div>
 <div class="top abs"><span class="brand">{centre_disc(C['accent'])}<b>{html.escape(BRAND['name'][lang])}</b></span><span class="eyebrow"> · {html.escape(EYEBROW[lang])}</span></div>
-{intro_html}{''.join(scenes)}</div>"""
+{intro_html}{''.join(scenes)}</div>
+<script>for (const el of document.querySelectorAll('.opener h1')) {{ let fs = 150;  // two lines at most, no word cut
+  const lines = () => Math.round(el.getBoundingClientRect().height / (fs * .92));
+  while ((el.scrollWidth > el.clientWidth + 1 || lines() > 2) && fs > 60) {{ fs -= 4; el.style.fontSize = fs + 'px'; }} }}</script>"""
     script = """
 const INTRO = %(intro)d, SCENE = %(scene)d;
 const ease = 'cubic-bezier(.2,.8,.2,1)';
@@ -346,7 +412,8 @@ function anim(el, frames, delay, dur, easing, fill) {
 }
 const rise = [{opacity: 0, transform: 'translateY(60px)'}, {opacity: 1, transform: 'none'}];
 function setup() {
-  $$('.intro .k, .intro h1 .ln').forEach((el, i) => anim(el, rise, 100 + i * 160, 420));
+  if (!$('.opener')) $$('.intro .k, .intro h1 .ln').forEach((el, i) => anim(el, rise, 100 + i * 160, 420));
+  else anim($('.opener .icon'), [{transform: 'scale(1.06)'}, {transform: 'none'}], 0, 700);  // a slight settle, nothing appears
   if ($('.intro')) anim($('.intro'), [{opacity: 1}, {opacity: 0}], INTRO - 200, 200, 'linear', 'forwards');
   $$('.spec').forEach((sc, i) => {
     const s = INTRO + i * SCENE;
