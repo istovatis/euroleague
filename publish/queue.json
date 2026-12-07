@@ -1270,6 +1270,42 @@
     "approved": true
   },
   {
+    "story": "specialists/E2026/round-15/three",
+    "when": "2026-12-07T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-15/two",
+    "when": "2026-12-07T12:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-15/ft",
+    "when": "2026-12-07T14:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-15/all",
+    "when": "2026-12-07T16:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/01-pick-and-roll",
     "when": "2026-12-09T13:00:00+02:00",
     "langs": [
