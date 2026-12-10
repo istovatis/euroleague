@@ -1329,8 +1329,8 @@
     "approved": true
   },
   {
-    "story": "derby/E2026/round-16/pan-oly/numbers",
-    "when": "2026-12-10T10:04:00+02:00",
+    "story": "derby/E2026/round-16/pan-oly/fans",
+    "when": "2026-12-10 14:00",
     "langs": [
       "reel-en",
       "reel-el",
@@ -1339,8 +1339,8 @@
     "approved": true
   },
   {
-    "story": "derby/E2026/round-16/pan-oly/fans",
-    "when": "2026-12-10T21:15:00+02:00",
+    "story": "derby/E2026/round-16/pan-oly/numbers",
+    "when": "2026-12-10T10:04:00+02:00",
     "langs": [
       "reel-en",
       "reel-el",
