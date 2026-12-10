@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 16",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["ZAL", 93, "BAS", 107],
+      "kicker": "Raid on Kaunas",
+      "title": "Last in the table.\n*Baskonia stormed Kaunas anyway.*",
+      "subtitle": "Baskonia · three wins in a row"
+    },
+    {
+      "type": "score",
+      "badges": ["ZAL", "BAS"],
+      "kicker": "Final · Zalgirio Arena, Kaunas",
+      "sides": [
+        {"team": "Zalgiris", "score": 93, "won": false},
+        {"team": "Baskonia", "score": 107, "won": true}
+      ],
+      "note": "Zalgiris led 29-23 after the 1st quarter. Baskonia answered with 28 in the 2nd and 35 in the 3rd.",
+      "lines": [
+        ["Perrin", "22 pts · 8 reb · 32 PIR"],
+        ["Simmons", "17 pts · 8 ast · +17"],
+        ["Tubelis (ZAL)", "16 pts · 10 reb"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Zalgiris",
+      "title": "Zalgiris let 107 points\n*into their own fortress.*",
+      "subtitle": "Zalgiris 8-8 · Baskonia 4-12"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["ZAL", "BAS"],
+    "kicker": "Raid on Kaunas",
+    "sides": [
+      {"team": "Zalgiris", "score": 93, "won": false},
+      {"team": "Baskonia", "score": 107, "won": true}
+    ],
+    "note": "35 points for Baskonia in the 3rd quarter.",
+    "lines": [
+      ["Perrin", "22 pts · 8 reb · 32 PIR"],
+      ["Simmons", "17 pts · 8 ast"]
+    ]
+  }
+}

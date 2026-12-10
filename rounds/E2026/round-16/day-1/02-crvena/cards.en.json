@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 16",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["PAM", 104, "RED", 117],
+      "kicker": "Shootout in Valencia",
+      "title": "Crvena Zvezda outgunned\n*a top-three team in its own arena.*",
+      "subtitle": "Crvena Zvezda · a statement on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["PAM", "RED"],
+      "kicker": "Final · Roig Arena, Valencia",
+      "sides": [
+        {"team": "Valencia", "score": 104, "won": false},
+        {"team": "Crvena Zvezda", "score": 117, "won": true}
+      ],
+      "note": "Crvena Zvezda scored 26 or more in every quarter: 57-47 at the half, 32 more in the 4th.",
+      "lines": [
+        ["Carter", "19 pts · 5 reb · 5 ast"],
+        ["Nwora", "19 pts · 3/5 3PT"],
+        ["Jones", "16 pts · 8 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Valencia",
+      "title": "Valencia scored 104 at home.\n*It still wasn't close to enough.*",
+      "subtitle": "Valencia 11-5 · Crvena Zvezda 9-7"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["PAM", "RED"],
+    "kicker": "Shootout in Valencia",
+    "sides": [
+      {"team": "Valencia", "score": 104, "won": false},
+      {"team": "Crvena Zvezda", "score": 117, "won": true}
+    ],
+    "note": "26 or more in every quarter for Crvena Zvezda.",
+    "lines": [
+      ["Carter", "19 pts · 5 reb · 5 ast"],
+      ["Nwora", "19 pts · 3/5 3PT"],
+      ["Jones", "16 pts · 8 ast"]
+    ]
+  }
+}

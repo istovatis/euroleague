@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 16",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["MIL", 81, "MUN", 66],
+      "kicker": "Moses Wright",
+      "title": "35 PIR.\n*Moses Wright owned the paint in Milan.*",
+      "subtitle": "Milan · five wins in a row"
+    },
+    {
+      "type": "score",
+      "badges": ["MIL", "MUN"],
+      "kicker": "Final · Unipol Forum, Milan",
+      "sides": [
+        {"team": "Milan", "score": 81, "won": true},
+        {"team": "Bayern", "score": 66, "won": false}
+      ],
+      "note": "Wright missed one two-pointer all night and blocked five shots. Bayern were held to 66.",
+      "lines": [
+        ["Wright", "20 pts · 9/10 2PT · 5 blk · 35 PIR"],
+        ["Bolmaro", "17 pts · 4 stl"],
+        ["Washington (MUN)", "17 pts · 5/9 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Milan",
+      "title": "Milan have not lost in five games.\n*The climb is on.*",
+      "subtitle": "Milan 6-10 · Bayern 4-12"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["MIL", "MUN"],
+    "kicker": "Moses Wright · 35 PIR",
+    "sides": [
+      {"team": "Milan", "score": 81, "won": true},
+      {"team": "Bayern", "score": 66, "won": false}
+    ],
+    "note": "9 of 10 inside the arc, 5 blocks, no turnovers.",
+    "lines": [
+      ["Wright", "20 pts · 6 reb · 5 blk · 35 PIR"],
+      ["Bolmaro", "17 pts · 4 stl"]
+    ]
+  }
+}
