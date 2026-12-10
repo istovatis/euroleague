@@ -1329,6 +1329,26 @@
     "approved": true
   },
   {
+    "story": "derby/E2026/round-16/pan-oly/numbers",
+    "when": "2026-12-10T10:04:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "derby/E2026/round-16/pan-oly/fans",
+    "when": "2026-12-10T21:15:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/02-pick-and-pop",
     "when": "2026-12-16T13:00:00+02:00",
     "langs": [

@@ -186,7 +186,7 @@ def render(story, lang):
         import lineup
         doc, total = lineup.reel_document(folder, lang)
     elif any((folder / f).exists() for f in ("mvp.json", "shots.json", "race.json", "map.json", "crowds.json", "specialists.json",
-                                             "play.json", "teams.json")):
+                                             "play.json", "teams.json", "derby.json")):
         # Scenes with their own sound: the MVP of the round (mvp.py, spotlights find the player), the shot chart
         # (shotchart.py, every shot of his night), the season leaders race (race.py) and the next round on the map
         # (roundmap.py), the round's biggest crowds (crowds.py) and the season's specialists (specialists.py)
@@ -204,6 +204,8 @@ def render(story, lang):
             import playbook as scene
         elif (folder / "teams.json").exists():  # best team in every stat (teamstats.py)
             import teamstats as scene
+        elif (folder / "derby.json").exists():  # the derby, by the numbers or the fans' side (derby.py)
+            import derby as scene
         else:
             import roundmap as scene
         doc, total = scene.reel_document(folder, lang)

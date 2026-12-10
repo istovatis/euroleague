@@ -1,0 +1,179 @@
+{
+ "kind": "fans",
+ "season": "E2026",
+ "round": 16,
+ "game": 160,
+ "home": "PAN",
+ "away": "OLY",
+ "tip": "2026-12-11T19:15:00+00:00",
+ "venue": "TELEKOM CENTER ATHENS",
+ "capacity": 18500,
+ "table": {
+  "PAN": {
+   "position": 2,
+   "won": 11,
+   "lost": 4,
+   "home": "6-2",
+   "away": "5-2",
+   "ppg": 84.8,
+   "opp_ppg": 77.5,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "W",
+    "W"
+   ],
+   "streak": [
+    "W",
+    3
+   ]
+  },
+  "OLY": {
+   "position": 1,
+   "won": 12,
+   "lost": 3,
+   "home": "6-2",
+   "away": "6-1",
+   "ppg": 88.2,
+   "opp_ppg": 79.4,
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ],
+   "streak": [
+    "W",
+    5
+   ]
+  }
+ },
+ "run": {
+  "team": "OLY",
+  "n": 11
+ },
+ "meetings": [
+  {
+   "date": "2021-12-23",
+   "season": "E2021",
+   "phase": "RS",
+   "home": "PAN",
+   "hs": 65,
+   "away": "OLY",
+   "as": 84,
+   "venue": "OAKA Altion"
+  },
+  {
+   "date": "2022-03-17",
+   "season": "E2021",
+   "phase": "RS",
+   "home": "OLY",
+   "hs": 101,
+   "away": "PAN",
+   "as": 73,
+   "venue": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "date": "2022-12-30",
+   "season": "E2022",
+   "phase": "RS",
+   "home": "PAN",
+   "hs": 71,
+   "away": "OLY",
+   "as": 95,
+   "venue": "OAKA Altion"
+  },
+  {
+   "date": "2023-03-31",
+   "season": "E2022",
+   "phase": "RS",
+   "home": "OLY",
+   "hs": 81,
+   "away": "PAN",
+   "as": 73,
+   "venue": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "date": "2023-10-06",
+   "season": "E2023",
+   "phase": "RS",
+   "home": "PAN",
+   "hs": 78,
+   "away": "OLY",
+   "as": 88,
+   "venue": "OAKA Altion"
+  },
+  {
+   "date": "2024-03-14",
+   "season": "E2023",
+   "phase": "RS",
+   "home": "OLY",
+   "hs": 71,
+   "away": "PAN",
+   "as": 65,
+   "venue": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "date": "2024-11-08",
+   "season": "E2024",
+   "phase": "RS",
+   "home": "PAN",
+   "hs": 89,
+   "away": "OLY",
+   "as": 94,
+   "venue": "OAKA Altion"
+  },
+  {
+   "date": "2025-03-14",
+   "season": "E2024",
+   "phase": "RS",
+   "home": "OLY",
+   "hs": 76,
+   "away": "PAN",
+   "as": 74,
+   "venue": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "date": "2025-05-25",
+   "season": "E2024",
+   "phase": "FF",
+   "home": "OLY",
+   "hs": 97,
+   "away": "PAN",
+   "as": 93,
+   "venue": "ETIHAD ARENA"
+  },
+  {
+   "date": "2026-01-02",
+   "season": "E2025",
+   "phase": "RS",
+   "home": "PAN",
+   "hs": 82,
+   "away": "OLY",
+   "as": 87,
+   "venue": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "date": "2026-03-06",
+   "season": "E2025",
+   "phase": "RS",
+   "home": "OLY",
+   "hs": 86,
+   "away": "PAN",
+   "as": 80,
+   "venue": "PEACE AND FRIENDSHIP STADIUM"
+  }
+ ],
+ "other_win": {
+  "date": "2021-02-05",
+  "season": "E2020",
+  "phase": "RS",
+  "home": "OLY",
+  "hs": 77,
+  "away": "PAN",
+  "as": 88,
+  "venue": "PEACE AND FRIENDSHIP STADIUM"
+ }
+}

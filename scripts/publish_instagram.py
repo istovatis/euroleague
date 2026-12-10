@@ -279,7 +279,7 @@ def publish_reel(story, lang, yes, feed=False):
     mp4 = story / "cards" / lang / "reel.mp4"
     spec = story / f"cards.{lang}.json"  # no spec: a finished video (e.g. a countdown), used as it is
     for scene in ("lineup.json", "mvp.json", "shots.json", "race.json", "map.json", "crowds.json", "specialists.json",
-                  "play.json", "teams.json"):  # scenes render_reel.py builds from data (keep in step with render_reel.render)
+                  "play.json", "teams.json", "derby.json"):  # scenes render_reel.py builds from data (keep in step with render_reel.render)
         if not spec.exists() and (story / scene).exists():
             spec = story / scene
     if spec.exists() and (not mp4.exists() or mp4.stat().st_mtime < spec.stat().st_mtime):
