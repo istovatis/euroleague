@@ -1388,6 +1388,42 @@
     "notified": "auto-approved"
   },
   {
+    "story": "rounds/E2026/round-16/day-2/01-derby",
+    "when": "2026-12-11T23:57:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-16/day-2/02-penarroya",
+    "when": "2026-12-11T23:58:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-16/highlight",
+    "when": "2026-12-12T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/02-pick-and-pop",
     "when": "2026-12-16T13:00:00+02:00",
     "langs": [

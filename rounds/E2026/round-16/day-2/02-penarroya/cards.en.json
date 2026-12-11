@@ -1,0 +1,90 @@
+{
+  "lang": "en",
+  "round_label": "Round 16",
+  "ig": [
+    {
+      "type": "hook",
+      "game": [
+        "PAR",
+        83,
+        "BAR",
+        76
+      ],
+      "kicker": "Joan Peñarroya",
+      "title": "Peñarroya met his old club.\n*Barça left Belgrade beaten.*",
+      "subtitle": "Partizan · up to 6th"
+    },
+    {
+      "type": "score",
+      "badges": [
+        "PAR",
+        "BAR"
+      ],
+      "kicker": "Final · Belgrade Arena",
+      "sides": [
+        {
+          "team": "Partizan",
+          "score": 83,
+          "won": true
+        },
+        {
+          "team": "Barca",
+          "score": 76,
+          "won": false
+        }
+      ],
+      "note": "Barca led 48-45 at half-time. Partizan held them to 28 points after the break.",
+      "lines": [
+        [
+          "C. Jones",
+          "20 pts · 8 reb · 8 ast · 30 PIR"
+        ],
+        [
+          "Thompson",
+          "13 pts · 2 stl"
+        ],
+        [
+          "Robinson (BAR)",
+          "16 pts · 3/4 3PT"
+        ]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Carlik Jones",
+      "title": "Not a single turnover.\n*Carlik Jones ran the night.*",
+      "subtitle": "Partizan 10-6 · Barca 8-8"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": [
+      "PAR",
+      "BAR"
+    ],
+    "kicker": "Peñarroya vs his old club",
+    "sides": [
+      {
+        "team": "Partizan",
+        "score": 83,
+        "won": true
+      },
+      {
+        "team": "Barca",
+        "score": 76,
+        "won": false
+      }
+    ],
+    "note": "Barca were held to 28 points after half-time.",
+    "lines": [
+      [
+        "C. Jones",
+        "20 pts · 8 reb · 8 ast · 30 PIR"
+      ],
+      [
+        "Partizan",
+        "up to 6th · 10-6"
+      ]
+    ]
+  }
+}

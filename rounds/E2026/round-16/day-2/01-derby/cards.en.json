@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 16",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["PAN", 83, "OLY", 76],
+      "kicker": "The derby",
+      "title": "Olympiacos owned this derby for years.\n*Panathinaikos took it back.*",
+      "subtitle": "Panathinaikos · level with Olympiacos at the top"
+    },
+    {
+      "type": "score",
+      "badges": ["PAN", "OLY"],
+      "kicker": "Final · OAKA, Athens",
+      "sides": [
+        {"team": "Panathinaikos", "score": 83, "won": true},
+        {"team": "Olympiacos", "score": 76, "won": false}
+      ],
+      "note": "Olympiacos led 44-43 at half-time. Panathinaikos won the 3rd quarter 21-13 and never let go.",
+      "lines": [
+        ["Bonga", "16 pts · 4/4 3PT · +17"],
+        ["Francisco", "14 pts · 2 blk"],
+        ["Fournier (OLY)", "21 pts · 5/10 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The streak",
+      "title": "Eleven derby wins in a row for Olympiacos.\n*The run died at OAKA.*",
+      "subtitle": "Olympiacos 12-4 · Panathinaikos 12-4"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["PAN", "OLY"],
+    "kicker": "The derby",
+    "sides": [
+      {"team": "Panathinaikos", "score": 83, "won": true},
+      {"team": "Olympiacos", "score": 76, "won": false}
+    ],
+    "note": "Olympiacos' run of 11 straight EuroLeague derby wins is over.",
+    "lines": [
+      ["Bonga", "16 pts · 4/4 3PT · +17"],
+      ["3rd quarter", "Panathinaikos 21-13"]
+    ]
+  }
+}
