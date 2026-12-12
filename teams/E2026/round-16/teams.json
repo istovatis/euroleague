@@ -1,0 +1,390 @@
+{
+ "season": "E2026",
+ "round": 16,
+ "teams": [
+  {
+   "code": "PAR",
+   "opp": "BAR",
+   "pts": 83,
+   "allowed": 76,
+   "fg3": [
+    9,
+    29
+   ],
+   "fg2": [
+    20,
+    35
+   ],
+   "ast": 21,
+   "reb": 36,
+   "blk": 2
+  },
+  {
+   "code": "BAR",
+   "opp": "PAR",
+   "pts": 76,
+   "allowed": 83,
+   "fg3": [
+    7,
+    24
+   ],
+   "fg2": [
+    22,
+    37
+   ],
+   "ast": 15,
+   "reb": 37,
+   "blk": 0
+  },
+  {
+   "code": "VIR",
+   "opp": "TEL",
+   "pts": 100,
+   "allowed": 87,
+   "fg3": [
+    16,
+    36
+   ],
+   "fg2": [
+    19,
+    34
+   ],
+   "ast": 21,
+   "reb": 43,
+   "blk": 1
+  },
+  {
+   "code": "TEL",
+   "opp": "VIR",
+   "pts": 87,
+   "allowed": 100,
+   "fg3": [
+    9,
+    23
+   ],
+   "fg2": [
+    23,
+    44
+   ],
+   "ast": 19,
+   "reb": 31,
+   "blk": 2
+  },
+  {
+   "code": "PAN",
+   "opp": "OLY",
+   "pts": 83,
+   "allowed": 76,
+   "fg3": [
+    14,
+    40
+   ],
+   "fg2": [
+    18,
+    29
+   ],
+   "ast": 20,
+   "reb": 38,
+   "blk": 3
+  },
+  {
+   "code": "OLY",
+   "opp": "PAN",
+   "pts": 76,
+   "allowed": 83,
+   "fg3": [
+    11,
+    22
+   ],
+   "fg2": [
+    14,
+    28
+   ],
+   "ast": 22,
+   "reb": 32,
+   "blk": 1
+  },
+  {
+   "code": "DUB",
+   "opp": "BES",
+   "pts": 103,
+   "allowed": 82,
+   "fg3": [
+    11,
+    25
+   ],
+   "fg2": [
+    26,
+    38
+   ],
+   "ast": 24,
+   "reb": 36,
+   "blk": 4
+  },
+  {
+   "code": "BES",
+   "opp": "DUB",
+   "pts": 82,
+   "allowed": 103,
+   "fg3": [
+    8,
+    28
+   ],
+   "fg2": [
+    25,
+    46
+   ],
+   "ast": 21,
+   "reb": 32,
+   "blk": 0
+  },
+  {
+   "code": "PRS",
+   "opp": "MAD",
+   "pts": 80,
+   "allowed": 75,
+   "fg3": [
+    11,
+    36
+   ],
+   "fg2": [
+    16,
+    33
+   ],
+   "ast": 13,
+   "reb": 45,
+   "blk": 5
+  },
+  {
+   "code": "MAD",
+   "opp": "PRS",
+   "pts": 75,
+   "allowed": 80,
+   "fg3": [
+    7,
+    33
+   ],
+   "fg2": [
+    19,
+    40
+   ],
+   "ast": 12,
+   "reb": 51,
+   "blk": 1
+  },
+  {
+   "code": "PAM",
+   "opp": "RED",
+   "pts": 104,
+   "allowed": 117,
+   "fg3": [
+    10,
+    37
+   ],
+   "fg2": [
+    25,
+    43
+   ],
+   "ast": 17,
+   "reb": 42,
+   "blk": 1
+  },
+  {
+   "code": "RED",
+   "opp": "PAM",
+   "pts": 117,
+   "allowed": 104,
+   "fg3": [
+    18,
+    36
+   ],
+   "fg2": [
+    22,
+    39
+   ],
+   "ast": 21,
+   "reb": 40,
+   "blk": 2
+  },
+  {
+   "code": "MIL",
+   "opp": "MUN",
+   "pts": 81,
+   "allowed": 66,
+   "fg3": [
+    5,
+    26
+   ],
+   "fg2": [
+    28,
+    40
+   ],
+   "ast": 22,
+   "reb": 35,
+   "blk": 7
+  },
+  {
+   "code": "MUN",
+   "opp": "MIL",
+   "pts": 66,
+   "allowed": 81,
+   "fg3": [
+    11,
+    25
+   ],
+   "fg2": [
+    12,
+    32
+   ],
+   "ast": 19,
+   "reb": 34,
+   "blk": 2
+  },
+  {
+   "code": "HTA",
+   "opp": "ASV",
+   "pts": 110,
+   "allowed": 81,
+   "fg3": [
+    7,
+    24
+   ],
+   "fg2": [
+    32,
+    43
+   ],
+   "ast": 23,
+   "reb": 37,
+   "blk": 4
+  },
+  {
+   "code": "ASV",
+   "opp": "HTA",
+   "pts": 81,
+   "allowed": 110,
+   "fg3": [
+    7,
+    26
+   ],
+   "fg2": [
+    22,
+    41
+   ],
+   "ast": 15,
+   "reb": 31,
+   "blk": 1
+  },
+  {
+   "code": "ZAL",
+   "opp": "BAS",
+   "pts": 93,
+   "allowed": 107,
+   "fg3": [
+    7,
+    28
+   ],
+   "fg2": [
+    27,
+    53
+   ],
+   "ast": 22,
+   "reb": 39,
+   "blk": 3
+  },
+  {
+   "code": "BAS",
+   "opp": "ZAL",
+   "pts": 107,
+   "allowed": 93,
+   "fg3": [
+    12,
+    22
+   ],
+   "fg2": [
+    27,
+    49
+   ],
+   "ast": 23,
+   "reb": 42,
+   "blk": 2
+  },
+  {
+   "code": "ULK",
+   "opp": "IST",
+   "pts": 86,
+   "allowed": 79,
+   "fg3": [
+    12,
+    33
+   ],
+   "fg2": [
+    17,
+    36
+   ],
+   "ast": 18,
+   "reb": 38,
+   "blk": 3
+  },
+  {
+   "code": "IST",
+   "opp": "ULK",
+   "pts": 79,
+   "allowed": 86,
+   "fg3": [
+    12,
+    31
+   ],
+   "fg2": [
+    16,
+    34
+   ],
+   "ast": 21,
+   "reb": 44,
+   "blk": 5
+  }
+ ],
+ "cats": {
+  "attack": {
+   "value": 117,
+   "teams": [
+    "RED"
+   ]
+  },
+  "defense": {
+   "value": 66,
+   "teams": [
+    "MIL"
+   ]
+  },
+  "three": {
+   "value": 54.5,
+   "teams": [
+    "BAS"
+   ]
+  },
+  "two": {
+   "value": 74.4,
+   "teams": [
+    "HTA"
+   ]
+  },
+  "assists": {
+   "value": 24,
+   "teams": [
+    "DUB"
+   ]
+  },
+  "rebounds": {
+   "value": 51,
+   "teams": [
+    "MAD"
+   ]
+  },
+  "blocks": {
+   "value": 7,
+   "teams": [
+    "MIL"
+   ]
+  }
+ }
+}
