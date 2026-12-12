@@ -1,0 +1,210 @@
+{
+ "season": "E2026",
+ "stat": "pts",
+ "rounds": [
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "players": [
+  {
+   "code": "003469",
+   "first": "Sasha",
+   "last": "Vezenkov",
+   "club": "OLY",
+   "values": [
+    211,
+    248,
+    262,
+    283,
+    297,
+    297
+   ]
+  },
+  {
+   "code": "012608",
+   "first": "Tj",
+   "last": "Shorts",
+   "club": "PAM",
+   "values": [
+    183,
+    195,
+    215,
+    230,
+    250,
+    269
+   ]
+  },
+  {
+   "code": "012640",
+   "first": "Nadir",
+   "last": "Hifi",
+   "club": "PRS",
+   "values": [
+    166,
+    191,
+    209,
+    224,
+    243,
+    268
+   ]
+  },
+  {
+   "code": "011286",
+   "first": "Dwayne",
+   "last": "Bacon",
+   "club": "DUB",
+   "values": [
+    183,
+    196,
+    214,
+    227,
+    242,
+    257
+   ]
+  },
+  {
+   "code": "011987",
+   "first": "Carsen",
+   "last": "Edwards",
+   "club": "ZAL",
+   "values": [
+    167,
+    199,
+    214,
+    223,
+    245,
+    255
+   ]
+  },
+  {
+   "code": "013369",
+   "first": "Carlik",
+   "last": "Jones",
+   "club": "PAR",
+   "values": [
+    132,
+    153,
+    174,
+    195,
+    217,
+    237
+   ]
+  },
+  {
+   "code": "013363",
+   "first": "Jordan",
+   "last": "Nwora",
+   "club": "RED",
+   "values": [
+    162,
+    171,
+    184,
+    196,
+    208,
+    227
+   ]
+  },
+  {
+   "code": "012878",
+   "first": "Moses",
+   "last": "Wright",
+   "club": "MIL",
+   "values": [
+    126,
+    136,
+    158,
+    187,
+    206,
+    226
+   ]
+  },
+  {
+   "code": "007027",
+   "first": "Theo",
+   "last": "Maledon",
+   "club": "MAD",
+   "values": [
+    147,
+    169,
+    186,
+    201,
+    201,
+    224
+   ]
+  },
+  {
+   "code": "013384",
+   "first": "Armoni",
+   "last": "Brooks",
+   "club": "PAM",
+   "values": [
+    163,
+    178,
+    190,
+    204,
+    207,
+    223
+   ]
+  },
+  {
+   "code": "009846",
+   "first": "Elijah",
+   "last": "Bryant",
+   "club": "HTA",
+   "values": [
+    160,
+    175,
+    191,
+    200,
+    216,
+    223
+   ]
+  },
+  {
+   "code": "013370",
+   "first": "Duane",
+   "last": "Washington",
+   "club": "MUN",
+   "values": [
+    135,
+    162,
+    185,
+    198,
+    205,
+    222
+   ]
+  },
+  {
+   "code": "012796",
+   "first": "Mfiondu",
+   "last": "Kabengele",
+   "club": "DUB",
+   "values": [
+    158,
+    176,
+    185,
+    196,
+    208,
+    220
+   ]
+  },
+  {
+   "code": "009862",
+   "first": "Kevin",
+   "last": "Punter",
+   "club": "BAR",
+   "values": [
+    159,
+    159,
+    159,
+    159,
+    159,
+    159
+   ]
+  }
+ ]
+}
