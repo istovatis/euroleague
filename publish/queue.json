@@ -1427,6 +1427,16 @@
     "notified": "https://github.com/istovatis/euroleague/issues/60"
   },
   {
+    "story": "crowds/E2026/round-16",
+    "when": "2026-12-12T17:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/02-pick-and-pop",
     "when": "2026-12-16T13:00:00+02:00",
     "langs": [

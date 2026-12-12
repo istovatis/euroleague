@@ -1,0 +1,82 @@
+{
+ "season": "E2026",
+ "round": 16,
+ "arenas": [
+  {
+   "home": "PAR",
+   "away": "BAR",
+   "venue": "BELGRADE ARENA",
+   "crowd": 20069,
+   "capacity": 21000
+  },
+  {
+   "home": "PAN",
+   "away": "OLY",
+   "venue": "TELEKOM CENTER ATHENS",
+   "crowd": 19013,
+   "capacity": 18500
+  },
+  {
+   "home": "ZAL",
+   "away": "BAS",
+   "venue": "ZALGIRIO ARENA",
+   "crowd": 14585,
+   "capacity": 15415
+  },
+  {
+   "home": "PAM",
+   "away": "RED",
+   "venue": "ROIG ARENA",
+   "crowd": 12230,
+   "capacity": 15600
+  },
+  {
+   "home": "ULK",
+   "away": "IST",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "crowd": 11521,
+   "capacity": 13000
+  },
+  {
+   "home": "PRS",
+   "away": "MAD",
+   "venue": "ADIDAS ARENA",
+   "crowd": 8310,
+   "capacity": 8000
+  },
+  {
+   "home": "VIR",
+   "away": "TEL",
+   "venue": "UNIPOL HALL",
+   "crowd": 7746,
+   "capacity": 11000
+  },
+  {
+   "home": "MIL",
+   "away": "MUN",
+   "venue": "UNIPOL FORUM",
+   "crowd": 7114,
+   "capacity": 12657
+  },
+  {
+   "home": "DUB",
+   "away": "BES",
+   "venue": "COCA-COLA ARENA",
+   "crowd": 5960,
+   "capacity": 13221
+  },
+  {
+   "home": "HTA",
+   "away": "ASV",
+   "venue": "ARENA 8888 SOFIA",
+   "crowd": 884,
+   "capacity": 12373
+  }
+ ],
+ "en": {
+  "title": "Most fans:\n*Belgrade Arena.*"
+ },
+ "el": {
+  "title": "Πρώτη σε κόσμο:\n*Belgrade Arena, Βελιγράδι.*"
+ }
+}
