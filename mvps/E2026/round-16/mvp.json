@@ -1,0 +1,74 @@
+{
+  "season": "E2026",
+  "round": 16,
+  "code": "012878",
+  "first": "Moses",
+  "last": "Wright",
+  "club": "MIL",
+  "dorsal": "5",
+  "game": 153,
+  "opponent": "MUN",
+  "won": true,
+  "score": "MIL 81-66 MUN",
+  "line": {
+    "pir": 35.0,
+    "pts": 20.0,
+    "reb": 6.0,
+    "oreb": 3.0,
+    "ast": 1.0,
+    "stl": 1.0,
+    "blk": 5.0,
+    "tov": 0.0,
+    "min": 27.7,
+    "fg2": "9/10",
+    "fg3": "0/1",
+    "ft": "2/4",
+    "plus_minus": 6.0
+  },
+  "en": {
+    "first": "Moses",
+    "last": "Wright",
+    "title": "The paint\nbelonged to him.\n*Bayern couldn't\nget near the rim*",
+    "stats": [
+      [
+        "35",
+        "PIR"
+      ],
+      [
+        "9/10",
+        "2-pointers"
+      ],
+      [
+        "5",
+        "blocks"
+      ],
+      [
+        "0",
+        "turnovers"
+      ]
+    ]
+  },
+  "el": {
+    "first": "Μόουζες",
+    "last": "Ράιτ",
+    "title": "Η ρακέτα\nήταν δική του.\n*Η Μπάγερν δεν πλησίασε\nτο καλάθι*",
+    "stats": [
+      [
+        "35",
+        "PIR"
+      ],
+      [
+        "9/10",
+        "δίποντα"
+      ],
+      [
+        "5",
+        "τάπες"
+      ],
+      [
+        "0",
+        "λάθη"
+      ]
+    ]
+  }
+}
