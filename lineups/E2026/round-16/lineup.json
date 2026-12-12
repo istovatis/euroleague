@@ -1,0 +1,81 @@
+{
+  "season": "E2026",
+  "round": 16,
+  "players": [
+    {
+      "code": "013369",
+      "first": "Carlik",
+      "last": "Jones",
+      "club": "PAR",
+      "dorsal": "1",
+      "position": "Guard",
+      "pir": 30.0,
+      "pts": 20.0,
+      "ast": 8.0,
+      "reb": 8.0,
+      "won": true,
+      "game": 159,
+      "slot": "PG"
+    },
+    {
+      "code": "011052",
+      "first": "Yam",
+      "last": "Madar",
+      "club": "TEL",
+      "dorsal": "26",
+      "position": "Guard",
+      "pir": 28.0,
+      "pts": 24.0,
+      "ast": 6.0,
+      "reb": 2.0,
+      "won": false,
+      "game": 158,
+      "slot": "SG"
+    },
+    {
+      "code": "008987",
+      "first": "Zach",
+      "last": "Leday",
+      "club": "HTA",
+      "dorsal": "16",
+      "position": "Forward",
+      "pir": 28.0,
+      "pts": 21.0,
+      "ast": 1.0,
+      "reb": 6.0,
+      "won": true,
+      "game": 151,
+      "slot": "SF"
+    },
+    {
+      "code": "012201",
+      "first": "Chima",
+      "last": "Moneke",
+      "club": "RED",
+      "dorsal": "95",
+      "position": "Forward",
+      "pir": 23.0,
+      "pts": 17.0,
+      "ast": 3.0,
+      "reb": 9.0,
+      "won": true,
+      "game": 157,
+      "slot": "PF"
+    },
+    {
+      "code": "012878",
+      "first": "Moses",
+      "last": "Wright",
+      "club": "MIL",
+      "dorsal": "5",
+      "position": "Center",
+      "pir": 35.0,
+      "pts": 20.0,
+      "ast": 1.0,
+      "reb": 6.0,
+      "won": true,
+      "game": 153,
+      "slot": "C"
+    }
+  ]
+}
