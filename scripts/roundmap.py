@@ -72,6 +72,7 @@ VENUES = {
     "MOVISTAR ARENA": ("Madrid", "Μαδρίτη", 40.42, -3.67),
     "VIRTUS ARENA": ("Bologna", "Μπολόνια", 44.52, 11.36),
     "PALADOZZA": ("Bologna", "Μπολόνια", 44.49, 11.33),
+    "UNIPOL HALL": ("Bologna", "Μπολόνια", 44.48, 11.27),
     "BUESA ARENA": ("Vitoria", "Βιτόρια", 42.86, -2.66),
 }
 # The city in Greek after "από" / "ως" (accusative, with its article), for the end line.
