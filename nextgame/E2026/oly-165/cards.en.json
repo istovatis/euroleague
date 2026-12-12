@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Olympiacos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Paris"
+      },
+      {
+        "tag": "When",
+        "text": "Tue 15 Dec · 21:45 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Adidas Arena"
+      },
+      {
+        "tag": "Form",
+        "text": "Olympiacos 12-4 (1st) · Paris 10-6 (7th)"
+      }
+    ]
+  }
+}

@@ -1496,6 +1496,15 @@
     "approved": true
   },
   {
+    "story": "nextgame/E2026/oly-165",
+    "when": "2026-12-13T16:00:00+02:00",
+    "langs": [
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "mvps/E2026/round-16/shots",
     "when": "2026-12-13T18:00:00+02:00",
     "langs": [
