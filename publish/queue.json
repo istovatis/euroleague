@@ -1439,6 +1439,15 @@
     "approved": true
   },
   {
+    "story": "races/E2026/round-16",
+    "when": "2026-12-12T15:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "crowds/E2026/round-16",
     "when": "2026-12-12T17:00:00+02:00",
     "langs": [
@@ -1465,6 +1474,15 @@
       "reel-en",
       "reel-el",
       "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "mvps/E2026/round-16/shots",
+    "when": "2026-12-13T18:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
     ],
     "approved": true
   },

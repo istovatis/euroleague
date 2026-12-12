@@ -1,135 +1,165 @@
 {
- "season": "E2026",
- "game": 153,
- "code": "012878",
- "first": "Moses",
- "last": "Wright",
- "club": "MIL",
- "home": "MIL",
- "away": "MUN",
- "home_pts": 81,
- "away_pts": 66,
- "overtime": false,
- "line": {
-  "pts": 20.0,
-  "fg2": "9/10",
-  "fg3": "0/1",
-  "ft": "2/4",
-  "fg": "9/11"
- },
- "events": [
-  {
-   "period": 0,
-   "clock": "08:38",
-   "pts": 0,
-   "x": 633,
-   "y": 319,
-   "made": false,
-   "three": true
-  },
-  {
-   "period": 0,
-   "clock": "08:05",
-   "pts": 2,
-   "x": -69,
-   "y": 25,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 1,
-   "clock": "07:43",
-   "pts": 2,
-   "x": -100,
-   "y": 56,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 1,
-   "clock": "07:31",
-   "pts": 2,
-   "x": -12,
-   "y": 25,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 1,
-   "clock": "05:33",
-   "pts": 2,
-   "x": 81,
-   "y": 87,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 1,
-   "clock": "04:55",
-   "pts": 2,
-   "x": 12,
-   "y": 25,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 1,
-   "clock": "03:43",
-   "pts": 2,
-   "ft": true
-  },
-  {
-   "period": 1,
-   "clock": "00:52",
-   "pts": 2,
-   "x": -100,
-   "y": 87,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 2,
-   "clock": "08:14",
-   "pts": 2,
-   "x": -6,
-   "y": 6,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 2,
-   "clock": "07:10",
-   "pts": 2,
-   "x": 62,
-   "y": 69,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 2,
-   "clock": "05:42",
-   "pts": 2,
-   "x": -62,
-   "y": 188,
-   "made": true,
-   "three": false
-  },
-  {
-   "period": 3,
-   "clock": "01:36",
-   "pts": 0,
-   "x": -207,
-   "y": 169,
-   "made": false,
-   "three": false
-  }
- ],
- "en": {
+  "season": "E2026",
+  "game": 153,
+  "code": "012878",
   "first": "Moses",
-  "last": "Wright"
- },
- "el": {
-  "first": "Μόουζες",
-  "last": "Ράιτ"
- }
+  "last": "Wright",
+  "club": "MIL",
+  "home": "MIL",
+  "away": "MUN",
+  "home_pts": 81,
+  "away_pts": 66,
+  "overtime": false,
+  "line": {
+    "pts": 20.0,
+    "fg2": "9/10",
+    "fg3": "0/1",
+    "ft": "2/4",
+    "fg": "9/11"
+  },
+  "events": [
+    {
+      "period": 0,
+      "clock": "08:38",
+      "pts": 0,
+      "x": 633,
+      "y": 319,
+      "made": false,
+      "three": true
+    },
+    {
+      "period": 0,
+      "clock": "08:05",
+      "pts": 2,
+      "x": -69,
+      "y": 25,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 1,
+      "clock": "07:43",
+      "pts": 2,
+      "x": -100,
+      "y": 56,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 1,
+      "clock": "07:31",
+      "pts": 2,
+      "x": -12,
+      "y": 25,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 1,
+      "clock": "05:33",
+      "pts": 2,
+      "x": 81,
+      "y": 87,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 1,
+      "clock": "04:55",
+      "pts": 2,
+      "x": 12,
+      "y": 25,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 1,
+      "clock": "03:43",
+      "pts": 2,
+      "ft": true
+    },
+    {
+      "period": 1,
+      "clock": "00:52",
+      "pts": 2,
+      "x": -100,
+      "y": 87,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 2,
+      "clock": "08:14",
+      "pts": 2,
+      "x": -6,
+      "y": 6,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 2,
+      "clock": "07:10",
+      "pts": 2,
+      "x": 62,
+      "y": 69,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 2,
+      "clock": "05:42",
+      "pts": 2,
+      "x": -62,
+      "y": 188,
+      "made": true,
+      "three": false
+    },
+    {
+      "period": 3,
+      "clock": "01:36",
+      "pts": 0,
+      "x": -207,
+      "y": 169,
+      "made": false,
+      "three": false
+    }
+  ],
+  "en": {
+    "first": "Moses",
+    "last": "Wright",
+    "title": "Every bucket\nright at the rim.\n*Bayern had\nno answer inside*",
+    "stats": [
+      [
+        "9/10",
+        "2-pointers"
+      ],
+      [
+        "0/1",
+        "3-pointers"
+      ],
+      [
+        "2/4",
+        "free throws"
+      ]
+    ]
+  },
+  "el": {
+    "first": "Μόουζες",
+    "last": "Ράιτ",
+    "title": "Κάθε καλάθι\nδίπλα στη στεφάνη.\n*Η Μπάγερν δεν βρήκε\nαπάντηση μέσα*",
+    "stats": [
+      [
+        "9/10",
+        "δίποντα"
+      ],
+      [
+        "0/1",
+        "τρίποντα"
+      ],
+      [
+        "2/4",
+        "βολές"
+      ]
+    ]
+  }
 }
