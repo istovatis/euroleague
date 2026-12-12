@@ -1414,6 +1414,16 @@
     "notified": "auto-approved"
   },
   {
+    "story": "maps/E2026/round-17",
+    "when": "2026-12-12T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "rounds/E2026/round-16/highlight",
     "when": "2026-12-12T12:00:00+02:00",
     "langs": [
@@ -1474,6 +1484,14 @@
       "reel-en",
       "reel-el",
       "x"
+    ],
+    "approved": true
+  },
+  {
+    "story": "maps/E2026/greek-2026-12-14",
+    "when": "2026-12-13T13:00:00+02:00",
+    "langs": [
+      "reel-el"
     ],
     "approved": true
   },

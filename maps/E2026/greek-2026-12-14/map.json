@@ -1,0 +1,53 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 165,
+   "round": 17,
+   "utc": "2026-12-15T19:45:00Z",
+   "home": "PRS",
+   "away": "OLY",
+   "venue": "ADIDAS ARENA",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 170,
+   "round": 17,
+   "utc": "2026-12-16T19:15:00Z",
+   "home": "PAN",
+   "away": "RED",
+   "venue": "TELEKOM CENTER ATHENS",
+   "from": "BELGRADE ARENA"
+  },
+  {
+   "game": 180,
+   "round": 18,
+   "utc": "2026-12-18T18:30:00Z",
+   "home": "OLY",
+   "away": "PAR",
+   "venue": "SUNEL ARENA",
+   "from": "BELGRADE ARENA"
+  },
+  {
+   "game": 179,
+   "round": 18,
+   "utc": "2026-12-18T19:00:00Z",
+   "home": "MUN",
+   "away": "PAN",
+   "venue": "SAP GARDEN",
+   "from": "TELEKOM CENTER ATHENS"
+  }
+ ],
+ "en": {
+  "title": "From Paris\n*to Athens.*"
+ },
+ "el": {
+  "title": "Από το Παρίσι\n*ως την Αθήνα.*"
+ }
+}
