@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Panathinaikos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "vs Crvena Zvezda"
+      },
+      {
+        "tag": "When",
+        "text": "Wed 16 Dec · 21:15 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Telekom Center Athens"
+      },
+      {
+        "tag": "Form",
+        "text": "Panathinaikos 12-4 (2nd) · Crvena Zvezda 9-7 (9th)"
+      }
+    ]
+  }
+}
