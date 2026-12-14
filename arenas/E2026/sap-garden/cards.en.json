@@ -1,0 +1,82 @@
+{
+  "lang": "en",
+  "round_label": "Munich",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Munich's\n*new stage*.",
+      "subtitle": "SAP Garden · Olympiapark, Munich",
+      "badges": [
+        "MUN"
+      ]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "Ice for hockey.\n*Hardwood\nfor Bayern.*",
+      "subtitle": "Red Bull Munich on the ice · December 2024"
+    },
+    {
+      "type": "list",
+      "kicker": "SAP Garden",
+      "items": [
+        {
+          "tag": "Capacity",
+          "text": "11,500"
+        },
+        {
+          "tag": "Opened",
+          "text": "27 September 2024"
+        },
+        {
+          "tag": "Home of",
+          "text": "Bayern Munich"
+        },
+        {
+          "tag": "This week",
+          "text": "Bayern vs Panathinaikos · Fri 18 Dec"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Did you know",
+      "title": "Its name won\na fan vote\n*by a whisker*.",
+      "subtitle": "SAP Garden 45.3% · SAP Park 44.8%"
+    }
+  ],
+  "x": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Munich's\n*new stage*.",
+      "subtitle": "SAP Garden · Olympiapark, Munich"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena of the week",
+      "items": [
+        {
+          "tag": "Capacity",
+          "text": "11,500"
+        },
+        {
+          "tag": "Opened",
+          "text": "27 September 2024"
+        },
+        {
+          "tag": "Home of",
+          "text": "Bayern Munich"
+        },
+        {
+          "tag": "This week",
+          "text": "Bayern vs Panathinaikos · Fri 18 Dec"
+        }
+      ]
+    }
+  ]
+}

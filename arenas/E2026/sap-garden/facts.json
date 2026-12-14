@@ -1,0 +1,46 @@
+{
+  "arena": "SAP GARDEN",
+  "euroleague": {
+    "capacity": 11500,
+    "address": "Toni-Merkens-Weg 4, 80809 Munich - Germany",
+    "home_teams": {
+      "FC Bayern Munich": 19
+    },
+    "upcoming_games": [
+      {
+        "round": 18,
+        "utc": "2026-12-18T19:00:00Z",
+        "home": "FC Bayern Munich",
+        "away": "Panathinaikos AKTOR Athens"
+      },
+      {
+        "round": 19,
+        "utc": "2026-12-22T19:00:00Z",
+        "home": "FC Bayern Munich",
+        "away": "Olympiacos Piraeus"
+      },
+      {
+        "round": 20,
+        "utc": "2026-12-30T19:00:00Z",
+        "home": "FC Bayern Munich",
+        "away": "Besiktas Fuzul Istanbul"
+      }
+    ],
+    "source": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+  },
+  "wikidata": {
+    "qid": "Q61792188",
+    "url": "https://www.wikidata.org/wiki/Q61792188",
+    "opened (P1619)": [],
+    "inception (P571)": [
+      "+2024-00-00T00:00:00Z"
+    ],
+    "capacity (P1083)": [],
+    "architect (P84, item ids)": []
+  },
+  "wikipedia": {
+    "title": "SAP Garden",
+    "url": "https://en.wikipedia.org/wiki/SAP_Garden",
+    "text": "SAP Garden is a 12,500-seat indoor arena, in Olympiapark, Munich, Germany. The arena was completed in summer 2024 and was ready for use for the 2024/25 season. The site was built at the location of the former Radstadion which was demolished in 2015. It is the home rink to ice hockey team EHC Red Bull Munich and home court to basketball team Bayern Munich.\n\n\n== History ==\n\nPlans for a new indoor arena arose primarily from the wish for a new home arena for the ice hockey team EHC Red Bull Munich who were playing at the Olympia Eishalle which was opened five years prior to the 1972 Olympic Games. In addition, BBL team Bayern Munich, playing at the Olympic basketball arena, sought a modern arena. In December 2014, the city council of Munich announced bidding for the new arena, to be built at the location of the Radstadion.\nThe architect is 3XN.\nIn 2019, it was reported that SAP gained naming rights for the arena. To avoid confusion with the SAP Arena in Mannheim, three naming proposals have been made to be voted under hashtag #NameGameOn: SAP Live (which received 9.9% of the votes), SAP Park (44.8%) and SAP Garden (45.3%).\nGroundbreaking was originally announced to take place in the winter of 2019. The first excavation work on the site began on 13 January 2020. Furthermore, the construction of the provisional construction roads with sidewalks and a pedestrian crossing started, which made accompanying tree felling work necessary. A partial building permit was available for this. The foundation stone was laid on 23 February 2021, but without guests and visitors due to the COVID-19 pandemic.\nThe arena had its first game on 27 September 2024, with the Buffalo Sabres of the NHL defeating Red Bull Munich in an exhibition game, 5-0. Former Red Bull player, current Sabres player, and Munich native JJ Peterka led the teams onto the ice and was given a solo lap, and Peterka scored the fifth goal for the Sabres, receiving an ovation as well as chants postgame.\n\n\n== See also ==\nList of indoor arenas in Germany\n\n\n== References ==\n\n\n== External links ==\n Media related to SAP Garden at Wikimedia Commons\nOfficial website (in German)"
+  }
+}
