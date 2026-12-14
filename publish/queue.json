@@ -1514,6 +1514,42 @@
     "approved": true
   },
   {
+    "story": "specialists/E2026/round-16/three",
+    "when": "2026-12-14T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-16/two",
+    "when": "2026-12-14T12:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-16/ft",
+    "when": "2026-12-14T14:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-16/all",
+    "when": "2026-12-14T16:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "nextgame/E2026/pan-170",
     "when": "2026-12-14T18:00:00+02:00",
     "langs": [
