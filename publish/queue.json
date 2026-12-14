@@ -1568,7 +1568,8 @@
       "reel-en",
       "reel-el"
     ],
-    "approved": false
+    "approved": false,
+    "notified": "https://github.com/istovatis/euroleague/issues/62"
   },
   {
     "story": "playbook/02-pick-and-pop",
