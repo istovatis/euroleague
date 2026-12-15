@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["PRS", 64, "OLY", 71],
+      "kicker": "The answer",
+      "title": "The derby loss stung.\n*Olympiacos answered by shutting Paris down.*",
+      "subtitle": "Olympiacos · road win in Paris"
+    },
+    {
+      "type": "score",
+      "badges": ["PRS", "OLY"],
+      "kicker": "Final · Adidas Arena, Paris",
+      "sides": [
+        {"team": "Paris", "score": 64, "won": false},
+        {"team": "Olympiacos", "score": 71, "won": true}
+      ],
+      "note": "Paris scored just 44 points in the first three quarters. Their 20-13 rally in the 4th came too late.",
+      "lines": [
+        ["Fournier", "22 pts · 3/7 3PT · +11"],
+        ["Milutinov", "7 pts · 12 reb · 5 ast · 22 PIR"],
+        ["Hifi (PAR)", "13 pts · 4 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Evan Fournier",
+      "title": "A Frenchman back in France.\n*Fournier silenced Paris.*",
+      "subtitle": "Olympiacos 13-4 · Paris 10-7"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["PRS", "OLY"],
+    "kicker": "The answer",
+    "sides": [
+      {"team": "Paris", "score": 64, "won": false},
+      {"team": "Olympiacos", "score": 71, "won": true}
+    ],
+    "note": "Paris scored just 44 points in the first three quarters.",
+    "lines": [
+      ["Fournier", "22 pts · 3/7 3PT · +11"],
+      ["Milutinov", "12 reb · 5 ast · 22 PIR"]
+    ]
+  }
+}
