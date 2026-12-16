@@ -1626,7 +1626,8 @@
       "reel-en",
       "reel-el"
     ],
-    "approved": false
+    "approved": true,
+    "notified": "auto-approved"
   },
   {
     "story": "rounds/E2026/round-17/day-2/02-baskonia",
@@ -1638,7 +1639,8 @@
       "reel-en",
       "reel-el"
     ],
-    "approved": false
+    "approved": true,
+    "notified": "auto-approved"
   },
   {
     "story": "rounds/E2026/round-17/day-2/03-wright",
@@ -1650,7 +1652,8 @@
       "reel-en",
       "reel-el"
     ],
-    "approved": false
+    "approved": true,
+    "notified": "auto-approved"
   },
   {
     "story": "rounds/E2026/round-17/highlight",
@@ -1662,7 +1665,8 @@
       "reel-en",
       "reel-el"
     ],
-    "approved": false
+    "approved": false,
+    "notified": "https://github.com/istovatis/euroleague/issues/65"
   },
   {
     "story": "playbook/03-horns",
