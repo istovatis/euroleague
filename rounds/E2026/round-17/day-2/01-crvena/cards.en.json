@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["PAN", 91, "RED", 103],
+      "kicker": "Shock at OAKA",
+      "title": "Crvena came to Athens and ran Panathinaikos\n*out of their own building.*",
+      "subtitle": "Crvena · statement road win"
+    },
+    {
+      "type": "score",
+      "badges": ["PAN", "RED"],
+      "kicker": "Final · OAKA, Athens",
+      "sides": [
+        {"team": "Panathinaikos", "score": 91, "won": false},
+        {"team": "Crvena", "score": 103, "won": true}
+      ],
+      "note": "Panathinaikos led 50-49 at the half. Crvena won the 3rd quarter 27-21 and the 4th 27-20.",
+      "lines": [
+        ["Jones", "25 pts · 5/6 3PT · 28 PIR"],
+        ["Carter", "16 pts · 4/4 FT"],
+        ["Lessort (PAN)", "18 pts · 6/6 2PT · 28 PIR"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Panathinaikos",
+      "title": "A week ago Panathinaikos shared the top.\n*Tonight they fell to 4th.*",
+      "subtitle": "Panathinaikos 12-5 · Crvena 10-7"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["PAN", "RED"],
+    "kicker": "Shock at OAKA",
+    "sides": [
+      {"team": "Panathinaikos", "score": 91, "won": false},
+      {"team": "Crvena", "score": 103, "won": true}
+    ],
+    "note": "Down one at the half, Crvena won the second half 54-41.",
+    "lines": [
+      ["Jones", "25 pts · 5/6 3PT · 28 PIR"],
+      ["Lessort (PAN)", "18 pts · 6/6 2PT · 28 PIR"]
+    ]
+  }
+}

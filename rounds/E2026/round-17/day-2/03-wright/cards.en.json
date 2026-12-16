@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["BES", 77, "MIL", 84],
+      "kicker": "Moses Wright",
+      "title": "Moses Wright did it again.\n*Milan rolled on in Istanbul.*",
+      "subtitle": "Milan · sixth straight win"
+    },
+    {
+      "type": "score",
+      "badges": ["BES", "MIL"],
+      "kicker": "Final · Istanbul",
+      "sides": [
+        {"team": "Besiktas", "score": 77, "won": false},
+        {"team": "Milan", "score": 84, "won": true}
+      ],
+      "note": "Milan led after every quarter: 23-13, 44-36, 65-59. Besiktas never caught up.",
+      "lines": [
+        ["Wright", "22 pts · 10/12 2PT · 7 reb · 33 PIR"],
+        ["Hall", "15 pts · 3/5 3PT"],
+        ["Wilbekin (BES)", "20 pts · 5 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Milan",
+      "title": "Milan were going nowhere.\n*Now nobody can beat them.*",
+      "subtitle": "Milan 7-10 · Besiktas 6-11"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["BES", "MIL"],
+    "kicker": "Moses Wright · 33 PIR",
+    "sides": [
+      {"team": "Besiktas", "score": 77, "won": false},
+      {"team": "Milan", "score": 84, "won": true}
+    ],
+    "note": "10 of 12 inside the arc. Milan's sixth straight win.",
+    "lines": [
+      ["Wright", "22 pts · 7 reb · 33 PIR"],
+      ["Hall", "15 pts · 3/5 3PT"]
+    ]
+  }
+}

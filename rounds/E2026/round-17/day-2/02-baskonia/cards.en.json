@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["BAS", 78, "BAR", 72],
+      "kicker": "Turnaround in Vitoria",
+      "title": "Barça had the game at half-time.\n*Then Baskonia shut the door.*",
+      "subtitle": "Baskonia · comeback win at home"
+    },
+    {
+      "type": "score",
+      "badges": ["BAS", "BAR"],
+      "kicker": "Final · Buesa Arena, Vitoria",
+      "sides": [
+        {"team": "Baskonia", "score": 78, "won": true},
+        {"team": "Barça", "score": 72, "won": false}
+      ],
+      "note": "Barça led 43-35 at the half. Baskonia won the 3rd quarter 23-9 and held on.",
+      "lines": [
+        ["Duarte", "18 pts · 7/8 FT · +12"],
+        ["Simmons", "13 pts · 6 ast"],
+        ["Kamenjas", "11 reb · +13"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Barça",
+      "title": "Nine points in a whole quarter.\n*Barça have now lost five in a row.*",
+      "subtitle": "Baskonia 5-12 · Barça 8-9"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["BAS", "BAR"],
+    "kicker": "Turnaround in Vitoria",
+    "sides": [
+      {"team": "Baskonia", "score": 78, "won": true},
+      {"team": "Barça", "score": 72, "won": false}
+    ],
+    "note": "Down 8 at the half, Baskonia won the 3rd quarter 23-9.",
+    "lines": [
+      ["Duarte", "18 pts · 7/8 FT"],
+      ["Simmons", "13 pts · 6 ast"]
+    ]
+  }
+}

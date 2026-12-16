@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 17",
+  "ig": [
+    {
+      "type": "hook",
+      "badges": ["OLY"],
+      "kicker": "Round 17",
+      "title": "Round 17 belonged to Olympiacos.\n*Alone on top again.*",
+      "subtitle": "Olympiacos · won in Paris as Panathinaikos fell at home"
+    },
+    {
+      "type": "score",
+      "badges": ["MAD", "MIL"],
+      "kicker": "Player of the round · PIR",
+      "sides": [
+        {"team": "Theo Maledon", "score": 39, "won": true},
+        {"team": "Moses Wright", "score": 33, "won": false}
+      ],
+      "note": "12 of 13 at the line and the best line of the round. Real still lost 99-100 to Bayern.",
+      "lines": [
+        ["Maledon (RM)", "29 pts · 6 ast · 12/13 FT"],
+        ["Wright (MIL)", "22 pts · 10/12 2PT · 7 reb"]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "The table after Round 17",
+      "items": [
+        {"tag": "1 · 13-4", "text": "Olympiacos · *Alone on top*"},
+        {"tag": "2 · 12-5", "text": "Fenerbahçe · *Up 1*"},
+        {"tag": "3 · 12-5", "text": "Valencia · *Up 1*"},
+        {"tag": "4 · 12-5", "text": "Panathinaikos · *Down 2, beaten at home*"},
+        {"tag": "6 · 10-7", "text": "Crvena · *Up 3, won at OAKA*"}
+      ]
+    }
+  ],
+  "x": {
+    "type": "list",
+    "kicker": "Round 17 · the table",
+    "items": [
+      {"tag": "1 · 13-4", "text": "Olympiacos · *Alone on top*"},
+      {"tag": "2 · 12-5", "text": "Fenerbahçe · *Up 1*"},
+      {"tag": "4 · 12-5", "text": "Panathinaikos · *Down 2*"},
+      {"tag": "MVP", "text": "Theo Maledon · *39 PIR*"}
+    ]
+  }
+}
