@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Olympiacos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "vs Partizan"
+      },
+      {
+        "tag": "When",
+        "text": "Fri 18 Dec · 20:30 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Sunel Arena"
+      },
+      {
+        "tag": "Form",
+        "text": "Olympiacos 13-4 (1st) · Partizan 10-7 (6th)"
+      }
+    ]
+  }
+}
