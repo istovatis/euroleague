@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Panathinaikos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Bayern"
+      },
+      {
+        "tag": "When",
+        "text": "Fri 18 Dec · 21:00 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Sap Garden"
+      },
+      {
+        "tag": "Form",
+        "text": "Panathinaikos 12-5 (4th) · Bayern 5-12 (18th)"
+      }
+    ]
+  }
+}
