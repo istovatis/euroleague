@@ -1678,6 +1678,30 @@
     "approved": true
   },
   {
+    "story": "rounds/E2026/round-18/day-1/01-real",
+    "when": "2026-12-18T00:18:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-18/day-1/02-zalgiris",
+    "when": "2026-12-18T00:19:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [

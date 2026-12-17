@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["HTA", 109, "ZAL", 110],
+      "kicker": "Thriller in Sofia",
+      "title": "Dead level after three quarters.\n*Zalgiris found the one point that mattered.*",
+      "subtitle": "Zalgiris · road win by a single point"
+    },
+    {
+      "type": "score",
+      "badges": ["HTA", "ZAL"],
+      "kicker": "Final · Arena 8888, Sofia",
+      "sides": [
+        {"team": "Hapoel", "score": 109, "won": false},
+        {"team": "Zalgiris", "score": 110, "won": true}
+      ],
+      "note": "80-80 after three quarters. Zalgiris won the 4th 30-29.",
+      "lines": [
+        ["Edwards", "21 pts · 6/6 FT · 22 PIR"],
+        ["Valanciunas", "11 pts · 10 reb in 11 min"],
+        ["Bryant (HTA)", "25 pts · 7/7 FT · 29 PIR"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Hapoel",
+      "title": "Hapoel scored 109 points at home\n*and still lost.*",
+      "subtitle": "Zalgiris 10-8 · Hapoel 8-10"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["HTA", "ZAL"],
+    "kicker": "Thriller in Sofia",
+    "sides": [
+      {"team": "Hapoel", "score": 109, "won": false},
+      {"team": "Zalgiris", "score": 110, "won": true}
+    ],
+    "note": "80-80 after three quarters. Zalgiris won the 4th 30-29.",
+    "lines": [
+      ["Edwards", "21 pts · 6/6 FT"],
+      ["Bryant (HTA)", "25 pts · 29 PIR"]
+    ]
+  }
+}

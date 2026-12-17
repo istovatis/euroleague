@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["MAD", 107, "PAM", 101],
+      "kicker": "Real strike back",
+      "title": "Real Madrid were stumbling.\n*Then they took down one of Europe's best.*",
+      "subtitle": "Real Madrid · statement win at home"
+    },
+    {
+      "type": "score",
+      "badges": ["MAD", "PAM"],
+      "kicker": "Final · Movistar Arena, Madrid",
+      "sides": [
+        {"team": "Real Madrid", "score": 107, "won": true},
+        {"team": "Valencia", "score": 101, "won": false}
+      ],
+      "note": "Real won the 3rd quarter 25-13 and led 86-71 after three. Valencia hit back with 30 in the 4th.",
+      "lines": [
+        ["Feliz", "24 pts · 3/7 3PT · 25 PIR"],
+        ["Maledon", "17 pts · 8/8 FT · 23 PIR"],
+        ["Brooks (VAL)", "34 pts · 5/10 3PT · 36 PIR"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Armoni Brooks",
+      "title": "Brooks poured in 34 for Valencia.\n*Real Madrid still had the answer.*",
+      "subtitle": "Real Madrid 10-8 · Valencia 12-6"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["MAD", "PAM"],
+    "kicker": "Real strike back",
+    "sides": [
+      {"team": "Real Madrid", "score": 107, "won": true},
+      {"team": "Valencia", "score": 101, "won": false}
+    ],
+    "note": "Real won the 3rd quarter 25-13, then held off Valencia's late push.",
+    "lines": [
+      ["Feliz", "24 pts · 25 PIR"],
+      ["Brooks (VAL)", "34 pts · 36 PIR"]
+    ]
+  }
+}
