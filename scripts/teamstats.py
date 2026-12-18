@@ -44,7 +44,7 @@ CATS = [
     ("rebounds", {"en": "Most rebounds", "el": "Περισσότερα ριμπάουντ"}, {"en": "rebounds", "el": "ριμπάουντ"}, 0),
     ("blocks", {"en": "Most blocks", "el": "Περισσότερα κοψίματα"}, {"en": "blocks", "el": "κοψίματα"}, 0),
 ]
-INTRO, STEP, END_GAP, HOLD = 1.3, 1.9, .5, 3.2  # seconds
+INTRO, STEP, END_GAP, HOLD = 1.3, 1.9, 0, 3.2   # seconds; a row is one bar of the beat (4 beats at 126 BPM)
 TOP, ROW = 478, 132                              # px: the first row's y; per row
 
 
@@ -300,25 +300,41 @@ function seek(ms) {
 
 
 def soundtrack(folder, lang, total, out):
-    """A stamp for every revealed row with a rising tone (each category a step higher), ticks as the number counts,
-    a low hit for the closing line, the outro chord."""
+    """Our own trap beat (the owner's choice, 2026-12-18), from the kit in sfx.py: one bar per row (STEP is four beats,
+    about 126 BPM). The first frame builds with the bell motif and a riser; the drop lands on the first row; every row
+    a stamp and an 808 on its reveal, the groove growing row by row (hats, then the clap, then the melody and the
+    pad); the closing line on an air horn, a deep 808 and a roar; the beat fades under the outro chord."""
     import render_reel
-    from sfx import Mix
+    from sfx import Ab1, Bb1, C2, CHORDS, Eb2, F2, G2, MOTIF, Mix
     end, _ = timeline()
     m = Mix(total, seed=13)
-    put, tone, noise, lowpass = m.put, m.tone, m.noise, m.lowpass
-    bed = noise(end + 1)
-    put(.12 * (lowpass(bed, 10) - lowpass(bed, 60)), 0)  # a quiet arena murmur
+    q = STEP / 4
+    lead = INTRO - 2 * q  # the build into the first row
+    m.put(m.pad(CHORDS[0], INTRO, .05), 0)
+    for k, f in enumerate(MOTIF[4:]):
+        m.put(m.bell(f, g=.12), lead + k * q / 2)
+    m.put(m.riser(INTRO, .22), 0)
+    for k in range(8):
+        m.put(m.clap(.06 + .25 * k / 8), lead + k * q / 4)
+    roots = [C2, Eb2, F2, G2, Ab1 * 2, Bb1 * 2, C2]   # one 808 note per row, climbing
     for k in range(len(CATS)):
         t = INTRO + k * STEP
-        m.swoosh(t - .18, .16, .22)
-        put(.6 * m.knock(1), t)
-        f = 440 * 2 ** (k * 2 / 12)
-        put(.28 * tone(f, f, .35, .12), t + .02)
-        for j in range(6):
-            put(.07 * tone(1800, 1800, .03, .01), t + .1 + j * .13)
-    put(.5 * tone(120, 45, .8, .3), end)
-    m.chord(total - render_reel.OUTRO + .1)
+        g = .55 + .25 * k / (len(CATS) - 1)
+        m.put(m.knock(.5), t)                          # the row's stamp
+        bass = [(0, roots[k], 1.5, None), (6, roots[k], 1, None), (10, roots[k] * 1.5, .9, None)]
+        m.trap_bar(t, q, g, bass=bass, motif=MOTIF if k >= 2 else None, chord=CHORDS[k % 2] if k >= 4 else None,
+                   claps=k >= 1, kicks=(0, 7, 10) if k >= 1 else (0,))
+    m.put(m.horn(1.0, .1), end)
+    m.put(m.b808(C2 / 2, 1.4, g=.5), end)
+    m.put(m.roar(2.4, .8), end)
+    bass = [(0, C2, 1.5, None), (6, C2, 1, Eb2), (10, G2 / 2, .9, None), (12, Bb1, 1.2, Ab1)]
+    t0, b, outro = end, 0, total - render_reel.OUTRO
+    while t0 < total - .3:
+        fade = 1 if t0 < outro else max(0, 1 - (t0 - outro) / (total - .3 - outro + .01))
+        m.trap_bar(t0, q, .75 * fade, bass=bass, motif=MOTIF, chord=CHORDS[b % 2])
+        t0 += 4 * q
+        b += 1
+    m.chord(outro + .1, gain=.09)
     return m.write(out)
 
 
