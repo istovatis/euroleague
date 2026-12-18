@@ -29,7 +29,7 @@ FULL = {"en": "{p}% full", "el": "{p}% πληρότητα"}
 FANS = {"en": "fans", "el": "φίλαθλοι"}
 GAMES = {"en": "games", "el": "αγώνες"}
 POST_AT = "17:00"                      # Athens, Saturday
-INTRO, STEP, HOLD = 1.0, .75, 2.8      # seconds: before the first row; per row; the end held
+INTRO, STEP, HOLD = 1.0, 60 / 92, 2.8  # seconds: before the first row; per row (a beat at 92 BPM); the end held
 TOP, ROW = 610, 100                    # px: the first row's y; per row
 
 
@@ -241,29 +241,37 @@ function seek(ms) {
 
 
 def soundtrack(folder, lang, total, out):
-    """A crowd that grows row by row (emptiest to fullest), a soft tick per row, a roar and a hit for the fullest, the
-    outro chord."""
-    import numpy as np
+    """Our own West Coast beat (G-funk, the owner's choice, 2026-12-18), from the GFunk kit in sfx.py: one row per beat
+    at 92 BPM. The first frame: a Rhodes chord and the whine lead gliding in; the groove drops on the first row (the
+    smallest crowd); the biggest crowd lands on a roar, and a crowd's "yeeei!" that started on the 3rd biggest crowd and grew row by row, the lead climbing; the
+    groove rides through the end and fades under the outro chord."""
     import render_reel
-    from sfx import Mix
+    from sfx import CM9, G1, GM9, GFunk
     d = json.loads((folder / "crowds.json").read_text())
     end, _ = timeline(d)
-    m = Mix(total)
-    n = len(d["arenas"])
-    for k in range(n):  # k = 0 is the emptiest, revealed first
-        t0 = INTRO + k * STEP
-        level = .05 + .25 * (k + 1) / n
-        x = m.noise(STEP + .4)
-        crowd = m.lowpass(m.lowpass(x, 40), 20) * np.sin(np.linspace(0, np.pi, len(x)))
-        m.put(level * 6 * crowd, t0)
-        m.put(m.knock(.18), t0)
-    x = m.noise(2.6)
-    roar = m.lowpass(m.lowpass(x, 25), 12) * np.minimum(1, m.t(len(x)) / .15) * m.decay(len(x), 1.1)
-    m.put(2.2 * roar, end + .1)
-    m.put(.55 * m.tone(110, 48, .7, .25), end + .1)
-    m.swoosh(end + .45, gain=.12, dur=.25)
-    m.swoosh(end + .67, gain=.12, dur=.25)
-    m.chord(total - render_reel.OUTRO + .1)
+    m = GFunk(total, seed=17)
+    q = STEP
+    m.put(m.rhodes(GM9, INTRO + q, .06), 0)
+    m.put(m.whine([(0, 784.0), (1, 698.5), (1.5, 784.0)], q, .05), INTRO - 2 * q if INTRO > 2 * q else 0)
+    outro = total - render_reel.OUTRO
+    t0, b = INTRO, 0
+    while t0 < total - .3:
+        fade = 1 if t0 < outro else max(0, 1 - (t0 - outro) / (total - .3 - outro + .01))
+        m.gfunk_bar(t0, q, .8 * fade, root=G1 if b % 2 == 0 else G1 * 4 / 3, chord=GM9 if b % 2 == 0 else CM9,
+                    fill=b % 2 == 1)
+        if b % 2 == 0:  # the lead: a lazy two-bar phrase, climbing once the biggest crowd is in
+            hi = 1.5 if t0 >= end - 4 * q else 1
+            m.put(m.whine([(0, 784.0 * hi), (1.5, 932.3 * hi), (2.5, 880.0 * hi), (4, 698.5 * hi), (5.5, 784.0 * hi)],
+                          q, .05 * fade), t0)
+        t0 += 4 * q
+        b += 1
+    r = m.roar(1.6, 1.0, tau=.5)                    # the biggest crowd, the last row: a dark roar for the impact
+    m.put(m.lowpass(m.lowpass(r, 30), 30), end - q)
+    # the people yelling: a "yeeei!" that starts on the 3rd biggest crowd and grows, a bigger wave each row, to the top
+    for k, (voices, g) in enumerate(((12, .28), (22, .5), (36, .8))):
+        t = end - (3 - k) * q
+        m.put(m.yeeei(total - t - .2 if k == 2 else 3.2 - k * .3, g, voices=voices), t)
+    m.chord(outro + .1, gain=.08)
     return m.write(out)
 
 

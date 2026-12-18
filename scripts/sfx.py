@@ -152,3 +152,128 @@ class Mix:
 C2, Eb2, F2, G2, Ab1, Bb1 = 65.41, 77.78, 87.31, 98.0, 51.91, 58.27
 MOTIF = [523.3, 622.3, 784.0, 622.3, 830.6, 784.0, 622.3, 587.3]
 CHORDS = ([130.8, 155.6, 196.0], [103.8, 130.8, 155.6])
+
+
+class GFunk(Mix):
+    """A West Coast (G-funk) kit, the owner's choice for the biggest crowds (2026-12-18): a laid-back swung groove,
+    a rubbery synth bass that slides, Rhodes-style 9th chords with a slow tremolo, the high sine "whine" lead, a
+    handclap on 2 and 4. Everything synthesized, like the rest of sfx.py."""
+    SWING = .58   # the off-beat 16th lands at 58% of each 8th
+
+    def step(self, t0, q, k):
+        """The time of 16th k of a bar starting at t0 (beat q), swung."""
+        pair, odd = divmod(k, 2)
+        return t0 + pair * q / 2 + (self.SWING * q / 2 if odd else 0)
+
+    def funk_bass(self, f, dur, slide_to=None, g=1.0):
+        n = int(dur * RATE)
+        tt = self.t(n)
+        f_t = np.full(n, f)
+        if slide_to:
+            f_t = f * (slide_to / f) ** np.clip((tt - dur * .6) / (dur * .3), 0, 1)
+        ph = 2 * np.pi * np.cumsum(f_t) / RATE
+        x = sum(np.sin(h * ph) / h ** 1.3 for h in range(1, 7))      # a soft saw: warm, rubbery
+        x = self.lowpass(x, 6) * self.env(n, .006, dur * .7)
+        x[-200:] *= np.linspace(1, 0, 200)
+        return g * np.tanh(1.8 * x)
+
+    def rhodes(self, fs, dur, g=1.0):
+        n = int(dur * RATE)
+        tt = self.t(n)
+        x = sum(np.sin(2 * np.pi * f * tt) + .25 * np.sin(2 * np.pi * f * 7 * tt) * np.exp(-tt / .05) for f in fs)
+        return g * x * (1 + .25 * np.sin(2 * np.pi * 4.5 * tt)) * self.env(n, .01, dur * .55)
+
+    def whine(self, notes, q, g=1.0):
+        """The G-funk lead: one sine gliding between notes [(start beat, Hz)], with a lazy vibrato; returns a sound
+        that starts at the first note."""
+        last = notes[-1][0] + 2
+        n = int(last * q * RATE)
+        tt = self.t(n)
+        beats = tt / q
+        k = np.searchsorted([b for b, _ in notes], beats, side="right") - 1      # glide only near each note change
+        starts = np.array([b for b, _ in notes])
+        prev = np.array([notes[max(0, i - 1)][1] for i in range(len(notes))])
+        cur = np.array([h for _, h in notes])
+        a = np.clip((beats - starts[k]) / .18, 0, 1)
+        f = prev[k] * (cur[k] / prev[k]) ** a
+        f = f * (1 + .012 * np.sin(2 * np.pi * 5.5 * tt) * np.clip(tt / .5, 0, 1))
+        x = np.sin(2 * np.pi * np.cumsum(f) / RATE) + .15 * np.sin(4 * np.pi * np.cumsum(f) / RATE)
+        return g * x * np.minimum(1, tt / .08) * np.minimum(1, (tt[-1] - tt) / .3)
+
+    VOWELS = {"i": (290, 2250, 2900), "e": (480, 1850, 2550), "ae": (650, 1700, 2500)}
+    WORDS = {  # a word as its vowels over time: (fraction of the voice's length, vowel)
+        "yeeei": [(0, "i"), (.12, "e"), (.75, "ae"), (1, "i")],
+    }
+
+    def voice(self, dur, f0, word, rise=1.25, breath=0.0):
+        """One person shouting a word: a buzzing glottal source (a saw with pitch jitter and vibrato, a hoarse edge)
+        whose pitch rises into the shout and falls off, shaped frame by frame by the word's moving vowel formants
+        (overlap-add); `breath` seconds of an aspirated "h" before the voice."""
+        n = int(dur * RATE)
+        tt = self.t(n)
+        contour = f0 * (1 + (rise - 1) * np.sin(np.pi * np.clip(tt / dur, 0, 1)) ** .5)
+        jitter = 1 + .02 * np.convolve(self.rng.standard_normal(n), np.ones(441) / 441 ** .5, "same") / 2
+        f = contour * jitter * (1 + .015 * np.sin(2 * np.pi * self.rng.uniform(4, 7) * tt))
+        voiced = np.clip((tt - breath) / .03, 0, 1)
+        src = (2 * ((np.cumsum(f) / RATE) % 1) - 1) * voiced + (.15 + .8 * (1 - voiced)) * self.rng.standard_normal(n)
+        path = self.WORDS[word]
+        fr = np.fft.rfftfreq(1024, 1 / RATE)
+        win = np.hanning(1024)
+        out = np.zeros(n + 1024)
+        src = np.concatenate([src, np.zeros(1024)])
+        for a in range(0, n, 512):  # 1024-sample frames, half overlapping: the formants follow the word
+            x = a / max(1, n)
+            k = max(i for i, (p_, _) in enumerate(path) if p_ <= x) if x > 0 else 0
+            p0, v0 = path[k]
+            p1, v1 = path[min(k + 1, len(path) - 1)]
+            w = 0 if p1 == p0 else (x - p0) / (p1 - p0)
+            F = [(1 - w) * c0 + w * c1 for c0, c1 in zip(self.VOWELS[v0], self.VOWELS[v1])]
+            shape = (np.exp(-((fr - F[0]) / 110) ** 2) + .8 * np.exp(-((fr - F[1]) / 160) ** 2)
+                     + .3 * np.exp(-((fr - F[2]) / 220) ** 2))
+            out[a:a + 1024] += np.fft.irfft(np.fft.rfft(src[a:a + 1024] * win) * shape, 1024)
+        out = out[:n]
+        env = np.minimum(1, tt / .03) * np.minimum(1, (dur - tt) / (.35 * dur))
+        return out / (np.abs(out).max() + 1e-9) * env
+
+    def pitch(self):
+        return self.rng.uniform(130, 240) if self.rng.random() < .55 else self.rng.uniform(240, 430)
+
+    def yeeei(self, dur, g=1.0, voices=36, spread=.3):
+        """A crowd's long "yeeei!": many voices, lower and higher, rising into it within `spread` seconds of each
+        other, each its own length."""
+        n = int(dur * RATE)
+        out = np.zeros(n)
+        for _ in range(voices):
+            start = self.rng.uniform(0, spread)
+            v = self.voice(self.rng.uniform(1.0, dur - start), self.pitch(), "yeeei", rise=self.rng.uniform(1.2, 1.5))
+            i = int(start * RATE)
+            out[i:i + len(v)] += v[:n - i] * self.rng.uniform(.5, 1)
+        tt = self.t(n)
+        return g * out / (np.abs(out).max() + 1e-9) * np.minimum(1, (dur - tt) / (.45 * dur))
+
+    def gfunk_bar(self, t0, q, g=1.0, root=98.0, chord=None, fill=False):
+        """One bar of the groove: kick on 1, the and of 2, 3-and; snare and clap on 2 and 4; swung 8th hats with an
+        open hat on the and of 4; the bass bouncing on the root and its octave; a Rhodes chord on 1 and the and of 2."""
+        at = lambda k: self.step(t0, q, k)
+        for k in (0, 6, 10):
+            self.put(self.kick(.75 * g), at(k))
+        for k in (4, 12):
+            self.put(self.snare(.5 * g), at(k))
+            self.put(self.clap(.55 * g), at(k) + .004)
+        for k in range(0, 16, 2):
+            self.put(self.hat(.13 * g), at(k))
+        for k in (3, 11):
+            self.put(self.hat(.07 * g), at(k))
+        self.put(self.hat(.1 * g, True), at(14))
+        for k, mul, dur, to in ((0, 1, 1.4, None), (6, 1, .5, None), (7, 2, .4, None), (10, 1, .9, None),
+                                (14, 1.5, .5, 2 if fill else None)):
+            self.put(self.funk_bass(root * mul, dur * q, root * (to or mul) if to else None, g=.55 * g), at(k))
+        if chord:
+            self.put(self.rhodes(chord, 1.6 * q, .07 * g), at(0))
+            self.put(self.rhodes(chord, 1.2 * q, .05 * g), at(6))
+
+
+# G minor for the G-funk: roots and 9th chords (Gm9, Cm9)
+G1, C2_ = 49.0, 65.41
+GM9 = [196.0, 233.1, 293.7, 349.2, 440.0]
+CM9 = [261.6, 311.1, 392.0, 466.2, 587.3]
