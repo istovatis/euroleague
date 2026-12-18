@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["OLY", 80, "PAR", 71],
+      "kicker": "Still alone on top",
+      "title": "Partizan had Olympiacos beaten after three.\n*Then came the fourth quarter.*",
+      "subtitle": "Olympiacos · comeback win at home"
+    },
+    {
+      "type": "score",
+      "badges": ["OLY", "PAR"],
+      "kicker": "Final · Sunel Arena",
+      "sides": [
+        {"team": "Olympiacos", "score": 80, "won": true},
+        {"team": "Partizan", "score": 71, "won": false}
+      ],
+      "note": "Partizan led 54-53 after three. Olympiacos won the 4th quarter 27-17.",
+      "lines": [
+        ["Fournier", "19 pts · 3/9 3PT · 4 ast"],
+        ["Vezenkov", "18 pts · 5/5 FT · 19 PIR"],
+        ["T. Jones", "13 pts · 7/8 FT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The top of Europe",
+      "title": "Fenerbahçe and Panathinaikos kept winning.\n*Olympiacos are still one step ahead.*",
+      "subtitle": "Olympiacos 14-4 · Fenerbahçe and Panathinaikos 13-5"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["OLY", "PAR"],
+    "kicker": "Still alone on top",
+    "sides": [
+      {"team": "Olympiacos", "score": 80, "won": true},
+      {"team": "Partizan", "score": 71, "won": false}
+    ],
+    "note": "Partizan led after three. Olympiacos won the 4th quarter 27-17.",
+    "lines": [
+      ["Fournier", "19 pts · 3/9 3PT"],
+      ["Vezenkov", "18 pts · 19 PIR"]
+    ]
+  }
+}

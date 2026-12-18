@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["BAS", 100, "PRS", 83],
+      "kicker": "Baskonia on fire",
+      "title": "Baskonia are climbing out of the basement.\n*Paris never saw them coming.*",
+      "subtitle": "Baskonia · a rout of a top-8 team at home"
+    },
+    {
+      "type": "score",
+      "badges": ["BAS", "PRS"],
+      "kicker": "Final · Buesa Arena, Vitoria",
+      "sides": [
+        {"team": "Baskonia", "score": 100, "won": true},
+        {"team": "Paris", "score": 83, "won": false}
+      ],
+      "note": "Baskonia scored 63 in the first half and led 87-69 after three.",
+      "lines": [
+        ["Sedekerskis", "15 pts · 2/2 3PT · 27 PIR"],
+        ["Lawson", "17 pts · 3/4 3PT"],
+        ["Faried", "14 pts · 7/8 2PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Five in a row",
+      "title": "Baskonia have won five straight.\n*Nobody wants to see them right now.*",
+      "subtitle": "Baskonia 6-12 · Paris 10-8"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["BAS", "PRS"],
+    "kicker": "Baskonia on fire",
+    "sides": [
+      {"team": "Baskonia", "score": 100, "won": true},
+      {"team": "Paris", "score": 83, "won": false}
+    ],
+    "note": "63 points in the first half. Five wins in a row.",
+    "lines": [
+      ["Sedekerskis", "15 pts · 27 PIR"],
+      ["Lawson", "17 pts · 3/4 3PT"]
+    ]
+  }
+}

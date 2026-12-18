@@ -1704,6 +1704,54 @@
     "notified": "auto-approved"
   },
   {
+    "story": "rounds/E2026/round-18/day-2/01-olympiacos",
+    "when": "2026-12-19T00:03:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-18/day-2/02-baskonia",
+    "when": "2026-12-19T00:04:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-18/day-2/03-crvena",
+    "when": "2026-12-19T00:05:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-18/highlight",
+    "when": "2026-12-19T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [

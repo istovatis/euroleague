@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "badges": ["OLY", "PAN"],
+      "kicker": "Round 18",
+      "title": "Round 18 belonged to Greece's big two.\n*Olympiacos held the top. Panathinaikos climbed the podium.*",
+      "subtitle": "Olympiacos came back at home · Panathinaikos won in Munich"
+    },
+    {
+      "type": "score",
+      "badges": ["PAM", "RED"],
+      "kicker": "Player of the round · PIR",
+      "sides": [
+        {"team": "Armoni Brooks", "score": 36, "won": true},
+        {"team": "Chris Jones", "score": 34, "won": false}
+      ],
+      "note": "Brooks had the best line of the round, but Valencia lost 101-107 in Madrid. Jones's came in a 40-point win.",
+      "lines": [
+        ["Brooks (VAL)", "34 pts · 5/10 3PT · 7/8 FT"],
+        ["Jones (CZV)", "19 pts · 12 ast · 4 stl"]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "The table after Round 18",
+      "items": [
+        {"tag": "1 · 14-4", "text": "Olympiacos · *Still alone on top*"},
+        {"tag": "2 · 13-5", "text": "Fenerbahçe · *Five straight wins*"},
+        {"tag": "3 · 13-5", "text": "Panathinaikos · *Up 1, won in Munich*"},
+        {"tag": "4 · 12-6", "text": "Valencia · *Down 1, beaten in Madrid*"},
+        {"tag": "7 · 10-8", "text": "Real Madrid · *Up 2*"}
+      ]
+    }
+  ],
+  "x": {
+    "type": "list",
+    "kicker": "Round 18 · the table",
+    "items": [
+      {"tag": "1 · 14-4", "text": "Olympiacos · *Still alone on top*"},
+      {"tag": "2 · 13-5", "text": "Fenerbahçe · *Five straight*"},
+      {"tag": "3 · 13-5", "text": "Panathinaikos · *Up 1*"},
+      {"tag": "MVP", "text": "Armoni Brooks · *36 PIR*"}
+    ]
+  }
+}

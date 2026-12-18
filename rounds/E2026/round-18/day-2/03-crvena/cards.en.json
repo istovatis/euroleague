@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 18",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["RED", 113, "BES", 73],
+      "kicker": "A night to remember in Belgrade",
+      "title": "Crvena didn't just beat Besiktas.\n*They ran them out of the building.*",
+      "subtitle": "Crvena · the biggest win of the round"
+    },
+    {
+      "type": "score",
+      "badges": ["RED", "BES"],
+      "kicker": "Final · Belgrade Arena",
+      "sides": [
+        {"team": "Crvena", "score": 113, "won": true},
+        {"team": "Besiktas", "score": 73, "won": false}
+      ],
+      "note": "Crvena led 58-37 at the half and 85-52 after three.",
+      "lines": [
+        ["C. Jones", "19 pts · 12 ast · 4 stl · 34 PIR"],
+        ["Kramer", "17 pts · 5/8 3PT"],
+        ["Carter", "11 pts · 6 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Chris Jones",
+      "title": "Chris Jones ran the show.\n*Besiktas never found an answer.*",
+      "subtitle": "Crvena 11-7 · Besiktas 6-12"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["RED", "BES"],
+    "kicker": "Crvena by 40",
+    "sides": [
+      {"team": "Crvena", "score": 113, "won": true},
+      {"team": "Besiktas", "score": 73, "won": false}
+    ],
+    "note": "58-37 at the half. The biggest win of Round 18.",
+    "lines": [
+      ["C. Jones", "19 pts · 12 ast · 34 PIR"],
+      ["Kramer", "17 pts · 5/8 3PT"]
+    ]
+  }
+}
