@@ -215,7 +215,7 @@ def reel_document(folder, lang):
     import render_reel
     data = json.loads((folder / "lineup.json").read_text())
     doc, _, _ = page(folder, data, lang, "reel")
-    first, step, hold = 0.9, 1.0, 2.4   # seconds: the teaser before the PG lands, between players, full five on screen
+    first, step, hold = FIRST, STEP, HOLD
     total = first + step * len(SLOTS) + hold + render_reel.OUTRO
     script = """
 const ease = 'cubic-bezier(.2,.8,.2,1)', pop = 'cubic-bezier(.3,1.5,.5,1)', fall = 'cubic-bezier(.55,0,1,.45)';
@@ -236,7 +236,7 @@ function setup() {
   anim(teaser, [{opacity: 1}, {opacity: 0}], %(last_hit)d, 400, 'linear', 'forwards');  // answered once the C lands
   %(slots)s.forEach((slot, k) => {
     const spot = document.querySelector(`.spot[data-slot="${slot}"]`), t = %(first)d + k * %(step)d;
-    const box = spot.querySelector('.tile > div'), hit = t + 390;  // the moment the tile hits the floor
+    const box = spot.querySelector('.tile > div'), hit = t + %(land)d;  // the moment the tile hits the floor
     // The empty slot: a dashed outline with the position and a "?", breathing until its player crushes it.
     const empty = add(spot, `left:0;top:0;width:${box.offsetWidth}px;height:${box.offsetHeight}px;border:5px dashed %(accent)s;border-radius:22px;background:#0b0f15aa;display:flex;` +
                       `flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:900`);
@@ -281,7 +281,7 @@ function setup() {
                                          end + 350 + k * 120, 420));
 }
 function seek(ms) { document.getAnimations().forEach(a => { a.currentTime = ms; }); }
-""" % dict(slots=json.dumps(SLOTS), first=first * 1000, last_hit=(first + step * (len(SLOTS) - 1)) * 1000 + 390,
+""" % dict(slots=json.dumps(SLOTS), first=first * 1000, last_hit=(first + step * (len(SLOTS) - 1) + LAND) * 1000, land=LAND * 1000,
            fg=BRAND["colors"]["fg"], step=step * 1000, outro_at=(total - render_reel.OUTRO) * 1000,
            accent=BRAND["colors"]["accent"])
     teaser = (f'<div class="teaser" style="position:absolute;left:72px;top:420px;font-weight:700;font-size:48px;'
@@ -289,6 +289,54 @@ function seek(ms) { document.getAnimations().forEach(a => { a.currentTime = ms; 
     doc = doc.replace('<div class="spot"', teaser + '<div class="spot"', 1)
     extra = f"<style>{render_reel.outro_css()}</style>{render_reel.outro_html(lang)}<script>{script}</script>"
     return doc.replace("</body>", extra + "</body>"), total
+
+
+FIRST, STEP, HOLD = 0.9, 1.0, 2.4   # seconds: the teaser before the PG lands, between players, the full five on screen
+LAND = .39                          # seconds from a tile's drop to its hit on the court
+
+
+def soundtrack(folder, lang, total, out):
+    """Our own trap beat (the owner's choice, 2026-12-18), from the kit in sfx.py: 120 BPM, so the players land two
+    beats apart. The teaser: the dark bell motif and a riser; the drop on the PG's slam; every slam a big 808 (a step
+    higher each player, PG to C), a kick and a crowd hit, the groove rolling between them; after the C, the full beat
+    with an air horn, then it fades under the outro chord."""
+    import numpy as np
+    import render_reel
+    from sfx import Bb1, C2, CHORDS, Eb2, F2, G2, MOTIF, Mix
+    m = Mix(total, seed=9)
+    q = .5                                         # 120 BPM: STEP is two beats
+    hits = [FIRST + k * STEP + LAND for k in range(len(SLOTS))]
+    drop, end = hits[0], total - render_reel.OUTRO
+    # the teaser: the motif, a pad and a riser into the PG's slam
+    lead = drop - 2 * q
+    m.put(m.pad(CHORDS[0], drop, .05), 0)
+    for k, f in enumerate(MOTIF[4:]):
+        m.put(m.bell(f, g=.12), lead + k * q / 2)
+    m.put(m.riser(drop, .22), 0)
+    for k in range(8):
+        m.put(m.clap(.06 + .25 * k / 8), lead + k * q / 4)
+    # the slams: an 808 a step higher each player, a kick and a crowd hit on each, the groove in between
+    notes = [C2, Eb2, F2, G2, Bb1 * 2]
+    for k, t in enumerate(hits):
+        m.put(m.b808(notes[k], 2 * q * .95, g=.55), t)
+        m.put(m.kick(.7), t)
+        m.put(m.roar(.9, .35 + .05 * k, tau=.25), t)
+        m.trap_bar(t, q / 2, .75, kicks=(), claps=False, motif=None, chord=None)   # a bar of hats at double speed: two beats
+        m.put(m.clap(.7), t + q)
+        m.put(m.bell(MOTIF[2 * k % 8], g=.14), t)
+        m.put(m.bell(MOTIF[(2 * k + 1) % 8], g=.12), t + q / 2)
+    # the full five: the whole groove, an air horn, then a fade under the outro
+    bass = [(0, C2, 1.5, None), (6, C2, 1, Eb2), (10, G2 / 2, .9, None), (12, Bb1, 1.2, None)]
+    t0 = hits[-1] + 2 * q
+    m.put(m.horn(1.0, .1), hits[-1])
+    b = 0
+    while t0 < total - .3:
+        fade = 1 if t0 < end else max(0, 1 - (t0 - end) / (total - .3 - end + .01))
+        m.trap_bar(t0, q, .7 * fade, bass=bass, motif=MOTIF, chord=CHORDS[b % 2])
+        t0 += 4 * q
+        b += 1
+    m.chord(end + .1, gain=.09)
+    return m.write(out)
 
 
 def render(folder):

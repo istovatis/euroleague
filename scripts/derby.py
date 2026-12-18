@@ -492,127 +492,48 @@ function seek(ms) {
 
 
 def fans_sound(d, lang, total, out):
-    """Our own trap beat (the owner's choice, 2026-12-10), synthesized here like every Reel sound: 144 BPM, so each
-    line (1.25 s) is three beats. Before the drop: a dark minor bell motif, ticking hi-hats, a soft 808 and a crowd
-    that builds, then a riser and a snare roll, a breath of silence, and the drop on "The derby.": a sliding 808, kick
-    and clap, rolling hats, an air horn and a roar. "Pick a side." lands on a downbeat; the beat runs into the outro
-    and fades under its chord."""
+    """Our own trap beat (the owner's choice, 2026-12-10), from the kit in sfx.py: 144 BPM, so each line (1.25 s) is
+    three beats. Before the drop: a dark minor bell motif, ticking hi-hats, a soft 808 and a crowd that builds, then a
+    riser and a snare roll; the drop on "The derby.": a sliding 808, kick and clap, rolling hats, an air horn and a
+    roar. "Pick a side." lands on a deep 808; the beat runs into the outro and fades under its chord."""
     import numpy as np
     import render_reel
-    from sfx import Mix, RATE
+    from sfx import Ab1, Bb1, C2, CHORDS, Eb2, G2, MOTIF, Mix
     derby, clock, end, _ = f_timeline(d, lang)
     m = Mix(total, seed=5)
-    q = 60 / 144                      # a beat; a 16th is q / 4
+    q = 60 / 144
     s16 = q / 4
-    t_ = m.t
-
-    def env(n, a, tau):
-        tt = t_(n)
-        return np.minimum(1, tt / a) * np.exp(-tt / tau)
-
-    def b808(f, dur, slide_to=None, g=1.0):  # a sub bass with a pitch drop on the attack, saturated so phones hear it
-        n = int(dur * RATE)
-        tt = t_(n)
-        f_t = f * (1 + 1.6 * np.exp(-tt / .03))
-        if slide_to:
-            f_t = f_t * (slide_to / f) ** np.clip((tt - dur * .55) / (dur * .35), 0, 1)
-        x = np.sin(2 * np.pi * np.cumsum(f_t) / RATE)
-        x = np.tanh(2.6 * x) * env(n, .003, dur * .6)
-        x[-200:] *= np.linspace(1, 0, 200)
-        return g * x
-
-    def kick(g=1.0):
-        n = int(.22 * RATE)
-        tt = t_(n)
-        x = np.sin(2 * np.pi * np.cumsum(55 + 140 * np.exp(-tt / .025)) / RATE) * np.exp(-tt / .07)
-        return g * np.tanh(2 * x)
-
-    def clap(g=1.0):
-        n = int(.25 * RATE)
-        x = m.noise(.25)
-        x = x - m.lowpass(x, 6)
-        e = np.zeros(n)
-        for k, o in enumerate((0, .011, .022)):  # three hands, then the room
-            i = int(o * RATE)
-            e[i:] += (.8 if k < 2 else 1) * np.exp(-t_(n - i) / (.012 if k < 2 else .09))
-        return g * x * e
-
-    def hat(g=1.0, open_=False):
-        x = m.noise(.12 if open_ else .05)
-        x = x - m.lowpass(x, 2)
-        return g * x * np.exp(-t_(len(x)) / (.045 if open_ else .012))
-
-    def bell(f, dur=.5, g=1.0):  # a dark pluck: a few odd harmonics, fast decay
-        n = int(dur * RATE)
-        tt = t_(n)
-        x = sum(a * np.sin(2 * np.pi * f * h * tt) for h, a in ((1, 1), (2, .35), (3, .18), (4.2, .08)))
-        return g * x * env(n, .004, .22)
-
-    def pad(fs, dur, g=1.0):
-        n = int(dur * RATE)
-        tt = t_(n)
-        x = sum(np.sin(2 * np.pi * f * tt + .3 * np.sin(2 * np.pi * .7 * tt)) for f in fs)
-        return g * x * np.minimum(1, tt / .4) * np.minimum(1, (dur - tt) / .4)
-
-    C2, Eb2, F2, G2, Ab1, Bb1 = 65.41, 77.78, 87.31, 98.0, 51.91, 58.27
-    MOTIF = [523.3, 622.3, 784.0, 622.3, 830.6, 784.0, 622.3, 587.3]   # C5 Eb5 G5 Eb5 Ab5 G5 Eb5 D5, in 8ths
     bars_pre = int(np.floor(derby / (4 * q)))         # whole bars that fit before the drop, ending on it
     start = derby - bars_pre * 4 * q
-    # --- before the drop -------------------------------------------------------------------------------------
     for b in range(bars_pre):
         t0 = start + b * 4 * q
         last = b == bars_pre - 1
         build = (b + 1) / bars_pre
-        m.put(pad([130.8, 155.6, 196.0] if b % 2 == 0 else [103.8, 130.8, 155.6], 4 * q, .05), t0)
+        m.put(m.pad(CHORDS[b % 2], 4 * q, .05), t0)
         for k, f in enumerate(MOTIF):
-            m.put(bell(f, g=.10 + .05 * build), t0 + k * 2 * s16)
+            m.put(m.bell(f, g=.10 + .05 * build), t0 + k * 2 * s16)
         if b >= 1 and not last:
-            m.put(b808(C2 if b % 2 else Ab1 * 1.26, 2 * q, g=.35 * build), t0)
+            m.put(m.b808(C2 if b % 2 else Ab1 * 1.26, 2 * q, g=.35 * build), t0)
         for k in range(16 if not last else 12):
             if k % 2 == 0 or (b >= 1 and k in (13, 15)):
-                m.put(hat(.10 + .08 * build), t0 + k * s16)
+                m.put(m.hat(.10 + .08 * build), t0 + k * s16)
         if b >= 1 and not last:
-            m.put(clap(.35), t0 + 2 * q)
-        if last:  # the riser and a snare roll into the drop, then a breath of silence
-            n = int(4 * q * RATE)
-            x = m.noise(4 * q)
-            sweep = x - m.lowpass(x, 3)
-            m.put(.25 * sweep * np.linspace(0, 1, n) ** 2, t0)
+            m.put(m.clap(.35), t0 + 2 * q)
+        if last:  # the riser and a snare roll into the drop
+            m.put(m.riser(4 * q, .25), t0)
             for k in range(12):
-                m.put(clap(.08 + .3 * k / 12), t0 + 2 * q + k * (2 * q - s16 * 2) / 12)
-    # the crowd under it all, building to the drop
-    x = m.noise(derby + .2)
-    crowd = m.lowpass(m.lowpass(x, 40), 20)
-    m.put((.4 + 3.5 * np.clip(t_(len(x)) / derby, 0, 1) ** 1.5) * crowd, 0)
-    # --- the drop ---------------------------------------------------------------------------------------------
+                m.put(m.clap(.08 + .3 * k / 12), t0 + 2 * q + k * (2 * q - s16 * 2) / 12)
+    x = m.noise(derby + .2)  # the crowd under it all, building to the drop
+    m.put((.4 + 3.5 * np.clip(m.t(len(x)) / derby, 0, 1) ** 1.5) * m.lowpass(m.lowpass(x, 40), 20), 0)
     post_end = total - .3
-    bars_post = int(np.ceil((post_end - derby) / (4 * q)))
-    bass = [(0, C2, 1.5 * q, None), (6, C2, q, Eb2), (10, G2 / 2 * 1.0, q * .9, None), (12, Bb1, 1.2 * q, Ab1)]
-    for b in range(bars_post):
+    bass = [(0, C2, 1.5, None), (6, C2, 1, Eb2), (10, G2 / 2, .9, None), (12, Bb1, 1.2, Ab1)]
+    for b in range(int(np.ceil((post_end - derby) / (4 * q)))):
         t0 = derby + b * 4 * q
         fade = 1 if t0 < end else max(0, 1 - (t0 - end) / (post_end - end + .01))
-        for k, f, dur, to in bass:
-            m.put(b808(f, dur, to, g=.9 * fade), t0 + k * s16)
-        for k in (0, 7, 10):
-            m.put(kick(.8 * fade), t0 + k * s16)
-        m.put(clap(.75 * fade), t0 + 2 * q)
-        for k in range(16):  # 8ths, with 16th and 32nd rolls at the end of each half-bar
-            m.put(hat(.16 * fade), t0 + k * s16)
-            if k in (6, 7, 14, 15):
-                m.put(hat(.12 * fade), t0 + k * s16 + s16 / 2)
-        m.put(hat(.12 * fade, True), t0 + 3 * q + s16 * 2)
-        for k, f in enumerate(MOTIF):
-            m.put(bell(f, g=.12 * fade), t0 + k * 2 * s16)
-        m.put(pad([130.8, 155.6, 196.0] if b % 2 == 0 else [103.8, 130.8, 155.6], 4 * q, .06 * fade), t0)
-    r = m.noise(3.0)
-    roar = m.lowpass(m.lowpass(r, 25), 12) * np.minimum(1, t_(len(r)) / .1) * m.decay(len(r), 1.2)
-    m.put(2.0 * roar, derby)
-    n = int(1.1 * RATE)
-    tt = t_(n)
-    horn = sum(np.sign(np.sin(2 * np.pi * f * tt + 3 * np.sin(2 * np.pi * 5 * tt))) for f in (233, 294, 349))
-    horn = m.lowpass(horn, 8) * np.minimum(1, tt / .04) * np.minimum(1, (1.1 - tt) / .15)
-    m.put(.13 * horn, derby)
-    m.put(b808(C2 / 2 * 1.0, 1.2, g=.5), clock)   # "Pick a side." on a deep 808 hit
+        m.trap_bar(t0, q, fade, bass=bass, motif=MOTIF, chord=CHORDS[b % 2])
+    m.put(m.roar(3.0, 2.0), derby)
+    m.put(m.horn(1.1, .13), derby)
+    m.put(m.b808(C2 / 2, 1.2, g=.5), clock)   # "Pick a side." on a deep 808 hit
     m.chord(total - render_reel.OUTRO + .1, gain=.09)
     return m.write(out)
 
