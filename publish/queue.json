@@ -1678,32 +1678,6 @@
     "approved": true
   },
   {
-    "story": "rounds/E2026/round-18/day-1/01-real",
-    "when": "2026-12-18T00:18:00+02:00",
-    "langs": [
-      "en",
-      "el",
-      "x",
-      "reel-en",
-      "reel-el"
-    ],
-    "approved": true,
-    "notified": "auto-approved"
-  },
-  {
-    "story": "rounds/E2026/round-18/day-1/02-zalgiris",
-    "when": "2026-12-18T00:19:00+02:00",
-    "langs": [
-      "en",
-      "el",
-      "x",
-      "reel-en",
-      "reel-el"
-    ],
-    "approved": true,
-    "notified": "auto-approved"
-  },
-  {
     "story": "rounds/E2026/round-18/day-2/01-olympiacos",
     "when": "2026-12-19T00:03:00+02:00",
     "langs": [
