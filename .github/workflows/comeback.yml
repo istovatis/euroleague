@@ -1,0 +1,45 @@
+name: Comeback of the round
+
+# After a finished round: the round's biggest comeback (scripts/comeback.py pick: the games list, then one live-API
+# play-by-play per game, a second apart; live.euroleague.net, which the cloud routine's network can't reach) ->
+# comebacks/<season>/round-NN/ with captions, queued approved for Sunday 11:00 Athens as Reels on both Instagram
+# accounts and the English video on X, without approval (the owner's decision, 2026-12-19). A round whose best
+# comeback is too small (comeback.py MIN_DRAMA) gets no Reel. The Reel is rendered at publish time. The Saturday
+# routine starts it by pushing kick/comeback, then adds the scorer's Greek name (ROUTINE.md); the clock is a backup.
+on:
+  push:
+    branches: [main]
+    paths: ["kick/comeback"]
+  schedule:
+    - cron: "0 16 * * 6"   # Saturday 18:00 Athens
+    - cron: "0 6 * * 0"    # Sunday 08:00 Athens
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: comeback
+  cancel-in-progress: false
+
+jobs:
+  comeback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pick and queue
+        run: |
+          git config user.name "parquet-hoops-bot"
+          git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
+          python3 scripts/comeback.py pick
+          git add comebacks publish/queue.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Comeback of the round queued"
+            git pull -q --rebase origin main
+            git push -q origin main
+          fi

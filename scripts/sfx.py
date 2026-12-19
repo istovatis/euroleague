@@ -277,3 +277,77 @@ class GFunk(Mix):
 G1, C2_ = 49.0, 65.41
 GM9 = [196.0, 233.1, 293.7, 349.2, 440.0]
 CM9 = [261.6, 311.1, 392.0, 466.2, 587.3]
+
+
+class Broadcast(GFunk):
+    """A big TV sports theme of our own (the owner's choice for the comeback, 2026-12-19): synthesized brass with a
+    bright attack, timpani, a crash cymbal, strings and a driving rock beat. An original melody, nothing copied."""
+
+    def brass(self, f, dur, g=1.0):
+        """A brass note: harmonics that brighten on the attack (the "blat") and mellow as it holds, a slight vibrato,
+        two voices a few cents apart for a section's width."""
+        n = int(dur * RATE)
+        tt = self.t(n)
+        bright = 3 + 9 * np.exp(-tt / .08) + 3 * np.minimum(1, tt / .3)
+        out = np.zeros(n)
+        for det in (.997, 1.003):
+            ph = 2 * np.pi * f * det * np.cumsum(1 + .006 * np.sin(2 * np.pi * 5.5 * tt) * np.minimum(1, tt / .3)) / RATE
+            for h in range(1, 12):
+                out += np.sin(h * ph) * np.exp(-h / bright) / h ** .6
+        env = np.minimum(1, tt / .025) * (1 - .25 * (1 - np.exp(-tt / .15))) * np.minimum(1, (dur - tt) / .06)
+        return g * out / 6 * env
+
+    def brass_chord(self, fs, dur, g=1.0):
+        return sum(self.brass(f, dur, g / len(fs) ** .5) for f in fs)
+
+    def timpani(self, f, dur=1.2, g=1.0):
+        n = int(dur * RATE)
+        tt = self.t(n)
+        x = sum(a * np.sin(2 * np.pi * f * k * (1 + .02 * np.exp(-tt / .05)) * tt) for k, a in ((1, 1), (1.5, .5), (1.98, .3)))
+        x += .4 * self.lowpass(self.noise(dur), 8) * np.exp(-tt / .02)
+        return g * x * np.exp(-tt / (.35 * dur))
+
+    def roll(self, f, dur, g=1.0):
+        """A timpani roll that swells from nothing."""
+        n = int(dur * RATE)
+        out = np.zeros(n + int(.6 * RATE))
+        k = 0
+        while k * .055 < dur:
+            hit = self.timpani(f, .6, .25 + .75 * (k * .055 / dur) ** 1.6)
+            i = int(k * .055 * RATE)
+            out[i:i + len(hit)] += hit
+            k += 1
+        return g * out / (np.abs(out).max() + 1e-9)
+
+    def crash(self, g=1.0, dur=2.2):
+        x = self.noise(dur)
+        x = x - self.lowpass(x, 3)
+        return g * x * np.exp(-self.t(len(x)) / (dur * .35))
+
+    def strings(self, fs, dur, g=1.0):
+        n = int(dur * RATE)
+        tt = self.t(n)
+        x = sum(np.sin(2 * np.pi * f * d * tt) + .3 * np.sin(4 * np.pi * f * d * tt) for f in fs for d in (.996, 1.004))
+        return g * x / len(fs) * np.minimum(1, tt / .35) * np.minimum(1, (dur - tt) / .35)
+
+    def rock_bar(self, t0, q, g=1.0, root=73.42):
+        """A driving bar: kick on 1 and 3 (and the and of 3), snare on 2 and 4, 8th hats, the bass in 8ths."""
+        for k, w in ((0, 1), (2, 1), (2.5, .7)):
+            self.put(self.kick(.8 * g * w), t0 + k * q)
+        for k in (1, 3):
+            self.put(self.snare(.55 * g), t0 + k * q)
+            self.put(self.clap(.25 * g), t0 + k * q)
+        for k in range(8):
+            self.put(self.hat(.1 * g), t0 + k * q / 2)
+        for k in range(8):
+            self.put(self.funk_bass(root * (2 if k in (3, 7) else 1), q * .45, g=.4 * g), t0 + k * q / 2)
+
+
+# D major for the broadcast theme
+D = {"A3": 220.0, "B3": 246.9, "D4": 293.7, "E4": 329.6, "F#4": 370.0, "G4": 392.0, "A4": 440.0, "B4": 493.9,
+     "C#5": 554.4, "D5": 587.3, "E5": 659.3, "F#5": 740.0, "G5": 784.0, "A5": 880.0, "Bb4": 466.2, "F4": 349.2}
+# our own theme: (beat, note, beats long), two phrases of two bars
+THEME = [(0, "A4", .75), (.75, "D5", .25), (1, "E5", 1), (2, "F#5", 1.5), (3.5, "E5", .5),
+         (4, "D5", .75), (4.75, "B4", .25), (5, "A4", 1), (6, "D5", 2),
+         (8, "A4", .75), (8.75, "D5", .25), (9, "E5", 1), (10, "F#5", 1), (11, "G5", .5), (11.5, "F#5", .5),
+         (12, "A5", 3)]
