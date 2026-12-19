@@ -1743,6 +1743,16 @@
     "notified": "auto-approved"
   },
   {
+    "story": "maps/E2026/round-19",
+    "when": "2026-12-19T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "rounds/E2026/round-18/highlight",
     "when": "2026-12-19T12:00:00+02:00",
     "langs": [
@@ -1754,6 +1764,14 @@
     ],
     "approved": true,
     "notified": "https://github.com/istovatis/euroleague/issues/68"
+  },
+  {
+    "story": "maps/E2026/greek-2026-12-21",
+    "when": "2026-12-20T13:00:00+02:00",
+    "langs": [
+      "reel-el"
+    ],
+    "approved": true
   },
   {
     "story": "playbook/03-horns",

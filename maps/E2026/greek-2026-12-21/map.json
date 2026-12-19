@@ -1,0 +1,35 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 184,
+   "round": 19,
+   "utc": "2026-12-22T19:00:00Z",
+   "home": "MUN",
+   "away": "OLY",
+   "venue": "SAP GARDEN",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 187,
+   "round": 19,
+   "utc": "2026-12-23T16:00:00Z",
+   "home": "DUB",
+   "away": "PAN",
+   "venue": "COCA-COLA ARENA",
+   "from": "TELEKOM CENTER ATHENS"
+  }
+ ],
+ "en": {
+  "title": "From Munich\n*to Dubai.*"
+ },
+ "el": {
+  "title": "Από το Μόναχο\n*ως το Ντουμπάι.*"
+ }
+}

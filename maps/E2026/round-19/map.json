@@ -1,0 +1,102 @@
+{
+ "season": "E2026",
+ "round": 19,
+ "games": [
+  {
+   "game": 181,
+   "round": 19,
+   "utc": "2026-12-22T17:00:00Z",
+   "home": "BES",
+   "away": "ULK",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "from": "ULKER SPORTS AND EVENT HALL"
+  },
+  {
+   "game": 182,
+   "round": 19,
+   "utc": "2026-12-22T18:45:00Z",
+   "home": "HTA",
+   "away": "PAR",
+   "venue": "ARENA 8888 SOFIA",
+   "from": "BELGRADE ARENA"
+  },
+  {
+   "game": 184,
+   "round": 19,
+   "utc": "2026-12-22T19:00:00Z",
+   "home": "MUN",
+   "away": "OLY",
+   "venue": "SAP GARDEN",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 183,
+   "round": 19,
+   "utc": "2026-12-22T19:00:00Z",
+   "home": "ASV",
+   "away": "BAR",
+   "venue": "LDLC ARENA",
+   "from": "PALAU BLAUGRANA"
+  },
+  {
+   "game": 185,
+   "round": 19,
+   "utc": "2026-12-22T19:30:00Z",
+   "home": "VIR",
+   "away": "MAD",
+   "venue": "UNIPOL HALL",
+   "from": "MOVISTAR ARENA"
+  },
+  {
+   "game": 187,
+   "round": 19,
+   "utc": "2026-12-23T16:00:00Z",
+   "home": "DUB",
+   "away": "PAN",
+   "venue": "COCA-COLA ARENA",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 188,
+   "round": 19,
+   "utc": "2026-12-23T18:00:00Z",
+   "home": "ZAL",
+   "away": "PAM",
+   "venue": "ZALGIRIO ARENA",
+   "from": "ROIG ARENA"
+  },
+  {
+   "game": 186,
+   "round": 19,
+   "utc": "2026-12-23T19:00:00Z",
+   "home": "RED",
+   "away": "BAS",
+   "venue": "BELGRADE ARENA",
+   "from": "BUESA ARENA"
+  },
+  {
+   "game": 189,
+   "round": 19,
+   "utc": "2026-12-23T19:05:00Z",
+   "home": "TEL",
+   "away": "IST",
+   "venue": "ALEKSANDAR NIKOLIC HALL",
+   "from": "TURKCELL BASKETBALL DEVELOPMENT CENTER"
+  },
+  {
+   "game": 190,
+   "round": 19,
+   "utc": "2026-12-23T19:30:00Z",
+   "home": "MIL",
+   "away": "PRS",
+   "venue": "UNIPOL FORUM",
+   "from": "ADIDAS ARENA"
+  }
+ ],
+ "en": {
+  "title": "From Lyon\n*to Dubai.*"
+ },
+ "el": {
+  "title": "Από τη Λυών\n*ως το Ντουμπάι.*"
+ }
+}
