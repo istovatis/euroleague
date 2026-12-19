@@ -1,0 +1,81 @@
+{
+  "season": "E2026",
+  "round": 18,
+  "players": [
+    {
+      "code": "010568",
+      "first": "Chris",
+      "last": "Jones",
+      "club": "RED",
+      "dorsal": "1",
+      "position": "Guard",
+      "pir": 34.0,
+      "pts": 19.0,
+      "ast": 12.0,
+      "reb": 4.0,
+      "won": true,
+      "game": 175,
+      "slot": "PG"
+    },
+    {
+      "code": "013384",
+      "first": "Armoni",
+      "last": "Brooks",
+      "club": "PAM",
+      "dorsal": "12",
+      "position": "Guard",
+      "pir": 36.0,
+      "pts": 34.0,
+      "ast": 3.0,
+      "reb": 6.0,
+      "won": false,
+      "game": 174,
+      "slot": "SG"
+    },
+    {
+      "code": "007831",
+      "first": "Shavon",
+      "last": "Shields",
+      "club": "ULK",
+      "dorsal": "31",
+      "position": "Forward",
+      "pir": 25.0,
+      "pts": 22.0,
+      "ast": 0.0,
+      "reb": 4.0,
+      "won": true,
+      "game": 173,
+      "slot": "SF"
+    },
+    {
+      "code": "007230",
+      "first": "Tadas",
+      "last": "Sedekerskis",
+      "club": "BAS",
+      "dorsal": "8",
+      "position": "Forward",
+      "pir": 27.0,
+      "pts": 15.0,
+      "ast": 3.0,
+      "reb": 7.0,
+      "won": true,
+      "game": 177,
+      "slot": "PF"
+    },
+    {
+      "code": "011194",
+      "first": "Filip",
+      "last": "Petrusev",
+      "club": "DUB",
+      "dorsal": "30",
+      "position": "Center",
+      "pir": 33.0,
+      "pts": 21.0,
+      "ast": 3.0,
+      "reb": 7.0,
+      "won": true,
+      "game": 172,
+      "slot": "C"
+    }
+  ]
+}

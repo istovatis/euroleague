@@ -1766,6 +1766,18 @@
     "notified": "https://github.com/istovatis/euroleague/issues/68"
   },
   {
+    "story": "lineups/E2026/round-18",
+    "when": "2026-12-19T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "crowds/E2026/round-18",
     "when": "2026-12-19T17:00:00+02:00",
     "langs": [
