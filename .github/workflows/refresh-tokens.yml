@@ -1,0 +1,64 @@
+name: Refresh Instagram tokens
+
+# Every Monday: renew both Instagram tokens (IG_TOKEN_EN, IG_TOKEN_EL) for another 60 days and save them back as
+# repository secrets, so they never expire (they did on 2026-12-17 and nothing reached Instagram for two days).
+# Instagram renews a long-lived token only while it is still valid (and at least 24 hours old), hence weekly.
+# Writing secrets needs SECRETS_TOKEN: a fine-grained personal access token for this repository with
+# "Secrets: Read and write" (GitHub's own workflow token cannot write secrets). A failure opens an issue that
+# mentions the owner, so there is time to generate new tokens by hand before the old ones run out.
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # Monday 05:00 Athens
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: refresh-tokens
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Renew and save
+        env:
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+          IG_TOKEN_EL: ${{ secrets.IG_TOKEN_EL }}
+          GH_TOKEN: ${{ secrets.SECRETS_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -u
+          if [ -z "$GH_TOKEN" ]; then echo "::error::SECRETS_TOKEN is not set"; exit 1; fi
+          failed=""
+          for lang in EN EL; do
+            var="IG_TOKEN_$lang"
+            old="${!var}"
+            resp=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$old")
+            new=$(printf '%s' "$resp" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("access_token",""))')
+            if [ -z "$new" ]; then
+              err=$(printf '%s' "$resp" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("error",{}).get("message","no response"))')
+              echo "::error::$var not renewed: $err"
+              failed="$failed $var"
+              continue
+            fi
+            echo "::add-mask::$new"
+            days=$(printf '%s' "$resp" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("expires_in",0)//86400)')
+            printf '%s' "$new" | gh secret set "$var" --repo "$REPO"
+            echo "$var renewed: valid for $days more days"
+          done
+          echo "FAILED=$failed" >> "$GITHUB_ENV"
+          [ -z "$failed" ]
+      - name: Tell the owner
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "Instagram tokens: renewal failed (${FAILED:-setup})" \
+            --body "@${{ github.repository_owner }} the weekly renewal of the Instagram tokens failed (${FAILED:-SECRETS_TOKEN missing}). Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+          If a token has expired, generate a new one (developers.facebook.com → the app → Instagram → API setup with Instagram business login → Generate token) and set it with \`gh secret set IG_TOKEN_EN\` / \`gh secret set IG_TOKEN_EL\`."
