@@ -1,0 +1,45 @@
+name: Guess who?
+
+# After a finished round: the season shot-chart quiz (scripts/guesswho.py pick: first the new games' shots from the
+# live API, ~10 calls a second apart, cached in shots/ like the specialists' job does; then the season totals, one
+# call) -> guesswho/<season>/round-NN/ with captions, queued approved for Sunday 12:00 Athens as Reels on both
+# Instagram accounts and the English video on X, without approval (the owner's decision, 2026-12-20). The Reel is
+# rendered at publish time and never names the player. The Saturday routine starts it by pushing kick/guesswho; the
+# clock is a backup.
+on:
+  push:
+    branches: [main]
+    paths: ["kick/guesswho"]
+  schedule:
+    - cron: "30 16 * * 6"   # Saturday 18:30 Athens
+    - cron: "30 6 * * 0"    # Sunday 08:30 Athens
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: guesswho
+  cancel-in-progress: false
+
+jobs:
+  guesswho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache shots, pick and queue
+        run: |
+          git config user.name "parquet-hoops-bot"
+          git config user.email "parquet-hoops-bot@users.noreply.github.com"
+          git config merge.queue.driver "python3 scripts/merge_queue.py %O %A %B"
+          python3 scripts/guesswho.py pick
+          git add shots guesswho publish/queue.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Guess who? queued"
+            git pull -q --rebase origin main
+            git push -q origin main
+          fi

@@ -210,6 +210,8 @@ def pick(season):
     else:
         weeks = sorted(d for d in base.glob("round-*") if d.is_dir())[-RECENT:]
         skip = {p["code"] for w in weeks for f in w.glob("*/specialists.json") for p in json.loads(f.read_text())["players"]}
+        from guesswho import recent
+        skip |= recent(season)   # a recent guess-who's player would give its answer away
         get_data(folder, season, skip, games)
     queue = [sys.executable, str(ROOT / "scripts" / "publish_queue.py")]
     listed = subprocess.run(queue + ["list"], capture_output=True, text=True).stdout

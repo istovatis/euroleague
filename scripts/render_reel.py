@@ -183,7 +183,7 @@ function seek(ms) {
 def render(story, lang):
     folder = (ROOT / story).resolve() if not pathlib.Path(story).is_absolute() else pathlib.Path(story)
     if any((folder / f).exists() for f in ("lineup.json", "mvp.json", "shots.json", "race.json", "map.json", "crowds.json", "specialists.json",
-                                             "play.json", "teams.json", "derby.json", "comeback.json")):
+                                             "play.json", "teams.json", "derby.json", "comeback.json", "guesswho.json")):
         # Scenes with their own sound: the MVP of the round (mvp.py, spotlights find the player), the shot chart
         # (shotchart.py, every shot of his night), the season leaders race (race.py) and the next round on the map
         # (roundmap.py), the round's biggest crowds (crowds.py) and the season's specialists (specialists.py)
@@ -207,6 +207,8 @@ def render(story, lang):
             import derby as scene
         elif (folder / "comeback.json").exists():  # the comeback of the round (comeback.py): the score line
             import comeback as scene
+        elif (folder / "guesswho.json").exists():  # guess who? a season shot-chart quiz (guesswho.py)
+            import guesswho as scene
         else:
             import roundmap as scene
         doc, total = scene.reel_document(folder, lang)
