@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Olympiacos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Bayern"
+      },
+      {
+        "tag": "When",
+        "text": "Tue 22 Dec · 21:00 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Sap Garden"
+      },
+      {
+        "tag": "Form",
+        "text": "Olympiacos 14-4 (1st) · Bayern 5-13 (18th)"
+      }
+    ]
+  }
+}
