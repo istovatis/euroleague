@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Panathinaikos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Dubai"
+      },
+      {
+        "tag": "When",
+        "text": "Wed 23 Dec · 18:00 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Coca-Cola Arena"
+      },
+      {
+        "tag": "Form",
+        "text": "Panathinaikos 13-5 (3rd) · Dubai 12-6 (5th)"
+      }
+    ]
+  }
+}

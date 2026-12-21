@@ -1886,6 +1886,15 @@
     "notified": "https://github.com/istovatis/euroleague/issues/70"
   },
   {
+    "story": "nextgame/E2026/pan-187",
+    "when": "2026-12-21T18:00:00+02:00",
+    "langs": [
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [
