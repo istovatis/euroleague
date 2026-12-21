@@ -1873,6 +1873,18 @@
     "approved": true
   },
   {
+    "story": "arenas/E2026/arena-8888-sofia",
+    "when": "2026-12-21T18:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [

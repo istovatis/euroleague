@@ -1,0 +1,48 @@
+{
+  "arena": "ARENA 8888 SOFIA",
+  "euroleague": {
+    "capacity": 12373,
+    "address": "",
+    "home_teams": {
+      "Hapoel IBI Tel Aviv": 17
+    },
+    "upcoming_games": [
+      {
+        "round": 19,
+        "utc": "2026-12-22T18:45:00Z",
+        "home": "Hapoel IBI Tel Aviv",
+        "away": "Partizan Mozzart Bet Belgrade"
+      },
+      {
+        "round": 20,
+        "utc": "2026-12-29T19:00:00Z",
+        "home": "Hapoel IBI Tel Aviv",
+        "away": "Maccabi Rapyd Tel Aviv"
+      },
+      {
+        "round": 22,
+        "utc": "2027-01-12T17:00:00Z",
+        "home": "Hapoel IBI Tel Aviv",
+        "away": "Paris Basketball"
+      }
+    ],
+    "source": "https://api-live.euroleague.net/v2/competitions/E/seasons/E2026/games"
+  },
+  "wikidata": {
+    "qid": "Q641325",
+    "url": "https://www.wikidata.org/wiki/Q641325",
+    "opened (P1619)": [
+      "+2010-07-30T00:00:00Z"
+    ],
+    "inception (P571)": [],
+    "capacity (P1083)": [
+      "+14545"
+    ],
+    "architect (P84, item ids)": []
+  },
+  "wikipedia": {
+    "title": "Arena Sofia",
+    "url": "https://en.wikipedia.org/wiki/Arena_Sofia",
+    "text": "Arena Sofia (Bulgarian: Арена София, [ɐˈrɛnə ˈsɔfijə]), currently known as Arena 8888 Sofia for sponsorship reasons, is a multi-purpose indoor arena located in Sofia, Bulgaria. Opened in July 2011, it has a general seating capacity of 12,373.\nDesigned as a universal hall for cultural events and sports, the arena could host up to 30 types of sports, including basketball, volleyball, handball, futsal, boxing, tennis, weightlifting, fencing and gymnastics competitions, as well as concerts with a maximum capacity of 17,906 in its largest configuration.\nIt was formerly called Arena Armeets after the Bulgarian insurance company Armeets purchased the naming rights, until the sponsorship was terminated in October 2022. Since September 2024, it is sponsored by the online gambling platform 8888.bg.\n\n\n== Construction and facilities ==\n\nThe decision to build a new multi-purpose arena in the Bulgarian capital with financial support from the Bulgarian state was made in 2008. A tender process was subsequently launched and in early June 2009, the Ministry of Youth and Sports of Bulgaria officially launched the project and revealed that state-owned company Glavbolgarstroy, as the primary contractor, had submitted the winning bid for this tender. The construction was initially projected to cost 107 million Bulgarian lev. During the 2009 Bulgarian parliamentary election campaign, the groundbreaking ceremony was performed on 2 July 2009, by the then Prime Minister of Bulgaria, Sergey Stanishev. Following the change of government in 2009, the new government under Boyko Borisov determined that the financing of the project was not secured. Against the backdrop of the global economic crisis, the government of Borissov was able to renegotiate the construction costs and reduce them to 90 million BGN.\nThe new arena complex was designed by architect Zheko Tilev and built in the Slatina district, near Aviation Square and Tsarigradsko shose boulevard. It was officially opened on 30 July 2011 by Prime Minister Borisov, with the opening event including a friendly match held between the Bulgarian and Serbian men's national volleyball teams that was attended by more than 12,000 spectators and televised live by Bulgarian National Television.\nThe main seating capacity in the stands is 12,373 for basketball and volleyball matches, with the possibility of increasing up to 13,500 seats for wrestling and tennis competitions, 15,500 for boxing matches, and up to 17,900 when configured for concerts. Telescopic stands, with seating for 3,500 spectators, can be entirely or partially folded away in order to place additional seating on the arena floor or to clear the entire area for a standing audience. The arena has air conditioning, electronic dashboards, a high-resolution video cube and meets all the hosting requirements of the international sport federations. There are 887 parking lots, 614 of them placed in a central exterior parking, 231 placed in near streets and 42 designated for disabled people. The underground level of the arena features a number of dressing rooms, a press conference hall which can accommodate 120 journalists, a smaller sports training hall with 200 seats, a fitness and spa center, restaurant and snack bar.\n\n\n== Major events and notable firsts ==\n\nThe first major concert in the arena was held by Jean Michel Jarre, followed by artists Sade and Amorphis.\nThe arena has hosted the 2012 European Taekwon-do ITF championship in May, followed by the 2012 Aerobic Gymnastics World Championships in the first three days of June. The city was previously awarded the 2004 edition of the event.\nDuring three days in February 2012 the arena hosted the Cirque du Soleil show Saltimbanco for the first time in Bulgaria. Between 9 and 11 November 2012 it also hosted the travelling ice show Disney on Ice, another debut for the country.\nThe Junior Eurovision Song Contest 2015 was held in the arena on 21 November 2015, the first time a Eurovision event was held in Bulgaria.\nThe arena recorded its first sold-out game on 9 June 2012, when 12,501 fans (128 more than the official capacity) came to see the Olympic qualification volleyball match between France and Bulgaria. It was originally scheduled to be used for the 2020 FIBA Under-17 Basketball World Cup but was ultimately canceled due to the COVID-19 pandemic.\nBulgaria's ruling GERB party is a consistent user of the arena, having held its rallies and conferences within it for years.\nOn 17 May 2026, the Mayor of Sofia, Vasil Terziev, announced the city would bid to host the Eurovision Song Contest 2027 with this venue.\n\n\n== List of major sporting events ==\n\n\n== See also ==\nList of indoor arenas in Bulgaria\n\n\n== References ==\n\n\n== External links ==\n Media related to Arena Armeets, Sofia at Wikimedia Commons\nOfficial website (in Bulgarian)"
+  }
+}

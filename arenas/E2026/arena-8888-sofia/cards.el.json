@@ -1,0 +1,51 @@
+{
+  "lang": "el",
+  "round_label": "Σόφια",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "bowl",
+      "kicker": "Γήπεδο της εβδομάδας",
+      "title": "Η έδρα\nτου Τελ Αβίβ\n*είναι στη Σόφια*.",
+      "subtitle": "Arena 8888 Sofia",
+      "badges": [
+        "HTA"
+      ]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Μέσα",
+      "title": "Ένα γήπεδο.\n*Τριάντα αθλήματα*.",
+      "subtitle": "3.500 πτυσσόμενες θέσεις · ως 17.906 θεατές σε συναυλία"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena 8888 Sofia",
+      "items": [
+        {
+          "tag": "Χωρητικότητα",
+          "text": "12.373"
+        },
+        {
+          "tag": "Εγκαίνια",
+          "text": "30 Ιουλίου 2011"
+        },
+        {
+          "tag": "Έδρα",
+          "text": "Χάποελ Τελ Αβίβ"
+        },
+        {
+          "tag": "Αυτή την εβδομάδα",
+          "text": "Χάποελ Τελ Αβίβ - Παρτιζάν · Τρί 22/12"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Το ήξερες;",
+      "title": "Πριν από\nτη EuroLeague,\n*η Eurovision*.",
+      "subtitle": "Junior Eurovision 2015 · η πρώτη Eurovision που έγινε ποτέ στη Βουλγαρία"
+    }
+  ]
+}

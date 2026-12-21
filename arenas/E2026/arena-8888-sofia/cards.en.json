@@ -1,0 +1,82 @@
+{
+  "lang": "en",
+  "round_label": "Sofia",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "bowl",
+      "kicker": "Arena of the week",
+      "title": "A Tel Aviv\nhome game.\n*In Sofia*.",
+      "subtitle": "Arena 8888 Sofia",
+      "badges": [
+        "HTA"
+      ]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "One bowl.\n*Thirty sports*.",
+      "subtitle": "3,500 telescopic seats fold away · up to 17,906 for concerts"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena 8888 Sofia",
+      "items": [
+        {
+          "tag": "Capacity",
+          "text": "12,373"
+        },
+        {
+          "tag": "Opened",
+          "text": "30 July 2011"
+        },
+        {
+          "tag": "Home of",
+          "text": "Hapoel Tel Aviv"
+        },
+        {
+          "tag": "This week",
+          "text": "Hapoel Tel Aviv vs Partizan · Tue 22 Dec"
+        }
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Did you know",
+      "title": "Before the\nEuroLeague,\n*Eurovision*.",
+      "subtitle": "Junior Eurovision 2015 · the first Eurovision event ever held in Bulgaria"
+    }
+  ],
+  "x": [
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "One bowl.\n*Thirty sports*.",
+      "subtitle": "Arena 8888 Sofia"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena of the week",
+      "items": [
+        {
+          "tag": "Capacity",
+          "text": "12,373"
+        },
+        {
+          "tag": "Opened",
+          "text": "30 July 2011"
+        },
+        {
+          "tag": "Home of",
+          "text": "Hapoel Tel Aviv"
+        },
+        {
+          "tag": "This week",
+          "text": "Hapoel Tel Aviv vs Partizan · Tue 22 Dec"
+        }
+      ]
+    }
+  ]
+}
