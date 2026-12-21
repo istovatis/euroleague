@@ -1837,6 +1837,42 @@
     "approved": true
   },
   {
+    "story": "specialists/E2026/round-18/three",
+    "when": "2026-12-21T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-18/two",
+    "when": "2026-12-21T12:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-18/ft",
+    "when": "2026-12-21T14:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-18/all",
+    "when": "2026-12-21T16:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [
