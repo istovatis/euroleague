@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["MUN", 71, "OLY", 94],
+      "kicker": "Still alone on top",
+      "title": "No drama in Munich.\n*The leaders just kept rolling.*",
+      "subtitle": "Olympiacos · a statement win on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["MUN", "OLY"],
+      "kicker": "Final · SAP Garden",
+      "sides": [
+        {"team": "Bayern", "score": 71, "won": false},
+        {"team": "Olympiacos", "score": 94, "won": true}
+      ],
+      "note": "Olympiacos led 47-31 at the half and 71-48 after three.",
+      "lines": [
+        ["Vezenkov", "18 pts · 3/4 3PT · 21 PIR"],
+        ["McKissic", "17 pts · 7/9 FT · 21 PIR"],
+        ["Joseph", "14 pts · 4/6 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The top of Europe",
+      "title": "Fenerbahçe won in Istanbul too.\n*Olympiacos are still a win ahead.*",
+      "subtitle": "Olympiacos 15-4 · Fenerbahçe 14-5"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["MUN", "OLY"],
+    "kicker": "Still alone on top",
+    "sides": [
+      {"team": "Bayern", "score": 71, "won": false},
+      {"team": "Olympiacos", "score": 94, "won": true}
+    ],
+    "note": "Olympiacos led by 23 after three.",
+    "lines": [
+      ["Vezenkov", "18 pts · 3/4 3PT"],
+      ["McKissic", "17 pts · 7/9 FT"]
+    ]
+  }
+}

@@ -1895,6 +1895,42 @@
     "approved": true
   },
   {
+    "story": "rounds/E2026/round-19/day-1/01-barca",
+    "when": "2026-12-22T23:59:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-19/day-1/02-olympiacos",
+    "when": "2026-12-23T00:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-19/day-1/03-virtus",
+    "when": "2026-12-23T00:01:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/03-horns",
     "when": "2026-12-23T13:00:00+02:00",
     "langs": [

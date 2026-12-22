@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["ASV", 85, "BAR", 93],
+      "kicker": "Dain Dainja",
+      "title": "ASVEL ran Barça off the floor early.\n*Dainja dragged them back.*",
+      "subtitle": "Barça · comeback win on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["ASV", "BAR"],
+      "kicker": "Final · LDLC Arena",
+      "sides": [
+        {"team": "ASVEL", "score": 85, "won": false},
+        {"team": "Barça", "score": 93, "won": true}
+      ],
+      "note": "ASVEL led 28-13 after the 1st quarter and 69-67 after three. Barça won the 4th 26-16.",
+      "lines": [
+        ["Dainja", "18 pts · 10 reb · 0 TO · 36 PIR"],
+        ["Punter", "17 pts · 7/7 FT"],
+        ["Crowder (ASVEL)", "24 pts · 5/7 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "36 PIR",
+      "title": "The best line of the night.\n*And not a single turnover.*",
+      "subtitle": "Dainja · 18 pts · 10 reb · 2 stl · 2 blk · +15"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["ASV", "BAR"],
+    "kicker": "Dainja dragged them back",
+    "sides": [
+      {"team": "ASVEL", "score": 85, "won": false},
+      {"team": "Barça", "score": 93, "won": true}
+    ],
+    "note": "ASVEL led by 15 after the 1st quarter. Barça won the 4th 26-16.",
+    "lines": [
+      ["Dainja", "18 pts · 10 reb · 36 PIR"],
+      ["Punter", "17 pts · 7/7 FT"]
+    ]
+  }
+}

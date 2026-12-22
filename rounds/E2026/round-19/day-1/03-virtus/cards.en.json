@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["VIR", 113, "MAD", 105],
+      "kicker": "Shootout in Bologna",
+      "title": "Real Madrid walked into a shootout.\n*Virtus fired the last shots.*",
+      "subtitle": "Virtus · a big win at home"
+    },
+    {
+      "type": "score",
+      "badges": ["VIR", "MAD"],
+      "kicker": "Final · Unipol Hall",
+      "sides": [
+        {"team": "Virtus", "score": 113, "won": true},
+        {"team": "Real Madrid", "score": 105, "won": false}
+      ],
+      "note": "55-55 at the half. Virtus won the 3rd quarter 35-28.",
+      "lines": [
+        ["Frazier", "19 pts · 5/8 3PT"],
+        ["Diarra", "14 pts · 5/5 2PT · 25 PIR"],
+        ["Procida (Real)", "23 pts · 9/9 FT · 28 PIR"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The table",
+      "title": "Virtus started the night a win behind Real.\n*They end it level.*",
+      "subtitle": "Virtus 10-9 · Real Madrid 10-9"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["VIR", "MAD"],
+    "kicker": "Shootout in Bologna",
+    "sides": [
+      {"team": "Virtus", "score": 113, "won": true},
+      {"team": "Real Madrid", "score": 105, "won": false}
+    ],
+    "note": "55-55 at the half. Virtus won the 3rd quarter 35-28.",
+    "lines": [
+      ["Frazier", "19 pts · 5/8 3PT"],
+      ["Diarra", "14 pts · 25 PIR"]
+    ]
+  }
+}
