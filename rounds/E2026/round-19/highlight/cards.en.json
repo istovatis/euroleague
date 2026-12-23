@@ -1,0 +1,48 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "badges": ["OLY"],
+      "kicker": "Round 19",
+      "title": "Round 19 belonged to Olympiacos.\n*They rolled. Behind them, a traffic jam.*",
+      "subtitle": "A big road win in Munich · Panathinaikos beaten in Dubai"
+    },
+    {
+      "type": "score",
+      "badges": ["BAR", "PAR"],
+      "kicker": "Player of the round · PIR",
+      "sides": [
+        {"team": "Dain Dainja", "score": 36, "won": true},
+        {"team": "Carlik Jones", "score": 32, "won": false}
+      ],
+      "note": "Dainja's line, with zero turnovers, dragged Barça back to a 93-85 win at ASVEL. Jones scored 33 in Partizan's 90-101 loss to Hapoel.",
+      "lines": [
+        ["Dainja (BAR)", "18 pts · 10 reb · 2 stl · 2 blk"],
+        ["Jones (PAR)", "33 pts · 3/6 3PT · 10/10 FT"]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "The table after Round 19",
+      "items": [
+        {"tag": "1 · 15-4", "text": "Olympiacos · *Alone on top*"},
+        {"tag": "2 · 14-5", "text": "Fenerbahçe · *Five straight wins*"},
+        {"tag": "3 · 13-6", "text": "Panathinaikos · *Beaten in Dubai, caught*"},
+        {"tag": "4 · 13-6", "text": "Valencia · *Won in Kaunas*"},
+        {"tag": "8 · 10-9", "text": "Virtus · *Up 3, beat Real*"}
+      ]
+    }
+  ],
+  "x": {
+    "type": "list",
+    "kicker": "Round 19 · the table",
+    "items": [
+      {"tag": "1 · 15-4", "text": "Olympiacos · *Alone on top*"},
+      {"tag": "2 · 14-5", "text": "Fenerbahçe · *Five straight*"},
+      {"tag": "3-5 · 13-6", "text": "PAN · Valencia · Dubai · *Level*"},
+      {"tag": "MVP", "text": "Dain Dainja · *36 PIR*"}
+    ]
+  }
+}

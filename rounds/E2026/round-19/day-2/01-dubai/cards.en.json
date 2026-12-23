@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["DUB", 73, "PAN", 70],
+      "kicker": "Xavi Pascual",
+      "title": "Xavi Pascual beat his old club.\n*Dubai held on to the very end.*",
+      "subtitle": "Dubai · a statement win over Panathinaikos"
+    },
+    {
+      "type": "score",
+      "badges": ["DUB", "PAN"],
+      "kicker": "Final · Coca-Cola Arena",
+      "sides": [
+        {"team": "Dubai", "score": 73, "won": true},
+        {"team": "Panathinaikos", "score": 70, "won": false}
+      ],
+      "note": "Dubai led 39-34 at the half and 59-54 after three. Panathinaikos won the 4th 16-14 and fell three short.",
+      "lines": [
+        ["Okobo", "15 pts · 4 ast · 4/4 FT"],
+        ["Kabengele", "12 pts · 3 stl · 2 blk"],
+        ["Nunn (PAN)", "22 pts · 8/15 2PT"],
+        ["Lessort (PAN)", "13 pts · 9 reb"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The race for 3rd",
+      "title": "Dubai caught Panathinaikos.\n*Now three teams share 3rd place.*",
+      "subtitle": "Panathinaikos · Valencia · Dubai, all level"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["DUB", "PAN"],
+    "kicker": "Pascual beat his old club",
+    "sides": [
+      {"team": "Dubai", "score": 73, "won": true},
+      {"team": "Panathinaikos", "score": 70, "won": false}
+    ],
+    "note": "Dubai led 59-54 after three. Panathinaikos won the 4th 16-14, three short.",
+    "lines": [
+      ["Okobo", "15 pts · 4/4 FT"],
+      ["Nunn (PAN)", "22 pts"]
+    ]
+  }
+}

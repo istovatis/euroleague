@@ -1944,6 +1944,54 @@
     "approved": true
   },
   {
+    "story": "rounds/E2026/round-19/day-2/01-dubai",
+    "when": "2026-12-23T23:52:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-19/day-2/02-valencia",
+    "when": "2026-12-23T23:53:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-19/day-2/03-maccabi",
+    "when": "2026-12-23T23:54:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-19/highlight",
+    "when": "2026-12-24T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [

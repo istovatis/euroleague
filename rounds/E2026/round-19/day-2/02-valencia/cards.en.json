@@ -1,0 +1,94 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": [
+        "ZAL",
+        89,
+        "PAM",
+        96
+      ],
+      "kicker": "Valencia in Kaunas",
+      "title": "Valencia took over Kaunas before the half.\n*Zalgiris never caught up.*",
+      "subtitle": "Valencia · a big win on the road"
+    },
+    {
+      "type": "score",
+      "badges": [
+        "ZAL",
+        "PAM"
+      ],
+      "kicker": "Final · Zalgirio Arena",
+      "sides": [
+        {
+          "team": "Zalgiris",
+          "score": 89,
+          "won": false
+        },
+        {
+          "team": "Valencia",
+          "score": 96,
+          "won": true
+        }
+      ],
+      "note": "Valencia scored 32 in the 2nd quarter, led 57-49 at the half and 76-66 after three. Zalgiris won the 4th 23-20.",
+      "lines": [
+        [
+          "Taylor",
+          "20 pts · 6/7 2PT · 24 PIR"
+        ],
+        [
+          "Brooks",
+          "18 pts · 3/7 3PT"
+        ],
+        [
+          "Shorts",
+          "15 pts · 5/6 FT"
+        ],
+        [
+          "Edwards (ZAL)",
+          "20 pts · 5 ast"
+        ]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Kameron Taylor",
+      "title": "The quiet engine of the win.\n*Not one turnover all night.*",
+      "subtitle": "Taylor · +25 in 27 minutes · 2 stl"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": [
+      "ZAL",
+      "PAM"
+    ],
+    "kicker": "Valencia silenced Kaunas",
+    "sides": [
+      {
+        "team": "Zalgiris",
+        "score": 89,
+        "won": false
+      },
+      {
+        "team": "Valencia",
+        "score": 96,
+        "won": true
+      }
+    ],
+    "note": "Valencia led 57-49 at the half and 76-66 after three.",
+    "lines": [
+      [
+        "Taylor",
+        "20 pts · 0 TO · +25"
+      ],
+      [
+        "Brooks",
+        "18 pts"
+      ]
+    ]
+  }
+}

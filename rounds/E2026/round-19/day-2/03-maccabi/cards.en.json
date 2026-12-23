@@ -1,0 +1,94 @@
+{
+  "lang": "en",
+  "round_label": "Round 19",
+  "ig": [
+    {
+      "type": "hook",
+      "game": [
+        "TEL",
+        103,
+        "IST",
+        94
+      ],
+      "kicker": "Maccabi bite back",
+      "title": "Maccabi had lost four in a row.\n*Tonight they outgunned Efes.*",
+      "subtitle": "Maccabi · a shootout win from near the bottom"
+    },
+    {
+      "type": "score",
+      "badges": [
+        "TEL",
+        "IST"
+      ],
+      "kicker": "Final · Aleksandar Nikolic Hall",
+      "sides": [
+        {
+          "team": "Maccabi",
+          "score": 103,
+          "won": true
+        },
+        {
+          "team": "Efes",
+          "score": 94,
+          "won": false
+        }
+      ],
+      "note": "Maccabi scored 28 in the 1st quarter, led 54-47 at the half and 78-72 after three, then won the 4th 25-22.",
+      "lines": [
+        [
+          "Baldwin",
+          "24 pts · 4/6 3PT · 27 PIR"
+        ],
+        [
+          "Clark III",
+          "22 pts · 3/6 3PT · 3/3 FT"
+        ],
+        [
+          "Hoard",
+          "13 pts · 5/5 2PT"
+        ],
+        [
+          "Payne (Efes)",
+          "24 pts · 6/10 3PT"
+        ]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Kamar Baldwin",
+      "title": "Baldwin took over the shootout.\n*Efes had no answer.*",
+      "subtitle": "Baldwin · 24 pts in 23 minutes · +8"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": [
+      "TEL",
+      "IST"
+    ],
+    "kicker": "Maccabi outgunned Efes",
+    "sides": [
+      {
+        "team": "Maccabi",
+        "score": 103,
+        "won": true
+      },
+      {
+        "team": "Efes",
+        "score": 94,
+        "won": false
+      }
+    ],
+    "note": "Maccabi led 54-47 at the half and 78-72 after three.",
+    "lines": [
+      [
+        "Baldwin",
+        "24 pts · 4/6 3PT"
+      ],
+      [
+        "Clark III",
+        "22 pts"
+      ]
+    ]
+  }
+}
