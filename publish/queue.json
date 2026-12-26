@@ -2067,6 +2067,16 @@
     "approved": true
   },
   {
+    "story": "guesswho/E2026/round-19",
+    "when": "2026-12-27T12:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "maps/E2026/greek-2026-12-28",
     "when": "2026-12-27T13:00:00+02:00",
     "langs": [
