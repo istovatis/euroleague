@@ -1,0 +1,74 @@
+{
+  "season": "E2026",
+  "round": 19,
+  "code": "015573",
+  "first": "Dain",
+  "last": "Dainja",
+  "club": "BAR",
+  "dorsal": "42",
+  "game": 183,
+  "opponent": "ASV",
+  "won": true,
+  "score": "ASV 85-93 BAR",
+  "line": {
+    "pir": 36.0,
+    "pts": 18.0,
+    "reb": 10.0,
+    "oreb": 3.0,
+    "ast": 3.0,
+    "stl": 2.0,
+    "blk": 2.0,
+    "tov": 0.0,
+    "min": 29.3,
+    "fg2": "7/11",
+    "fg3": "0/0",
+    "ft": "4/4",
+    "plus_minus": 15.0
+  },
+  "en": {
+    "first": "Dain",
+    "last": "Dainja",
+    "title": "Barça were\nsinking in France.\n*He dragged them\nback to a win*",
+    "stats": [
+      [
+        "36",
+        "PIR"
+      ],
+      [
+        "10",
+        "rebounds"
+      ],
+      [
+        "4/4",
+        "free throws"
+      ],
+      [
+        "+15",
+        "plus/minus"
+      ]
+    ]
+  },
+  "el": {
+    "first": "Ντέιν",
+    "last": "Ντάιντζα",
+    "title": "Η Μπαρτσελόνα\nβούλιαζε στη Γαλλία.\n*Εκείνος την έφερε\nπίσω στη νίκη*",
+    "stats": [
+      [
+        "36",
+        "PIR"
+      ],
+      [
+        "10",
+        "ριμπάουντ"
+      ],
+      [
+        "4/4",
+        "βολές"
+      ],
+      [
+        "+15",
+        "+/-"
+      ]
+    ]
+  }
+}
