@@ -1,0 +1,82 @@
+{
+ "season": "E2026",
+ "round": 19,
+ "arenas": [
+  {
+   "home": "RED",
+   "away": "BAS",
+   "venue": "BELGRADE ARENA",
+   "crowd": 17282,
+   "capacity": 21000
+  },
+  {
+   "home": "ZAL",
+   "away": "PAM",
+   "venue": "ZALGIRIO ARENA",
+   "crowd": 14343,
+   "capacity": 15415
+  },
+  {
+   "home": "MUN",
+   "away": "OLY",
+   "venue": "SAP GARDEN",
+   "crowd": 11500,
+   "capacity": 11500
+  },
+  {
+   "home": "ASV",
+   "away": "BAR",
+   "venue": "LDLC ARENA",
+   "crowd": 11284,
+   "capacity": 12523
+  },
+  {
+   "home": "MIL",
+   "away": "PRS",
+   "venue": "UNIPOL FORUM",
+   "crowd": 11075,
+   "capacity": 12657
+  },
+  {
+   "home": "VIR",
+   "away": "MAD",
+   "venue": "UNIPOL HALL",
+   "crowd": 9457,
+   "capacity": 11000
+  },
+  {
+   "home": "BES",
+   "away": "ULK",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "crowd": 6792,
+   "capacity": 10000
+  },
+  {
+   "home": "DUB",
+   "away": "PAN",
+   "venue": "COCA-COLA ARENA",
+   "crowd": 6717,
+   "capacity": 13221
+  },
+  {
+   "home": "HTA",
+   "away": "PAR",
+   "venue": "ARENA 8888 SOFIA",
+   "crowd": 3900,
+   "capacity": 12373
+  },
+  {
+   "home": "TEL",
+   "away": "IST",
+   "venue": "ALEKSANDAR NIKOLIC HALL",
+   "crowd": 110,
+   "capacity": 8000
+  }
+ ],
+ "en": {
+  "title": "Most fans:\n*Belgrade Arena.*"
+ },
+ "el": {
+  "title": "Πρώτη σε κόσμο:\n*Belgrade Arena, Βελιγράδι.*"
+ }
+}
