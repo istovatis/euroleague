@@ -2006,6 +2006,16 @@
     "approved": true
   },
   {
+    "story": "comebacks/E2026/round-19",
+    "when": "2026-12-27T11:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [
