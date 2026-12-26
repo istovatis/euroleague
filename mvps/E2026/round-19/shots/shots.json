@@ -1,0 +1,147 @@
+{
+ "season": "E2026",
+ "game": 183,
+ "code": "015573",
+ "first": "Dain",
+ "last": "Dainja",
+ "club": "BAR",
+ "home": "ASV",
+ "away": "BAR",
+ "home_pts": 85,
+ "away_pts": 93,
+ "overtime": false,
+ "line": {
+  "pts": 18.0,
+  "fg2": "7/11",
+  "fg3": "0/0",
+  "ft": "4/4",
+  "fg": "7/11"
+ },
+ "events": [
+  {
+   "period": 0,
+   "clock": "05:32",
+   "pts": 2,
+   "x": 94,
+   "y": 119,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "01:46",
+   "pts": 2,
+   "x": -112,
+   "y": 87,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "06:09",
+   "pts": 0,
+   "x": 194,
+   "y": 87,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "05:00",
+   "pts": 2,
+   "x": -50,
+   "y": 100,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "01:40",
+   "pts": 0,
+   "x": 25,
+   "y": 144,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 1,
+   "clock": "00:56",
+   "pts": 0,
+   "x": 69,
+   "y": 144,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "08:08",
+   "pts": 2,
+   "x": 0,
+   "y": 31,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "05:35",
+   "pts": 2,
+   "x": -69,
+   "y": 69,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "05:35",
+   "pts": 1,
+   "ft": true
+  },
+  {
+   "period": 2,
+   "clock": "01:45",
+   "pts": 2,
+   "x": -94,
+   "y": 75,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 3,
+   "clock": "04:56",
+   "pts": 0,
+   "x": 119,
+   "y": 106,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 3,
+   "clock": "04:25",
+   "pts": 2,
+   "x": -94,
+   "y": 81,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 3,
+   "clock": "04:25",
+   "pts": 1,
+   "ft": true
+  },
+  {
+   "period": 3,
+   "clock": "00:42",
+   "pts": 2,
+   "ft": true
+  }
+ ],
+ "en": {
+  "first": "Dain",
+  "last": "Dainja"
+ },
+ "el": {
+  "first": "Ντέιν",
+  "last": "Ντάιντζα"
+ }
+}
