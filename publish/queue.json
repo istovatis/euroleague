@@ -2006,6 +2006,18 @@
     "approved": true
   },
   {
+    "story": "lineups/E2026/round-19",
+    "when": "2026-12-26T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "races/E2026/round-19",
     "when": "2026-12-26T15:00:00+02:00",
     "langs": [
