@@ -1,0 +1,102 @@
+{
+ "season": "E2026",
+ "round": 20,
+ "games": [
+  {
+   "game": 193,
+   "round": 20,
+   "utc": "2026-12-29T17:45:00Z",
+   "home": "ULK",
+   "away": "PAN",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 191,
+   "round": 20,
+   "utc": "2026-12-29T19:00:00Z",
+   "home": "HTA",
+   "away": "TEL",
+   "venue": "ARENA 8888 SOFIA",
+   "from": "SPYROS KYPRIANOU ATHLETIC CENTER"
+  },
+  {
+   "game": 192,
+   "round": 20,
+   "utc": "2026-12-29T19:30:00Z",
+   "home": "BAS",
+   "away": "PAM",
+   "venue": "BUESA ARENA",
+   "from": "ROIG ARENA"
+  },
+  {
+   "game": 194,
+   "round": 20,
+   "utc": "2026-12-29T19:45:00Z",
+   "home": "PAR",
+   "away": "ZAL",
+   "venue": "BELGRADE ARENA",
+   "from": "ZALGIRIO ARENA"
+  },
+  {
+   "game": 195,
+   "round": 20,
+   "utc": "2026-12-29T20:00:00Z",
+   "home": "MAD",
+   "away": "DUB",
+   "venue": "MOVISTAR ARENA",
+   "from": "COCA-COLA ARENA"
+  },
+  {
+   "game": 197,
+   "round": 20,
+   "utc": "2026-12-30T17:30:00Z",
+   "home": "IST",
+   "away": "BAR",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "from": "PALAU BLAUGRANA"
+  },
+  {
+   "game": 198,
+   "round": 20,
+   "utc": "2026-12-30T19:00:00Z",
+   "home": "MUN",
+   "away": "BES",
+   "venue": "SAP GARDEN",
+   "from": "TURKCELL BASKETBALL DEVELOPMENT CENTER"
+  },
+  {
+   "game": 196,
+   "round": 20,
+   "utc": "2026-12-30T19:00:00Z",
+   "home": "ASV",
+   "away": "OLY",
+   "venue": "LDLC ARENA",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 199,
+   "round": 20,
+   "utc": "2026-12-30T19:30:00Z",
+   "home": "VIR",
+   "away": "MIL",
+   "venue": "UNIPOL HALL",
+   "from": "UNIPOL FORUM"
+  },
+  {
+   "game": 200,
+   "round": 20,
+   "utc": "2026-12-30T19:45:00Z",
+   "home": "PRS",
+   "away": "RED",
+   "venue": "ACCOR ARENA",
+   "from": "BELGRADE ARENA"
+  }
+ ],
+ "en": {
+  "title": "From Madrid\n*to Istanbul.*"
+ },
+ "el": {
+  "title": "Από τη Μαδρίτη\n*ως την Κωνσταντινούπολη.*"
+ }
+}

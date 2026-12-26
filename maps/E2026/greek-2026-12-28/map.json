@@ -1,0 +1,35 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 193,
+   "round": 20,
+   "utc": "2026-12-29T17:45:00Z",
+   "home": "ULK",
+   "away": "PAN",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 196,
+   "round": 20,
+   "utc": "2026-12-30T19:00:00Z",
+   "home": "ASV",
+   "away": "OLY",
+   "venue": "LDLC ARENA",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  }
+ ],
+ "en": {
+  "title": "From Lyon\n*to Istanbul.*"
+ },
+ "el": {
+  "title": "Από τη Λυών\n*ως την Κωνσταντινούπολη.*"
+ }
+}
