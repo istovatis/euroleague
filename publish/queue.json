@@ -2063,6 +2063,15 @@
     "approved": true
   },
   {
+    "story": "mvps/E2026/round-19/shots",
+    "when": "2026-12-27T18:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [
