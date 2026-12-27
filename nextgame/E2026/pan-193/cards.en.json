@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [],
+  "x": {
+    "type": "list",
+    "kicker": "Next up · Panathinaikos",
+    "items": [
+      {
+        "tag": "Opponent",
+        "text": "at Fenerbahçe"
+      },
+      {
+        "tag": "When",
+        "text": "Tue 29 Dec · 19:45 Athens"
+      },
+      {
+        "tag": "Where",
+        "text": "Ulker Sports And Event Hall"
+      },
+      {
+        "tag": "Form",
+        "text": "Panathinaikos 13-6 (3rd) · Fenerbahçe 14-5 (2nd)"
+      }
+    ]
+  }
+}
