@@ -2152,6 +2152,15 @@
     "notified": "https://github.com/istovatis/euroleague/issues/75"
   },
   {
+    "story": "nextgame/E2026/oly-196",
+    "when": "2026-12-28T18:00:00+02:00",
+    "langs": [
+      "reel-el",
+      "x"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [
