@@ -2103,6 +2103,42 @@
     "approved": true
   },
   {
+    "story": "specialists/E2026/round-19/three",
+    "when": "2026-12-28T10:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-19/two",
+    "when": "2026-12-28T12:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-19/ft",
+    "when": "2026-12-28T14:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
+    "story": "specialists/E2026/round-19/all",
+    "when": "2026-12-28T16:00:00+02:00",
+    "langs": [
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [
