@@ -1,0 +1,56 @@
+{
+  "lang": "en",
+  "round_label": "Madrid",
+  "ig": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Fire took\nthe old palace.\n*Madrid built it again.*",
+      "subtitle": "Movistar Arena",
+      "badges": ["MAD"]
+    },
+    {
+      "type": "hook",
+      "photo": "interior",
+      "kicker": "Inside",
+      "title": "Final Fours.\nA World Cup final.\n*Big nights live here.*",
+      "subtitle": "EuroLeague Final Four 2008 and 2015 · the 2014 World Cup finals"
+    },
+    {
+      "type": "list",
+      "kicker": "Movistar Arena",
+      "items": [
+        {"tag": "Capacity", "text": "13,109"},
+        {"tag": "Opened", "text": "1960 · rebuilt 2005"},
+        {"tag": "Home of", "text": "Real Madrid"},
+        {"tag": "This week", "text": "Real Madrid vs Dubai · Tue 29 Dec"}
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Did you know",
+      "title": "Before the palace,\n*Madrid had a bullring\nright here.*",
+      "subtitle": "A bullring opened on this spot in 1874 · the last bullfight was in 1934"
+    }
+  ],
+  "x": [
+    {
+      "type": "hook",
+      "photo": "exterior",
+      "kicker": "Arena of the week",
+      "title": "Fire took\nthe old palace.\n*Madrid built it again.*",
+      "subtitle": "Movistar Arena · rebuilt 2005"
+    },
+    {
+      "type": "list",
+      "kicker": "Arena of the week",
+      "items": [
+        {"tag": "Capacity", "text": "13,109"},
+        {"tag": "Opened", "text": "1960 · rebuilt 2005"},
+        {"tag": "Home of", "text": "Real Madrid"},
+        {"tag": "This week", "text": "Real Madrid vs Dubai · Tue 29 Dec"}
+      ]
+    }
+  ]
+}

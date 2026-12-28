@@ -2139,6 +2139,18 @@
     "approved": true
   },
   {
+    "story": "arenas/E2026/movistar-arena",
+    "when": "2026-12-28T18:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [
