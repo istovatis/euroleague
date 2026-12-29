@@ -2161,6 +2161,42 @@
     "approved": true
   },
   {
+    "story": "rounds/E2026/round-20/day-1/01-fenerbahce",
+    "when": "2026-12-30T00:13:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-20/day-1/02-hapoel",
+    "when": "2026-12-30T00:14:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-20/day-1/03-dubai",
+    "when": "2026-12-30T00:15:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/04-hand-off",
     "when": "2026-12-30T13:00:00+02:00",
     "langs": [

@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["HTA", 91, "TEL", 89],
+      "kicker": "Tel Aviv derby",
+      "title": "Hapoel were behind going into the fourth.\n*They took the derby anyway.*",
+      "subtitle": "Hapoel Tel Aviv · a comeback in Sofia"
+    },
+    {
+      "type": "score",
+      "badges": ["HTA", "TEL"],
+      "kicker": "Final · Arena 8888 Sofia",
+      "sides": [
+        {"team": "Hapoel", "score": 91, "won": true},
+        {"team": "Maccabi", "score": 89, "won": false}
+      ],
+      "note": "Maccabi led 70-64 after three. Hapoel won the 4th 27-19.",
+      "lines": [
+        ["Bryant", "26 pts · 5/5 2PT · 7/8 FT"],
+        ["Leday", "18 pts · 7 reb · 31 PIR"],
+        ["Micic", "13 pts · 6 ast · +20"],
+        ["Clark III (MTA)", "27 pts · 9/11 FT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "Derby revenge",
+      "title": "Maccabi won the first derby in November.\n*This one belongs to Hapoel.*",
+      "subtitle": "Hapoel 10-10 · Maccabi 5-15"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["HTA", "TEL"],
+    "kicker": "Hapoel came back",
+    "sides": [
+      {"team": "Hapoel", "score": 91, "won": true},
+      {"team": "Maccabi", "score": 89, "won": false}
+    ],
+    "note": "Maccabi led 70-64 after three. Hapoel won the 4th 27-19.",
+    "lines": [
+      ["Bryant", "26 pts · 7/8 FT"],
+      ["Clark III (MTA)", "27 pts"]
+    ]
+  }
+}

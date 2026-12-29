@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["ULK", 76, "PAN", 72],
+      "kicker": "Saras vs Zeljko",
+      "title": "Fenerbahce built the wall.\n*Panathinaikos hit it too late.*",
+      "subtitle": "Fenerbahce · a top-three win in Istanbul"
+    },
+    {
+      "type": "score",
+      "badges": ["ULK", "PAN"],
+      "kicker": "Final · Ulker Sports and Event Hall",
+      "sides": [
+        {"team": "Fenerbahce", "score": 76, "won": true},
+        {"team": "Panathinaikos", "score": 72, "won": false}
+      ],
+      "note": "Panathinaikos scored 7 in the 2nd quarter. Fenerbahce led 63-52 after three, then held on as PAO won the 4th 20-13.",
+      "lines": [
+        ["Clyburn", "15 pts · 6 reb · 7/9 FT"],
+        ["Baldwin", "13 pts · 5/8 2PT"],
+        ["Badio (PAO)", "18 pts · 4/4 FT"],
+        ["Sloukas (PAO)", "13 pts · 5 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The student and the master",
+      "title": "Jasikevicius beat Obradovic.\n*Fenerbahce pull clear of Panathinaikos.*",
+      "subtitle": "Fenerbahce 15-5 · Panathinaikos 13-7"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["ULK", "PAN"],
+    "kicker": "Fenerbahce held on",
+    "sides": [
+      {"team": "Fenerbahce", "score": 76, "won": true},
+      {"team": "Panathinaikos", "score": 72, "won": false}
+    ],
+    "note": "Fenerbahce led 63-52 after three. Panathinaikos won the 4th 20-13, four short.",
+    "lines": [
+      ["Clyburn", "15 pts · 7/9 FT"],
+      ["Badio (PAO)", "18 pts"]
+    ]
+  }
+}

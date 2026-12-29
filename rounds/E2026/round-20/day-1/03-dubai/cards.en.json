@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["MAD", 88, "DUB", 102],
+      "kicker": "Road win in Madrid",
+      "title": "Dubai walked into Madrid\n*and ran Real off their own floor.*",
+      "subtitle": "Dubai · in charge from the first quarter"
+    },
+    {
+      "type": "score",
+      "badges": ["MAD", "DUB"],
+      "kicker": "Final · Movistar Arena",
+      "sides": [
+        {"team": "Real Madrid", "score": 88, "won": false},
+        {"team": "Dubai", "score": 102, "won": true}
+      ],
+      "note": "Dubai scored 34 in the 1st quarter and led 53-33 at the half. Real won the 4th 29-26, far too late.",
+      "lines": [
+        ["Shengelia", "19 pts · 28 PIR · 6/7 FG · 5/5 FT"],
+        ["Bacon", "14 pts · 7 reb · +18"],
+        ["Feliz (RMB)", "20 pts · 8 reb · 6 ast"],
+        ["Llull (RMB)", "18 pts · 5/8 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The table",
+      "title": "Real Madrid have lost two in a row.\n*Dubai keep climbing.*",
+      "subtitle": "Dubai 14-6 · Real Madrid 10-10"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["MAD", "DUB"],
+    "kicker": "Dubai conquer Madrid",
+    "sides": [
+      {"team": "Real Madrid", "score": 88, "won": false},
+      {"team": "Dubai", "score": 102, "won": true}
+    ],
+    "note": "34 in the 1st quarter, 53-33 at the half.",
+    "lines": [
+      ["Shengelia", "19 pts · 28 PIR"],
+      ["Feliz (RMB)", "20 pts"]
+    ]
+  }
+}
