@@ -2210,6 +2210,54 @@
     "approved": true
   },
   {
+    "story": "rounds/E2026/round-20/day-2/01-besiktas",
+    "when": "2026-12-31T00:06:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-20/day-2/02-olympiacos",
+    "when": "2026-12-31T00:07:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-20/day-2/03-milan",
+    "when": "2026-12-31T00:08:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
+    "story": "rounds/E2026/round-20/highlight",
+    "when": "2026-12-31T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": false
+  },
+  {
     "story": "playbook/05-pin-down",
     "when": "2027-01-06T13:00:00+02:00",
     "langs": [

@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["VIR", 84, "MIL", 100],
+      "kicker": "The streak goes on",
+      "title": "Milan can't stop winning.\n*Virtus were the next to fall.*",
+      "subtitle": "Milan · a big road win at Virtus"
+    },
+    {
+      "type": "score",
+      "badges": ["VIR", "MIL"],
+      "kicker": "Final · Unipol Hall",
+      "sides": [
+        {"team": "Virtus", "score": 84, "won": false},
+        {"team": "Milan", "score": 100, "won": true}
+      ],
+      "note": "Milan led 28-14 after the 1st quarter. Virtus got within 77-71 after three, then Milan won the 4th 23-13.",
+      "lines": [
+        ["Hall", "18 pts · 8 ast · 6/6 FT"],
+        ["Wright", "17 pts · 8 reb · 3 blk"],
+        ["Cole", "19 pts · 19 min"],
+        ["Carr (VIR)", "19 pts · 4/7 3PT"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The climb",
+      "title": "Six straight wins.\n*From 14th to 10th in one night.*",
+      "subtitle": "Milan 10-10 · Virtus' four-game run is over"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["VIR", "MIL"],
+    "kicker": "The streak goes on",
+    "sides": [
+      {"team": "Virtus", "score": 84, "won": false},
+      {"team": "Milan", "score": 100, "won": true}
+    ],
+    "note": "28-14 after the 1st quarter. Six straight wins, 14th to 10th.",
+    "lines": [
+      ["Hall", "18 pts · 8 ast"],
+      ["Wright", "17 pts · 28 PIR"]
+    ]
+  }
+}

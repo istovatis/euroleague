@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["MUN", 72, "BES", 74],
+      "kicker": "Comeback in Munich",
+      "title": "Besiktas were buried in Munich.\n*Then they took the fourth quarter.*",
+      "subtitle": "Besiktas · a comeback win on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["MUN", "BES"],
+      "kicker": "Final · SAP Garden",
+      "sides": [
+        {"team": "Bayern", "score": 72, "won": false},
+        {"team": "Besiktas", "score": 74, "won": true}
+      ],
+      "note": "Bayern won the 3rd quarter 24-9 and led 59-49. Besiktas answered with 25-13 in the 4th.",
+      "lines": [
+        ["Wilbekin", "14 pts · 5/5 2PT"],
+        ["DeJulius", "13 pts · 5/7 2PT"],
+        ["Morgan", "10 pts · 10 reb"],
+        ["Thiemann (MUN)", "20 pts · 9 reb"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The run is over",
+      "title": "The losing run is over.\n*Besiktas finally won again.*",
+      "subtitle": "Besiktas 7-13 · up to 16th"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["MUN", "BES"],
+    "kicker": "Comeback in Munich",
+    "sides": [
+      {"team": "Bayern", "score": 72, "won": false},
+      {"team": "Besiktas", "score": 74, "won": true}
+    ],
+    "note": "Bayern led 59-49 after three. Besiktas won the 4th 25-13.",
+    "lines": [
+      ["Wilbekin", "14 pts · 5/5 2PT"],
+      ["Thiemann (MUN)", "20 pts · 28 PIR"]
+    ]
+  }
+}

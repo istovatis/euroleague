@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "badges": ["OLY", "ULK"],
+      "kicker": "Round 20",
+      "title": "Round 20: the top two ran away.\n*Panathinaikos fell out of the top four.*",
+      "subtitle": "Olympiacos and Fenerbahçe won again · Valencia and Dubai won on the road"
+    },
+    {
+      "type": "score",
+      "badges": ["OLY", "HTA"],
+      "kicker": "Player of the round · PIR",
+      "sides": [
+        {"team": "Sasha Vezenkov", "score": 33, "won": true},
+        {"team": "Zach Leday", "score": 31, "won": false}
+      ],
+      "note": "Vezenkov needed 22 minutes and made no turnovers in Olympiacos' 109-83 win in Lyon. Leday's 31 drove Hapoel's derby comeback over Maccabi.",
+      "lines": [
+        ["Vezenkov (OLY)", "18 pts · 9 reb · 5 ast · 0 TO"],
+        ["Leday (HTA)", "18 pts · 7 reb · 8/10 FT"]
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "The table after Round 20",
+      "items": [
+        {"tag": "1 · 16-4", "text": "Olympiacos · *Alone on top*"},
+        {"tag": "2 · 15-5", "text": "Fenerbahçe · *Six straight, beat PAN*"},
+        {"tag": "3 · 14-6", "text": "Valencia · *Up 1, won in Vitoria*"},
+        {"tag": "4 · 14-6", "text": "Dubai · *Up 1, won in Madrid*"},
+        {"tag": "10 · 10-10", "text": "Milan · *Up 4, six straight*"}
+      ]
+    }
+  ],
+  "x": {
+    "type": "list",
+    "kicker": "Round 20 · the table",
+    "items": [
+      {"tag": "1 · 16-4", "text": "Olympiacos · *Alone on top*"},
+      {"tag": "2 · 15-5", "text": "Fenerbahçe · *Six straight*"},
+      {"tag": "3-4 · 14-6", "text": "Valencia · Dubai · *Up 1*"},
+      {"tag": "5 · 13-7", "text": "Panathinaikos · *Down 2*"},
+      {"tag": "MVP", "text": "Sasha Vezenkov · *33 PIR*"}
+    ]
+  }
+}

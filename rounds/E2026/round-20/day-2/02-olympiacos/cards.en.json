@@ -1,0 +1,49 @@
+{
+  "lang": "en",
+  "round_label": "Round 20",
+  "ig": [
+    {
+      "type": "hook",
+      "game": ["ASV", 83, "OLY", 109],
+      "kicker": "Statement in Lyon",
+      "title": "Olympiacos didn't wait.\n*The game was over in the first quarter.*",
+      "subtitle": "Olympiacos · a road rout in France"
+    },
+    {
+      "type": "score",
+      "badges": ["ASV", "OLY"],
+      "kicker": "Final · LDLC Arena",
+      "sides": [
+        {"team": "ASVEL", "score": 83, "won": false},
+        {"team": "Olympiacos", "score": 109, "won": true}
+      ],
+      "note": "34-19 after the 1st quarter, 58-41 at the half, 89-62 after three. Vezenkov needed 22 minutes for 33 PIR.",
+      "lines": [
+        ["Vezenkov", "18 pts · 9 reb · 5 ast"],
+        ["Ward", "19 pts · 5/8 3PT"],
+        ["Joseph", "16 pts · 4/6 3PT"],
+        ["Fournier", "15 pts · 9 ast"]
+      ]
+    },
+    {
+      "type": "hook",
+      "kicker": "The top of the table",
+      "title": "Still alone on top.\n*Fenerbahce are still one win behind.*",
+      "subtitle": "Olympiacos 16-4 · Fenerbahce 15-5"
+    }
+  ],
+  "x": {
+    "type": "score",
+    "badges": ["ASV", "OLY"],
+    "kicker": "Statement in Lyon",
+    "sides": [
+      {"team": "ASVEL", "score": 83, "won": false},
+      {"team": "Olympiacos", "score": 109, "won": true}
+    ],
+    "note": "34-19 after the 1st quarter. 16-4, still alone on top.",
+    "lines": [
+      ["Vezenkov", "18 pts · 9 reb · 33 PIR"],
+      ["Ward", "19 pts · 5/8 3PT"]
+    ]
+  }
+}
