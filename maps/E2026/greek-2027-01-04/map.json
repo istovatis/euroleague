@@ -1,0 +1,35 @@
+{
+ "season": "E2026",
+ "kicker": {
+  "el": "Η εβδομάδα τους"
+ },
+ "head": {
+  "el": "Οι «αιώνιοι»\nστον χάρτη"
+ },
+ "games": [
+  {
+   "game": 203,
+   "round": 21,
+   "utc": "2027-01-07T17:20:00Z",
+   "home": "TEL",
+   "away": "PAN",
+   "venue": "SPYROS KYPRIANOU ATHLETIC CENTER",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 210,
+   "round": 21,
+   "utc": "2027-01-07T19:45:00Z",
+   "home": "MAD",
+   "away": "OLY",
+   "venue": "MOVISTAR ARENA",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  }
+ ],
+ "en": {
+  "title": "From Madrid\n*to Limassol.*"
+ },
+ "el": {
+  "title": "Από τη Μαδρίτη\n*ως τη Λεμεσό.*"
+ }
+}

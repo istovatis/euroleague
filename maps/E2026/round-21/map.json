@@ -1,0 +1,102 @@
+{
+ "season": "E2026",
+ "round": 21,
+ "games": [
+  {
+   "game": 201,
+   "round": 21,
+   "utc": "2027-01-06T19:30:00Z",
+   "home": "BAR",
+   "away": "BES",
+   "venue": "PALAU BLAUGRANA",
+   "from": "TURKCELL BASKETBALL DEVELOPMENT CENTER"
+  },
+  {
+   "game": 203,
+   "round": 21,
+   "utc": "2027-01-07T17:20:00Z",
+   "home": "TEL",
+   "away": "PAN",
+   "venue": "SPYROS KYPRIANOU ATHLETIC CENTER",
+   "from": "TELEKOM CENTER ATHENS"
+  },
+  {
+   "game": 204,
+   "round": 21,
+   "utc": "2027-01-07T17:30:00Z",
+   "home": "IST",
+   "away": "ULK",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "from": "ULKER SPORTS AND EVENT HALL"
+  },
+  {
+   "game": 202,
+   "round": 21,
+   "utc": "2027-01-07T18:00:00Z",
+   "home": "ZAL",
+   "away": "PRS",
+   "venue": "ZALGIRIO ARENA",
+   "from": "ADIDAS ARENA"
+  },
+  {
+   "game": 206,
+   "round": 21,
+   "utc": "2027-01-07T19:30:00Z",
+   "home": "PAM",
+   "away": "PAR",
+   "venue": "ROIG ARENA",
+   "from": "BELGRADE ARENA"
+  },
+  {
+   "game": 205,
+   "round": 21,
+   "utc": "2027-01-07T19:30:00Z",
+   "home": "MIL",
+   "away": "HTA",
+   "venue": "UNIPOL FORUM",
+   "from": "ARENA 8888 SOFIA"
+  },
+  {
+   "game": 210,
+   "round": 21,
+   "utc": "2027-01-07T19:45:00Z",
+   "home": "MAD",
+   "away": "OLY",
+   "venue": "MOVISTAR ARENA",
+   "from": "PEACE AND FRIENDSHIP STADIUM"
+  },
+  {
+   "game": 208,
+   "round": 21,
+   "utc": "2027-01-08T16:00:00Z",
+   "home": "DUB",
+   "away": "MUN",
+   "venue": "COCA-COLA ARENA",
+   "from": "SAP GARDEN"
+  },
+  {
+   "game": 207,
+   "round": 21,
+   "utc": "2027-01-08T19:00:00Z",
+   "home": "RED",
+   "away": "ASV",
+   "venue": "BELGRADE ARENA",
+   "from": "LDLC ARENA"
+  },
+  {
+   "game": 209,
+   "round": 21,
+   "utc": "2027-01-08T19:30:00Z",
+   "home": "BAS",
+   "away": "VIR",
+   "venue": "BUESA ARENA",
+   "from": "UNIPOL HALL"
+  }
+ ],
+ "en": {
+  "title": "From Madrid\n*to Dubai.*"
+ },
+ "el": {
+  "title": "Από τη Μαδρίτη\n*ως το Ντουμπάι.*"
+ }
+}
