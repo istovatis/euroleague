@@ -1,0 +1,129 @@
+{
+ "season": "E2026",
+ "game": 196,
+ "code": "003469",
+ "first": "Sasha",
+ "last": "Vezenkov",
+ "club": "OLY",
+ "home": "ASV",
+ "away": "OLY",
+ "home_pts": 83,
+ "away_pts": 109,
+ "overtime": false,
+ "line": {
+  "pts": 18.0,
+  "fg2": "5/7",
+  "fg3": "1/2",
+  "ft": "5/5",
+  "fg": "6/9"
+ },
+ "events": [
+  {
+   "period": 0,
+   "clock": "09:02",
+   "pts": 3,
+   "x": -677,
+   "y": 12,
+   "made": true,
+   "three": true
+  },
+  {
+   "period": 0,
+   "clock": "07:06",
+   "pts": 2,
+   "x": -56,
+   "y": 43,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "07:06",
+   "pts": 1,
+   "ft": true
+  },
+  {
+   "period": 0,
+   "clock": "02:54",
+   "pts": 2,
+   "x": -75,
+   "y": 56,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 0,
+   "clock": "01:08",
+   "pts": 2,
+   "ft": true
+  },
+  {
+   "period": 2,
+   "clock": "07:33",
+   "pts": 0,
+   "x": -106,
+   "y": 31,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "07:30",
+   "pts": 0,
+   "x": -112,
+   "y": 56,
+   "made": false,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "05:56",
+   "pts": 0,
+   "x": 276,
+   "y": 740,
+   "made": false,
+   "three": true
+  },
+  {
+   "period": 2,
+   "clock": "05:37",
+   "pts": 2,
+   "x": -75,
+   "y": 69,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "04:35",
+   "pts": 2,
+   "ft": true
+  },
+  {
+   "period": 2,
+   "clock": "03:21",
+   "pts": 2,
+   "x": -87,
+   "y": 31,
+   "made": true,
+   "three": false
+  },
+  {
+   "period": 2,
+   "clock": "00:22",
+   "pts": 2,
+   "x": 200,
+   "y": 50,
+   "made": true,
+   "three": false
+  }
+ ],
+ "en": {
+  "first": "Sasha",
+  "last": "Vezenkov"
+ },
+ "el": {
+  "first": "Σάσα",
+  "last": "Βεζένκοφ"
+ }
+}
