@@ -1,0 +1,81 @@
+{
+  "season": "E2026",
+  "round": 20,
+  "players": [
+    {
+      "code": "013699",
+      "first": "Jimmy",
+      "last": "Clark Iii",
+      "club": "TEL",
+      "dorsal": "2",
+      "position": "Guard",
+      "pir": 31.0,
+      "pts": 27.0,
+      "ast": 6.0,
+      "reb": 4.0,
+      "won": false,
+      "game": 191,
+      "slot": "PG"
+    },
+    {
+      "code": "008099",
+      "first": "Matthew",
+      "last": "Strazel",
+      "club": "IST",
+      "dorsal": "32",
+      "position": "Guard",
+      "pir": 30.0,
+      "pts": 19.0,
+      "ast": 5.0,
+      "reb": 2.0,
+      "won": true,
+      "game": 197,
+      "slot": "SG"
+    },
+    {
+      "code": "008987",
+      "first": "Zach",
+      "last": "Leday",
+      "club": "HTA",
+      "dorsal": "16",
+      "position": "Forward",
+      "pir": 31.0,
+      "pts": 18.0,
+      "ast": 2.0,
+      "reb": 7.0,
+      "won": true,
+      "game": 191,
+      "slot": "SF"
+    },
+    {
+      "code": "003469",
+      "first": "Sasha",
+      "last": "Vezenkov",
+      "club": "OLY",
+      "dorsal": "14",
+      "position": "Forward",
+      "pir": 33.0,
+      "pts": 18.0,
+      "ast": 5.0,
+      "reb": 9.0,
+      "won": true,
+      "game": 196,
+      "slot": "PF"
+    },
+    {
+      "code": "003958",
+      "first": "Johannes",
+      "last": "Thiemann",
+      "club": "MUN",
+      "dorsal": "32",
+      "position": "Center",
+      "pir": 28.0,
+      "pts": 20.0,
+      "ast": 1.0,
+      "reb": 9.0,
+      "won": false,
+      "game": 198,
+      "slot": "C"
+    }
+  ]
+}

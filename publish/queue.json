@@ -2262,6 +2262,18 @@
     "notified": "https://github.com/istovatis/euroleague/issues/78"
   },
   {
+    "story": "lineups/E2026/round-20",
+    "when": "2027-01-02T12:00:00+02:00",
+    "langs": [
+      "en",
+      "el",
+      "x",
+      "reel-en",
+      "reel-el"
+    ],
+    "approved": true
+  },
+  {
     "story": "crowds/E2026/round-20",
     "when": "2027-01-02T17:00:00+02:00",
     "langs": [
