@@ -120,10 +120,40 @@
  ],
  "en": {
   "first": "Sasha",
-  "last": "Vezenkov"
+  "last": "Vezenkov",
+  "title": "A three to open.\nThen the rim.\n*ASVEL never\ncaught up*",
+  "stats": [
+   [
+    "5/7",
+    "2-pointers"
+   ],
+   [
+    "1/2",
+    "3-pointers"
+   ],
+   [
+    "5/5",
+    "free throws"
+   ]
+  ]
  },
  "el": {
   "first": "Σάσα",
-  "last": "Βεζένκοφ"
+  "last": "Βεζένκοφ",
+  "title": "Τρίποντο για αρχή.\nΜετά, το καλάθι.\n*Η Βιλερμπάν\nδεν τον έφτασε*",
+  "stats": [
+   [
+    "5/7",
+    "δίποντα"
+   ],
+   [
+    "1/2",
+    "τρίποντα"
+   ],
+   [
+    "5/5",
+    "βολές"
+   ]
+  ]
  }
 }
