@@ -1,0 +1,82 @@
+{
+ "season": "E2026",
+ "round": 20,
+ "arenas": [
+  {
+   "home": "PAR",
+   "away": "ZAL",
+   "venue": "BELGRADE ARENA",
+   "crowd": 20200,
+   "capacity": 21000
+  },
+  {
+   "home": "PRS",
+   "away": "RED",
+   "venue": "ACCOR ARENA",
+   "crowd": 14986,
+   "capacity": 14500
+  },
+  {
+   "home": "BAS",
+   "away": "PAM",
+   "venue": "BUESA ARENA",
+   "crowd": 13052,
+   "capacity": 15431
+  },
+  {
+   "home": "ULK",
+   "away": "PAN",
+   "venue": "ULKER SPORTS AND EVENT HALL",
+   "crowd": 12572,
+   "capacity": 13000
+  },
+  {
+   "home": "ASV",
+   "away": "OLY",
+   "venue": "LDLC ARENA",
+   "crowd": 11802,
+   "capacity": 12523
+  },
+  {
+   "home": "MUN",
+   "away": "BES",
+   "venue": "SAP GARDEN",
+   "crowd": 11500,
+   "capacity": 11500
+  },
+  {
+   "home": "MAD",
+   "away": "DUB",
+   "venue": "MOVISTAR ARENA",
+   "crowd": 10786,
+   "capacity": 13109
+  },
+  {
+   "home": "VIR",
+   "away": "MIL",
+   "venue": "UNIPOL HALL",
+   "crowd": 10314,
+   "capacity": 11000
+  },
+  {
+   "home": "IST",
+   "away": "BAR",
+   "venue": "TURKCELL BASKETBALL DEVELOPMENT CENTER",
+   "crowd": 8202,
+   "capacity": 10000
+  },
+  {
+   "home": "HTA",
+   "away": "TEL",
+   "venue": "ARENA 8888 SOFIA",
+   "crowd": 920,
+   "capacity": 12373
+  }
+ ],
+ "en": {
+  "title": "Most fans:\n*Belgrade Arena.*"
+ },
+ "el": {
+  "title": "Πρώτη σε κόσμο:\n*Belgrade Arena, Βελιγράδι.*"
+ }
+}
