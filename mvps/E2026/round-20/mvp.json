@@ -1,0 +1,74 @@
+{
+  "season": "E2026",
+  "round": 20,
+  "code": "003469",
+  "first": "Sasha",
+  "last": "Vezenkov",
+  "club": "OLY",
+  "dorsal": "14",
+  "game": 196,
+  "opponent": "ASV",
+  "won": true,
+  "score": "ASV 83-109 OLY",
+  "line": {
+    "pir": 33.0,
+    "pts": 18.0,
+    "reb": 9.0,
+    "oreb": 3.0,
+    "ast": 5.0,
+    "stl": 1.0,
+    "blk": 0.0,
+    "tov": 0.0,
+    "min": 22.5,
+    "fg2": "5/7",
+    "fg3": "1/2",
+    "ft": "5/5",
+    "plus_minus": 25.0
+  },
+  "en": {
+    "first": "Sasha",
+    "last": "Vezenkov",
+    "title": "Not one\nwasted ball.\n*ASVEL flattened\nin France*",
+    "stats": [
+      [
+        "33",
+        "PIR"
+      ],
+      [
+        "18",
+        "points"
+      ],
+      [
+        "+25",
+        "plus/minus"
+      ],
+      [
+        "0",
+        "turnovers"
+      ]
+    ]
+  },
+  "el": {
+    "first": "Σάσα",
+    "last": "Βεζένκοφ",
+    "title": "Ούτε μία\nχαμένη μπάλα.\n*Η Βιλερμπάν\nισοπεδώθηκε*",
+    "stats": [
+      [
+        "33",
+        "PIR"
+      ],
+      [
+        "18",
+        "πόντοι"
+      ],
+      [
+        "+25",
+        "+/-"
+      ],
+      [
+        "0",
+        "λάθη"
+      ]
+    ]
+  }
+}
